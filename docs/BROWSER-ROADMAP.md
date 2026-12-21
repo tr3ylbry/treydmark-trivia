@@ -6,6 +6,8 @@
 
 [Stage 7A preservation](STAGE-7A-PRESERVATION.md): paired local feature branches for the browser game and private Labs. No change to release scope, RC or production access.
 
+[Stage 7B source handoff](STAGE-7B-SOURCE.md): the browser feature branch and private Labs have different destinations. The website integration stays local pending a verified private repository. A source branch is not a playable deployment.
+
 ## Stage 1: Consolidation and browser-first transition
 
 **P0 | Complete locally | Foundation.** Depends on verified previews, the IBM Watson merge and the release worktree. Establish one maintainable source tree without losing history. Deliver browser modules, standalone and static builds, reproducible tests, CI configuration, Java reference and migration notes. Accept when both builds play full games in Chromium and WebKit, offline and mocked failure paths work, a live sample is recorded and Java passes without private inputs. Remote CI and publication are separate.
