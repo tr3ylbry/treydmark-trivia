@@ -4,6 +4,8 @@
 
 [Stage 6 report](STAGE-6-READINESS.md): local browser RC 1.0.0-rc.1 checked. [Stage 7 private proof](STAGE-7-LABS.md) verified locally. Public gates remain open.
 
+[Stage 7A preservation](STAGE-7A-PRESERVATION.md): paired local feature branches for the browser game and private Labs. No change to release scope, RC or production access.
+
 ## Stage 1: Consolidation and browser-first transition
 
 **P0 | Complete locally | Foundation.** Depends on verified previews, the IBM Watson merge and the release worktree. Establish one maintainable source tree without losing history. Deliver browser modules, standalone and static builds, reproducible tests, CI configuration, Java reference and migration notes. Accept when both builds play full games in Chromium and WebKit, offline and mocked failure paths work, a live sample is recorded and Java passes without private inputs. Remote CI and publication are separate.
