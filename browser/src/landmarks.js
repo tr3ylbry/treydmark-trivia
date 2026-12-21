@@ -1,0 +1,31 @@
+// Original fact notes. Numbers identify the UNESCO World Heritage listings.
+const Landmarks = {
+  label: 'World Landmarks',
+  credit: 'UNESCO World Heritage Centre',
+  corpus: [
+    ['taj', 'Taj Mahal', 'Shah Jahan commissioned this white marble mausoleum in Agra to commemorate his wife Mumtaz Mahal. Four minarets frame the tomb.', 252],
+    ['wall', 'Great Wall of China', 'Under Qin Shi Huang, existing fortifications were connected to defend China from the north. Construction continued through the Ming dynasty.', 438],
+    ['machu', 'Machu Picchu', 'High on the eastern slopes of the Andes, this Inca settlement has stone walls and terraces in a mountain forest at 2,430 metres.', 274],
+    ['petra', 'Petra', 'A Nabataean trading city occupied a crossroads between the Red Sea and the Dead Sea. Builders carved part of the city into rock.', 326],
+    ['liberty', 'Statue of Liberty', 'France gave this sculpture to the United States. Bartholdi and Gustave Eiffel worked on the monument, inaugurated in New York Harbor in 1886.', 307],
+    ['sydney', 'Sydney Opera House', 'Jørn Utzon designed this Australian landmark on a harbour peninsula. Interlocking shells cover its performance halls. It opened in 1973.', 166],
+    ['uluru', 'Uluru', 'A huge monolith rises from a red plain in central Australia, east of the domes of Kata Tjuta. The Anangu are the traditional owners.', 447],
+    ['chichen', 'Chichén Itzá', 'This Maya city on the Yucatán Peninsula combines Maya and Toltec traditions. El Castillo and the circular observatory El Caracol survive there.', 483],
+    ['athens', 'Acropolis of Athens', 'The Parthenon and the Erechtheion stand on this rocky hill in Greece. Pericles oversaw a major building programme in the fifth century BC.', 404],
+    ['angkor', 'Angkor', 'The archaeological park in Cambodia preserves several capitals of the Khmer Empire. Its monuments include the Bayon temple at Angkor Thom.', 668],
+    ['copan', 'Copán', 'Maya ruins at this site include a citadel. Excavations began in the nineteenth century.', 129],
+    ['kakadu', 'Kakadu National Park', 'Rock carvings and cave paintings in this Australian park record a long history of human occupation in the Northern Territory.', 147],
+  ].map(([id, title, note, entry]) => [id, title, note, 'https://whc.unesco.org/en/list/' + entry + '/']),
+  clues: [
+    ['A memorial in marble', 'Which white marble mausoleum in Agra did Shah Jahan commission in memory of his wife?', 'Four minarets surround the tomb.', 'Taj Mahal', ['Taj Mahal', 'Tajmahal'], 'taj'],
+    ['Northern defenses', 'Which chain of fortifications did Qin Shi Huang link to defend China from the north?', 'Work continued through the Ming dynasty.', 'Great Wall of China', ['Great Wall of China', 'Great Wall'], 'wall'],
+    ['Above the forest', 'Which Inca settlement sits 2,430 metres above sea level on the eastern slopes of the Andes?', 'Its stone terraces rise through mountain forest.', 'Machu Picchu', ['Machu Picchu', 'Machu Pichu'], 'machu'],
+    ['Caravan crossroads', 'Which Nabataean city between the Red Sea and the Dead Sea was partly carved into rock?', 'It was a trading hub in what is now Jordan.', 'Petra', ['Petra'], 'petra'],
+    ['A gift from overseas', 'Which gift from France was inaugurated in New York Harbor in 1886?', 'Sculptor Bartholdi worked with Gustave Eiffel.', 'Statue of Liberty', ['Statue of Liberty', 'Liberty Enlightening the World'], 'liberty'],
+    ['Shells on the water', 'Which Australian performance venue designed by Jørn Utzon opened in 1973?', 'Its roofs look like interlocking shells on a harbour peninsula.', 'Sydney Opera House', ['Sydney Opera House'], 'sydney'],
+    ['On the red plain', 'Which monolith in central Australia stands east of the rock domes of Kata Tjuta?', 'The Anangu are its traditional owners.', 'Uluru', ['Uluru', 'Ayers Rock'], 'uluru'],
+    ['An eye on the sky', 'Which Maya city on the Yucatán Peninsula contains both El Castillo and the observatory El Caracol?', 'Its architecture also shows Toltec influences.', 'Chichén Itzá', ['Chichén Itzá', 'Chichenitza'], 'chichen'],
+    ['Above the city', 'What rocky hill in the Greek capital is home to both the Parthenon and the Erechtheion?', 'Pericles directed a major building programme here.', 'Acropolis of Athens', ['Acropolis of Athens', 'Acropolis', 'Athenian Acropolis', 'Athens Acropolis'], 'athens'],
+    ['An empire in stone', 'Which archaeological park in Cambodia contains several Khmer capitals, including the city with the Bayon temple?', 'Give the name of the whole site, not a single temple.', 'Angkor', ['Angkor', 'Angkor Archaeological Park', 'Angkor Archeological Park'], 'angkor'],
+  ],
+};

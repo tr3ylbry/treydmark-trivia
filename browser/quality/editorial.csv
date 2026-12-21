@@ -1,0 +1,23 @@
+title,before_easy,before_medium,before_hard,after_easy,after_medium,after_hard,reason_for_candidate_flag
+Saturn,-,S,S,-,A,-,Spacecraft not named
+Apollo 11,C,A,CS,-,A,S,Unspecified object in orbit and specialist stage designation
+Photosynthesis,-,AC,S,-,S,AS,Era terminology and exact age without specifying which fossils
+Marie Curie,-,CS,CR,-,A,-,Many ways to commemorate a person
+Kyoto,A,S,CS,-,A,A,Comparison group and lower bound are not unique
+Jazz,-,A,CS,-,-,S,Subjective specialist band classification
+Basketball,C,CS,C,A,A,S,League not localized and many places organize games; specialist venue
+French Revolution,-,S,C,-,-,-,
+Printing press,C,S,C,A,-,S,Open upper bound and precise historical count cutoff
+Mercury,NA,NA,NA,NA,NA,NA,Disambiguation
+"Zzyzx, California",A,S,CS,-,-,S,Episode-specific credit
+Venus,-,A,AC,-,A,-,Partial historical epithet
+Voyager 2,CS,CS,S,-,-,A,Article title nearly supplies plural answer
+Plate tectonics,C,AC,C,-,-,A,No referent for the ages
+Nelson Mandela,C,CS,AC,-,A,S,Many plausible descriptions of powers; specific restriction duration
+Buenos Aires,S,A,C,S,RS,-,Specific ranking year and tangential sports organization
+Reggae,-,AS,CS,C,A,S,Empty parentheses; many countries could fit; niche drummer
+Tennis,A,CS,AC,-,A,RS,Informal doubles variants and tangential novel
+Silk Road,C,A,R,-,A,-,No time period specified for the dynasty
+Transistor,-,S,AC,-,CS,CS,Specialist abbreviation and awkward exact newspaper date
+"Monowi, Nebraska",C,A,AC,-,A,AR,Surname only and advertisement without poster context
+Phoenix,NA,NA,NA,NA,NA,NA,Disambiguation

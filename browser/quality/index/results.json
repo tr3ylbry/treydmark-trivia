@@ -1,0 +1,1710 @@
+{
+  "manifest": "cd3416b9d44c5c396cbf07adf2e5a5c737981379c2b48bc4eb9a7dae7180ef32",
+  "sources": [
+    "81187c665c1f428b6973ad9bf9cd4d54f8e52c20a37dd58764c11647a1a51480",
+    "d7c8ac76079715e12b8be14beb92307afec34480e4fee4bfb11f8cddd8f98d3c",
+    "800fc068ce323bc07782a09eba2968fe5a2783817d0876ba9056660885f3a330"
+  ],
+  "groupsByMode": {
+    "warmup": {
+      "full": {
+        "picks": "a7be06953ebec05a3189be76242efec5022c5a9e91b62f61345826ae2391ff01",
+        "total": 5,
+        "covered": 5,
+        "correct": 5,
+        "wrong": 0,
+        "weak": 0,
+        "close": 0,
+        "hit5": 5,
+        "mrr5": 1,
+        "outcomes": [
+          {
+            "id": "warmup:0",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": true
+          },
+          {
+            "id": "warmup:1",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": true
+          },
+          {
+            "id": "warmup:2",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "venus",
+            "correct": true
+          },
+          {
+            "id": "warmup:3",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mars",
+            "correct": true
+          },
+          {
+            "id": "warmup:4",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          }
+        ]
+      },
+      "focused": {
+        "picks": "d3cebb121715231748157f6ea20fda3eea015627ec49cb93b7b33b28033e51f8",
+        "total": 5,
+        "covered": 5,
+        "correct": 4,
+        "wrong": 0,
+        "weak": 1,
+        "close": 0,
+        "hit5": 4,
+        "mrr5": 0.8,
+        "outcomes": [
+          {
+            "id": "warmup:0",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": true
+          },
+          {
+            "id": "warmup:1",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": true
+          },
+          {
+            "id": "warmup:2",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "warmup:3",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mars",
+            "correct": true
+          },
+          {
+            "id": "warmup:4",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          }
+        ]
+      },
+      "quick": {
+        "picks": "26b897c994d15d98fb0d3bc2e7b8f96bfe5eddb51f96d823bb7cd4962d68f438",
+        "total": 5,
+        "covered": 5,
+        "correct": 1,
+        "wrong": 0,
+        "weak": 4,
+        "close": 0,
+        "hit5": 4,
+        "mrr5": 0.65,
+        "outcomes": [
+          {
+            "id": "warmup:0",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "warmup:1",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": true
+          },
+          {
+            "id": "warmup:2",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "warmup:3",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "warmup:4",
+            "covered": true,
+            "rank": 4,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          }
+        ]
+      }
+    },
+    "standard": {
+      "full": {
+        "picks": "f08e23bd4574f784726819c5ed0cce0a0b18e6835a3cbfbb3236ebad14ddfd41",
+        "total": 5,
+        "covered": 5,
+        "correct": 5,
+        "wrong": 0,
+        "weak": 0,
+        "close": 0,
+        "hit5": 5,
+        "mrr5": 1,
+        "outcomes": [
+          {
+            "id": "standard:0",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "europa",
+            "correct": true
+          },
+          {
+            "id": "standard:1",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "neptune",
+            "correct": true
+          },
+          {
+            "id": "standard:2",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "uranus",
+            "correct": true
+          },
+          {
+            "id": "standard:3",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "standard:4",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "ceres",
+            "correct": true
+          }
+        ]
+      },
+      "focused": {
+        "picks": "2717eb77e5537731f1c8c5614b0ef44563ced35fb1f3c1c2743aa0a5abee6597",
+        "total": 5,
+        "covered": 5,
+        "correct": 4,
+        "wrong": 0,
+        "weak": 1,
+        "close": 0,
+        "hit5": 5,
+        "mrr5": 1,
+        "outcomes": [
+          {
+            "id": "standard:0",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "europa",
+            "correct": true
+          },
+          {
+            "id": "standard:1",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "standard:2",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "uranus",
+            "correct": true
+          },
+          {
+            "id": "standard:3",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "standard:4",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "ceres",
+            "correct": true
+          }
+        ]
+      },
+      "quick": {
+        "picks": "4d38a504faeb3e896fb2a485ded278800b36bb9cbf6db11494a77d75a301c36d",
+        "total": 5,
+        "covered": 5,
+        "correct": 3,
+        "wrong": 0,
+        "weak": 2,
+        "close": 0,
+        "hit5": 4,
+        "mrr5": 0.65,
+        "outcomes": [
+          {
+            "id": "standard:0",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "europa",
+            "correct": true
+          },
+          {
+            "id": "standard:1",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "standard:2",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "uranus",
+            "correct": true
+          },
+          {
+            "id": "standard:3",
+            "covered": true,
+            "rank": 4,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "standard:4",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "ceres",
+            "correct": true
+          }
+        ]
+      }
+    },
+    "dev": {
+      "full": {
+        "picks": "d1d4e3dbb2800e2ab1da446e9f0de516c45284f0f42fd2a35773ef48eb7d824b",
+        "total": 22,
+        "covered": 18,
+        "correct": 4,
+        "wrong": 8,
+        "weak": 6,
+        "close": 4,
+        "hit5": 8,
+        "mrr5": 0.2879,
+        "outcomes": [
+          {
+            "id": "science-technology:1382",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:404",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2291",
+            "covered": true,
+            "rank": 2,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:408",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:541",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:407",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:409",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": true
+          },
+          {
+            "id": "science-technology:2316",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2321",
+            "covered": true,
+            "rank": 3,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:181",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": true
+          },
+          {
+            "id": "science-technology:2317",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1022",
+            "covered": true,
+            "rank": null,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1021",
+            "covered": false,
+            "rank": null,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2292",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "pluto",
+            "correct": true
+          },
+          {
+            "id": "science-technology:1018",
+            "covered": true,
+            "rank": 2,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:413",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:406",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1452",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:402",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:33",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": false
+          },
+          {
+            "id": "science-technology:28",
+            "covered": true,
+            "rank": 7,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2269",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          }
+        ]
+      },
+      "focused": {
+        "picks": "9bd58850b5e840a9a4523685b577ff93bf4d6d09dc5af61aae756779688231c6",
+        "total": 22,
+        "covered": 18,
+        "correct": 2,
+        "wrong": 9,
+        "weak": 11,
+        "close": 0,
+        "hit5": 5,
+        "mrr5": 0.1742,
+        "outcomes": [
+          {
+            "id": "science-technology:1382",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:404",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2291",
+            "covered": true,
+            "rank": 2,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:408",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:541",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:407",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:409",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": true
+          },
+          {
+            "id": "science-technology:2316",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2321",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "science-technology:181",
+            "covered": true,
+            "rank": 3,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2317",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1022",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1021",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "europa",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2292",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1018",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:413",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:406",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1452",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:402",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:33",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:28",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2269",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          }
+        ]
+      },
+      "quick": {
+        "picks": "9f74c5eeed8158f64df9f2f1615eeaf44b8750ee8d1123119990dd277edd057b",
+        "total": 22,
+        "covered": 18,
+        "correct": 1,
+        "wrong": 4,
+        "weak": 17,
+        "close": 0,
+        "hit5": 4,
+        "mrr5": 0.1591,
+        "outcomes": [
+          {
+            "id": "science-technology:1382",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:404",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2291",
+            "covered": true,
+            "rank": 2,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:408",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:541",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:407",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:409",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2316",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2321",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "science-technology:181",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2317",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1022",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1021",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2292",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1018",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:413",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:406",
+            "covered": true,
+            "rank": 1,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1452",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:402",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:33",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:28",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2269",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          }
+        ]
+      }
+    },
+    "test": {
+      "full": {
+        "picks": "36fc96d65e11a0c42dae205fb0d8d963ee02e93cddaa768b9facb786d1c04d77",
+        "total": 32,
+        "covered": 26,
+        "correct": 9,
+        "wrong": 11,
+        "weak": 8,
+        "close": 4,
+        "hit5": 13,
+        "mrr5": 0.3464,
+        "outcomes": [
+          {
+            "id": "science-technology:2293",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:29",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "saturn",
+            "correct": true
+          },
+          {
+            "id": "science-technology:34",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:2324",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2320",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "mars",
+            "correct": false
+          },
+          {
+            "id": "science-technology:414",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:32",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "earth",
+            "correct": true
+          },
+          {
+            "id": "general:3220",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:246",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:375",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "general:2508",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "newest:292",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:405",
+            "covered": true,
+            "rank": 3,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1016",
+            "covered": true,
+            "rank": 2,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:403",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1845",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "science-technology:35",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "europa",
+            "correct": false
+          },
+          {
+            "id": "general:891",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:1770",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:401",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:852",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1017",
+            "covered": false,
+            "rank": null,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2319",
+            "covered": true,
+            "rank": 4,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:31",
+            "covered": true,
+            "rank": 1,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:1597",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:307",
+            "covered": false,
+            "rank": null,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1020",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1264",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:1499",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "earth",
+            "correct": false
+          },
+          {
+            "id": "newest:291",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:412",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:30",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          }
+        ]
+      },
+      "focused": {
+        "picks": "c77e417ee831b6fabba0d5d653ea32cefe9cd16b76474723a52090e527fbad1d",
+        "total": 32,
+        "covered": 26,
+        "correct": 7,
+        "wrong": 8,
+        "weak": 16,
+        "close": 1,
+        "hit5": 8,
+        "mrr5": 0.25,
+        "outcomes": [
+          {
+            "id": "science-technology:2293",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:29",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": false
+          },
+          {
+            "id": "science-technology:34",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:2324",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2320",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:414",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:32",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "earth",
+            "correct": true
+          },
+          {
+            "id": "general:3220",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:246",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:375",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "general:2508",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:292",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:405",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1016",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:403",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1845",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "science-technology:35",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "general:891",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:1770",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:401",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:852",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1017",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2319",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:31",
+            "covered": true,
+            "rank": 1,
+            "reason": "close",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:1597",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:307",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1020",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1264",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:1499",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:291",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:412",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:30",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          }
+        ]
+      },
+      "quick": {
+        "picks": "11d1d0c0892e2b82ab3e27317b313189ed7ac0606a5374a6ea1b06128f145dc5",
+        "total": 32,
+        "covered": 26,
+        "correct": 6,
+        "wrong": 5,
+        "weak": 21,
+        "close": 0,
+        "hit5": 8,
+        "mrr5": 0.2109,
+        "outcomes": [
+          {
+            "id": "science-technology:2293",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:29",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:34",
+            "covered": true,
+            "rank": 4,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2324",
+            "covered": false,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "moon",
+            "correct": false
+          },
+          {
+            "id": "science-technology:2320",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:414",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:32",
+            "covered": true,
+            "rank": 2,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "general:3220",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:246",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:375",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "general:2508",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:292",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:405",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1016",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:403",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1845",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "titan",
+            "correct": true
+          },
+          {
+            "id": "science-technology:35",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "general:891",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:1770",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:401",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:852",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:1017",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:2319",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:31",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "mercury",
+            "correct": true
+          },
+          {
+            "id": "newest:1597",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:307",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1020",
+            "covered": false,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:1264",
+            "covered": true,
+            "rank": 1,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": true
+          },
+          {
+            "id": "science-technology:1499",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "newest:291",
+            "covered": true,
+            "rank": null,
+            "reason": "weak",
+            "evidence": null,
+            "correct": false
+          },
+          {
+            "id": "science-technology:412",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          },
+          {
+            "id": "science-technology:30",
+            "covered": true,
+            "rank": null,
+            "reason": "picked",
+            "evidence": "jupiter",
+            "correct": false
+          }
+        ]
+      }
+    }
+  }
+}

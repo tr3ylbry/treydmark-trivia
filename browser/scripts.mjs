@@ -1,0 +1,16 @@
+export const scripts = [
+  'content.js',
+  'landmarks.js',
+  'wildlife.js',
+  'orchestra.js',
+  'catalog.js',
+  'retrieval.js',
+  'engine.js',
+  'wiki.js',
+  'questions.js',
+  'storage.js',
+  'game.js',
+  'art.js',
+  'field-guide.js',
+  'player.js',
+];

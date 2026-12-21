@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Treydmark Trivia | Field Guide comparisons</title>
+<style>
+*{box-sizing:border-box}
+body{background:#243131;margin:0;color:#e5ece6;font:16px 'Helvetica Neue',Helvetica,sans-serif}
+section{width:100%;max-width:1640px;margin:auto;padding:2.5%;display:flex;gap:2.4%;justify-content:center;align-items:flex-start}
+a{display:block;flex:none;width:74%;text-decoration:none;color:#dfede7}
+a+a{width:23.6%;max-width:31%}
+img{width:100%;border-radius:1.1vw;box-shadow:0 8px 22px #06171840;display:block}
+a+a img{border-radius:2vw}
+header{display:flex;align-items:center;justify-content:space-between;margin:0 0 1.1vw;line-height:1.5;font-weight:600;font-size:clamp(15px,1.42vw,24px);letter-spacing:-.03em}
+span{font:normal .9vw Menlo,monospace;letter-spacing:.07em;color:#a8d7c8}
+@media(max-width:720px){section{flex-direction:column;gap:26px;padding:5%}a,a+a{width:100%;max-width:100%}header{margin-bottom:12px}span{font-size:10px}a+a img{width:min(100%,390px);margin:auto}}
+</style>
+</head>
+<body>
+<script>
+for(const [i,name] of ['Home','Gameplay','Results'].entries()) {
+  const id=name.toLowerCase();
+  document.body.insertAdjacentHTML('beforeend',`<section id="${id}"><a href="${id}-desktop.png"><header>0${i+1} &nbsp; / &nbsp; ${name}<span>DESKTOP &nbsp; 1440 PX</span></header><img src="${id}-desktop.png" alt="${name}, desktop"></a><a href="${id}-mobile.png"><header>Mobile<span>390 PX</span></header><img src="${id}-mobile.png" alt="${name}, mobile"></a></section>`);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,4313 @@
+{
+  "edition": "baseline",
+  "split": "holdout",
+  "manifest": "ddfb44b312f7f29440eeaa1cba72ab1c62f3a16e6222cf07f7c192361d26c723",
+  "sourceHashes": [
+    "d7c8ac76079715e12b8be14beb92307afec34480e4fee4bfb11f8cddd8f98d3c",
+    "8a969b83ce9c149aafa94f858ac0972df11267577f8875246023b3716fac7e60",
+    "309b24ad609a8a7eec5f93c97b5540e564f9e83260d5b109abde85521f38b940"
+  ],
+  "node": "v24.14.1",
+  "icu": "78.2",
+  "games": [
+    {
+      "title": "Rings of Uranus",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 21,
+      "max": 6,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 4,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "bd570638b3b741db",
+          "blank": "90f354ac5f0076c4",
+          "passage": "0418023291781a97",
+          "answer": 0
+        },
+        {
+          "id": "3e8cffb19cd9061c",
+          "blank": "11fd43add9b772f0",
+          "passage": "734f43486e197930",
+          "answer": 1
+        },
+        {
+          "id": "60453b392d929265",
+          "blank": "3b2d866312c53103",
+          "passage": "e07691fea13ff667",
+          "answer": 2
+        },
+        {
+          "id": "5700cba9683266be",
+          "blank": "cf41e5c7cb5e4240",
+          "passage": "96374198b413f628",
+          "answer": 3
+        },
+        {
+          "id": "13d164cd75dd1576",
+          "blank": "cf957664c4f91480",
+          "passage": "2c4ce91ce1ac28af",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Rings of Uranus",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 4,
+      "chars": 45,
+      "max": 22,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "8134d96f4d8bd4af",
+          "blank": "73f83431ac3096a9",
+          "passage": "61bbf490783c6b52",
+          "answer": 5
+        },
+        {
+          "id": "106c7ba6034c8533",
+          "blank": "1a275b2d1989407c",
+          "passage": "75742dfffccc1638",
+          "answer": 6
+        },
+        {
+          "id": "0670fe5dc2cd4d54",
+          "blank": "16da3fff08528d27",
+          "passage": "1f53ff5758a5a0ae",
+          "answer": 7
+        },
+        {
+          "id": "4f76660528ecec2a",
+          "blank": "fc68185ea4be3f50",
+          "passage": "fe139228035c3e83",
+          "answer": 8
+        },
+        {
+          "id": "e9f1a56c00ebdf8d",
+          "blank": "1e77292892f52cbf",
+          "passage": "8e55d6e9f4239a98",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Rings of Uranus",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 23,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 4,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "ce35f173ad5020f5",
+          "blank": "7603c9462aa64987",
+          "passage": "9d6fa4d2b8a146d4",
+          "answer": 10
+        },
+        {
+          "id": "ea962f8da249c8be",
+          "blank": "2a430cd386658eeb",
+          "passage": "b4e31cff2a483d24",
+          "answer": 11
+        },
+        {
+          "id": "806ef155e740f83f",
+          "blank": "a777ae839ea620cb",
+          "passage": "dbb3bc5a2800d320",
+          "answer": 12
+        },
+        {
+          "id": "5fbbca746e3c1b7a",
+          "blank": "b19ab4242bbfa1ee",
+          "passage": "72856807ea1675a6",
+          "answer": 13
+        },
+        {
+          "id": "80eba856c86057bc",
+          "blank": "4332e140922d9a95",
+          "passage": "b5187167f2ccd2f5",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Rings of Uranus",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 20,
+      "max": 6,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 4,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "95fd7f8c4635f54b",
+          "blank": "f5af59914d4011ab",
+          "passage": "9d6fa4d2b8a146d4",
+          "answer": 2
+        },
+        {
+          "id": "01797b06f6f69dab",
+          "blank": "7d25950a3dd2a8dd",
+          "passage": "68442ad9e4609fb4",
+          "answer": 0
+        },
+        {
+          "id": "186fb0e62216675a",
+          "blank": "e690f80a253747f5",
+          "passage": "62036745c69ca9ca",
+          "answer": 9
+        },
+        {
+          "id": "ea962f8da249c8be",
+          "blank": "2a430cd386658eeb",
+          "passage": "b4e31cff2a483d24",
+          "answer": 11
+        },
+        {
+          "id": "0670fe5dc2cd4d54",
+          "blank": "16da3fff08528d27",
+          "passage": "1f53ff5758a5a0ae",
+          "answer": 7
+        }
+      ]
+    },
+    {
+      "title": "Rings of Uranus",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 45,
+      "max": 22,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "8134d96f4d8bd4af",
+          "blank": "73f83431ac3096a9",
+          "passage": "61bbf490783c6b52",
+          "answer": 5
+        },
+        {
+          "id": "ed23212a87ca447d",
+          "blank": "a22794df8a2c838a",
+          "passage": "309257cd0d0c810a",
+          "answer": 0
+        },
+        {
+          "id": "4a7082897d49cdc4",
+          "blank": "58ffa04d37a13d99",
+          "passage": "1f14e3e5c65863d8",
+          "answer": 1
+        },
+        {
+          "id": "4f76660528ecec2a",
+          "blank": "fc68185ea4be3f50",
+          "passage": "fe139228035c3e83",
+          "answer": 8
+        },
+        {
+          "id": "e9f1a56c00ebdf8d",
+          "blank": "1e77292892f52cbf",
+          "passage": "8e55d6e9f4239a98",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Great Fire of London",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 34,
+      "max": 11,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "61573070462c4002",
+          "blank": "1e5a2477b8c7aeb4",
+          "passage": "f3dfe521695f570b",
+          "answer": 0
+        },
+        {
+          "id": "9f9ad168a67ce6e0",
+          "blank": "eda3038804ea007a",
+          "passage": "e27e59997210135b",
+          "answer": 1
+        },
+        {
+          "id": "995d57b0d71e2936",
+          "blank": "25fee4d1d9c260f3",
+          "passage": "ba654d31633021a0",
+          "answer": 2
+        },
+        {
+          "id": "9191f0c3495da8f1",
+          "blank": "735938c5b7dc9c3d",
+          "passage": "68ed528ac3b46307",
+          "answer": 3
+        },
+        {
+          "id": "16bc4f01780e38c8",
+          "blank": "71878e922629a4b3",
+          "passage": "9468491ccdae5802",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Great Fire of London",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 40,
+      "max": 10,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d75bccd79f54339e",
+          "blank": "ead5d6b013db9519",
+          "passage": "eb7c6bf64646ede1",
+          "answer": 5
+        },
+        {
+          "id": "083044f43b3b050a",
+          "blank": "75639f97358f0299",
+          "passage": "ede5c354b40f4c77",
+          "answer": 6
+        },
+        {
+          "id": "1afdd5983dd1a1c8",
+          "blank": "cbce11a2e7a4fe6a",
+          "passage": "4fcac25c32794be3",
+          "answer": 7
+        },
+        {
+          "id": "501ed029260620ff",
+          "blank": "0e6371c14e97d3c0",
+          "passage": "849c1a7c3054395f",
+          "answer": 8
+        },
+        {
+          "id": "39cb73bd64ed8207",
+          "blank": "0a4fe8e7d37c4043",
+          "passage": "3444774b9255a6ed",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Great Fire of London",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 47,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "f8130ec581cef9a1",
+          "blank": "03a001abb9ba99d1",
+          "passage": "f1563d860770e09f",
+          "answer": 10
+        },
+        {
+          "id": "d90127354f19610a",
+          "blank": "fe477dd2ee7fba66",
+          "passage": "fc8bd06669ea64cc",
+          "answer": 11
+        },
+        {
+          "id": "78e687960847dfd8",
+          "blank": "d98d41b88f2a52bf",
+          "passage": "5a0bfe3fd06050b9",
+          "answer": 12
+        },
+        {
+          "id": "73797461449ecae5",
+          "blank": "cb14d41a528f1fed",
+          "passage": "55790dc01de56ea4",
+          "answer": 13
+        },
+        {
+          "id": "11db629531a39e26",
+          "blank": "c4a35c39b04dca7c",
+          "passage": "7d6f7d3622f47565",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Great Fire of London",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 45,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "f8130ec581cef9a1",
+          "blank": "03a001abb9ba99d1",
+          "passage": "f1563d860770e09f",
+          "answer": 10
+        },
+        {
+          "id": "2b2644c45be8d708",
+          "blank": "50d3dafb7cc8c0e0",
+          "passage": "5a0bfe3fd06050b9",
+          "answer": 1
+        },
+        {
+          "id": "d90127354f19610a",
+          "blank": "fe477dd2ee7fba66",
+          "passage": "fc8bd06669ea64cc",
+          "answer": 11
+        },
+        {
+          "id": "73797461449ecae5",
+          "blank": "cb14d41a528f1fed",
+          "passage": "55790dc01de56ea4",
+          "answer": 13
+        },
+        {
+          "id": "11db629531a39e26",
+          "blank": "c4a35c39b04dca7c",
+          "passage": "7d6f7d3622f47565",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Great Fire of London",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 40,
+      "max": 10,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d75bccd79f54339e",
+          "blank": "ead5d6b013db9519",
+          "passage": "eb7c6bf64646ede1",
+          "answer": 5
+        },
+        {
+          "id": "083044f43b3b050a",
+          "blank": "75639f97358f0299",
+          "passage": "ede5c354b40f4c77",
+          "answer": 6
+        },
+        {
+          "id": "1afdd5983dd1a1c8",
+          "blank": "cbce11a2e7a4fe6a",
+          "passage": "4fcac25c32794be3",
+          "answer": 7
+        },
+        {
+          "id": "501ed029260620ff",
+          "blank": "0e6371c14e97d3c0",
+          "passage": "849c1a7c3054395f",
+          "answer": 8
+        },
+        {
+          "id": "39cb73bd64ed8207",
+          "blank": "0a4fe8e7d37c4043",
+          "passage": "3444774b9255a6ed",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Bessie Smith",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 1,
+      "chars": 46,
+      "max": 14,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d804153ba027cdc6",
+          "blank": "70d212ac03ce7f32",
+          "passage": "89868e80a8de1907",
+          "answer": 0
+        },
+        {
+          "id": "eb76a5ea368beb50",
+          "blank": "3be74c1c7484b83e",
+          "passage": "889e7715c738eddb",
+          "answer": 1
+        },
+        {
+          "id": "27c3c0e6fce008cc",
+          "blank": "1387315293cb7a6e",
+          "passage": "70c8c3dac2832a1a",
+          "answer": 2
+        },
+        {
+          "id": "82f9760358fec7e8",
+          "blank": "b98499805f6bbb43",
+          "passage": "b167fc3f40824c58",
+          "answer": 3
+        },
+        {
+          "id": "858cf8297694a40e",
+          "blank": "c239fb0bc668fbcc",
+          "passage": "999fd5c4a2d38ea9",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Bessie Smith",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 1,
+      "chars": 60,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "af9b05a35d987dae",
+          "blank": "e7b3cf2fc9127788",
+          "passage": "9a93859286f2da55",
+          "answer": 5
+        },
+        {
+          "id": "4afadfc4345951ab",
+          "blank": "2f2576af86d27c5b",
+          "passage": "381e552438c7f79e",
+          "answer": 6
+        },
+        {
+          "id": "b1cedc51ffb4bad0",
+          "blank": "9e8093f6767c2cf3",
+          "passage": "2f584e3d37afebf9",
+          "answer": 7
+        },
+        {
+          "id": "31d807811d382188",
+          "blank": "cf0cc5c9042cf339",
+          "passage": "df5509374f2cae84",
+          "answer": 8
+        },
+        {
+          "id": "11e153b9c32e2ddd",
+          "blank": "3db814fc082f1431",
+          "passage": "f3b74d0e49d80199",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Bessie Smith",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 44,
+      "max": 18,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "aaeb2ac6d9b64d1e",
+          "blank": "6dd5e7cb6a11a56d",
+          "passage": "3c22fbfbb81065f8",
+          "answer": 10
+        },
+        {
+          "id": "3c77d16b5531aea1",
+          "blank": "2585c4d8beca8510",
+          "passage": "97cb3688c8fb29fb",
+          "answer": 11
+        },
+        {
+          "id": "d78a7a39e56bce7f",
+          "blank": "cda075d427cad034",
+          "passage": "4d06227777abfee8",
+          "answer": 12
+        },
+        {
+          "id": "7300cf82e22e4fa5",
+          "blank": "d12e94e556517684",
+          "passage": "09b0c0cb06d47dcb",
+          "answer": 13
+        },
+        {
+          "id": "0ea06955d38bd3dc",
+          "blank": "f5289b03892e3a02",
+          "passage": "60594b625279e280",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Bessie Smith",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 39,
+      "max": 18,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "aaeb2ac6d9b64d1e",
+          "blank": "6dd5e7cb6a11a56d",
+          "passage": "3c22fbfbb81065f8",
+          "answer": 10
+        },
+        {
+          "id": "d3944440c7dfb87d",
+          "blank": "c19275162b97915d",
+          "passage": "9a93859286f2da55",
+          "answer": 0
+        },
+        {
+          "id": "3c77d16b5531aea1",
+          "blank": "2585c4d8beca8510",
+          "passage": "97cb3688c8fb29fb",
+          "answer": 11
+        },
+        {
+          "id": "d78a7a39e56bce7f",
+          "blank": "cda075d427cad034",
+          "passage": "4d06227777abfee8",
+          "answer": 12
+        },
+        {
+          "id": "0ea06955d38bd3dc",
+          "blank": "f5289b03892e3a02",
+          "passage": "60594b625279e280",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Bessie Smith",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 1,
+      "chars": 70,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "4afadfc4345951ab",
+          "blank": "2f2576af86d27c5b",
+          "passage": "381e552438c7f79e",
+          "answer": 6
+        },
+        {
+          "id": "c882c0d53641a399",
+          "blank": "f39f40810ff42dae",
+          "passage": "f3b74d0e49d80199",
+          "answer": 5
+        },
+        {
+          "id": "b1cedc51ffb4bad0",
+          "blank": "9e8093f6767c2cf3",
+          "passage": "2f584e3d37afebf9",
+          "answer": 7
+        },
+        {
+          "id": "7300cf82e22e4fa5",
+          "blank": "d12e94e556517684",
+          "passage": "09b0c0cb06d47dcb",
+          "answer": 13
+        },
+        {
+          "id": "31d807811d382188",
+          "blank": "cf0cc5c9042cf339",
+          "passage": "df5509374f2cae84",
+          "answer": 8
+        }
+      ]
+    },
+    {
+      "title": "Helsinki",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 33,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "847f0bf60d24383a",
+          "blank": "d216a20975c12ade",
+          "passage": "633b797712678caa",
+          "answer": 0
+        },
+        {
+          "id": "b3871271d24a62b6",
+          "blank": "aec660118b454ba9",
+          "passage": "ce684a0c2d15c007",
+          "answer": 1
+        },
+        {
+          "id": "e03c26357ee532f9",
+          "blank": "3eebdb2f35c67caa",
+          "passage": "f9d7b247710a158b",
+          "answer": 2
+        },
+        {
+          "id": "9cc07c0e58370996",
+          "blank": "97b167b9744c372b",
+          "passage": "0a132cc29df36a16",
+          "answer": 3
+        },
+        {
+          "id": "6620442487c5bed1",
+          "blank": "dec3e5d986d357d2",
+          "passage": "a98694189d7eb13a",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Helsinki",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 47,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "f5e72eb9df80c071",
+          "blank": "2ad8541cc1740f36",
+          "passage": "3c751ff905665244",
+          "answer": 5
+        },
+        {
+          "id": "376b4b810567bd5a",
+          "blank": "fdd32ed1c321659c",
+          "passage": "a027baa96e88e745",
+          "answer": 6
+        },
+        {
+          "id": "92d63e05c963d17b",
+          "blank": "caf5efd1dd217a39",
+          "passage": "4340ae3911c41bb3",
+          "answer": 7
+        },
+        {
+          "id": "1b3bcccd8f4578b7",
+          "blank": "f714664c6a0f9ba9",
+          "passage": "ded059738d1ee9d4",
+          "answer": 8
+        },
+        {
+          "id": "214ee4066c19b8ea",
+          "blank": "d78e09744b52bad1",
+          "passage": "a7553607e079e125",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Helsinki",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 32,
+      "max": 10,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "52934fdb5661484a",
+          "blank": "46552b16d61fdbb7",
+          "passage": "30cf0980e50789cc",
+          "answer": 10
+        },
+        {
+          "id": "ac3208896183856d",
+          "blank": "82ab7f7e1879b4ce",
+          "passage": "9ed2e867368fbed3",
+          "answer": 11
+        },
+        {
+          "id": "18eb13e802f58d2e",
+          "blank": "fe0dd400aec7443e",
+          "passage": "482cdecec1b24ad1",
+          "answer": 12
+        },
+        {
+          "id": "bf8d1f1db4587518",
+          "blank": "e6066359df6fa266",
+          "passage": "79fbfba1dfbb4301",
+          "answer": 13
+        },
+        {
+          "id": "02fb0ca6f121440a",
+          "blank": "7445e8686b6aeed7",
+          "passage": "e3ddd167334f4e56",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Helsinki",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 32,
+      "max": 10,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "52934fdb5661484a",
+          "blank": "46552b16d61fdbb7",
+          "passage": "30cf0980e50789cc",
+          "answer": 10
+        },
+        {
+          "id": "ac3208896183856d",
+          "blank": "82ab7f7e1879b4ce",
+          "passage": "9ed2e867368fbed3",
+          "answer": 11
+        },
+        {
+          "id": "18eb13e802f58d2e",
+          "blank": "fe0dd400aec7443e",
+          "passage": "482cdecec1b24ad1",
+          "answer": 12
+        },
+        {
+          "id": "bf8d1f1db4587518",
+          "blank": "e6066359df6fa266",
+          "passage": "79fbfba1dfbb4301",
+          "answer": 13
+        },
+        {
+          "id": "02fb0ca6f121440a",
+          "blank": "7445e8686b6aeed7",
+          "passage": "e3ddd167334f4e56",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Helsinki",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 1,
+      "chars": 41,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "f5e72eb9df80c071",
+          "blank": "2ad8541cc1740f36",
+          "passage": "3c751ff905665244",
+          "answer": 5
+        },
+        {
+          "id": "376b4b810567bd5a",
+          "blank": "fdd32ed1c321659c",
+          "passage": "a027baa96e88e745",
+          "answer": 6
+        },
+        {
+          "id": "92d63e05c963d17b",
+          "blank": "caf5efd1dd217a39",
+          "passage": "4340ae3911c41bb3",
+          "answer": 7
+        },
+        {
+          "id": "212615d3fbcb4597",
+          "blank": "08f080809a409b0d",
+          "passage": "38de9207d52379c6",
+          "answer": 2
+        },
+        {
+          "id": "1b3bcccd8f4578b7",
+          "blank": "f714664c6a0f9ba9",
+          "passage": "ded059738d1ee9d4",
+          "answer": 8
+        }
+      ]
+    },
+    {
+      "title": "Bluegrass music",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 38,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "6db318b22dd3cad8",
+          "blank": "9189ce2d52eb7f03",
+          "passage": "05112ae8a03a8506",
+          "answer": 0
+        },
+        {
+          "id": "78bdda28fbc2e4de",
+          "blank": "30580164d43a1838",
+          "passage": "d2b9f0cdb3e9415b",
+          "answer": 1
+        },
+        {
+          "id": "c160683fd0ddb405",
+          "blank": "eea0e7284ecec13f",
+          "passage": "451b680388001357",
+          "answer": 2
+        },
+        {
+          "id": "05e7393369ea909b",
+          "blank": "22a3e122280d5f19",
+          "passage": "c0efe6f66a8d7280",
+          "answer": 3
+        },
+        {
+          "id": "982d4a39f2ab35d5",
+          "blank": "bf7e9002ccf2877b",
+          "passage": "87975da3db3dca3e",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Bluegrass music",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 1,
+      "chars": 38,
+      "max": 16,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "4dc3ac766c24301b",
+          "blank": "1162fa765aaa7877",
+          "passage": "37790677a02c41cc",
+          "answer": 5
+        },
+        {
+          "id": "04651900ac6e7c38",
+          "blank": "742aeedd918b4208",
+          "passage": "bb08fd5ddcb039a5",
+          "answer": 6
+        },
+        {
+          "id": "7773f14f312d7d8a",
+          "blank": "8cd309653337fe8c",
+          "passage": "a1b285820fa225f2",
+          "answer": 7
+        },
+        {
+          "id": "5e149a95a9444fe6",
+          "blank": "0f085631ff324a1d",
+          "passage": "3048ebdd767b4862",
+          "answer": 8
+        },
+        {
+          "id": "40b39342ced7310f",
+          "blank": "d64897946d87edcb",
+          "passage": "76517626df44676c",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Bluegrass music",
+      "level": "Hard",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": []
+    },
+    {
+      "title": "Bluegrass music",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 48,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "841f8cf5a7702754",
+          "blank": "0d032e5068dbd161",
+          "passage": "ac9a98d96406ca26",
+          "answer": 7
+        },
+        {
+          "id": "6db318b22dd3cad8",
+          "blank": "9189ce2d52eb7f03",
+          "passage": "05112ae8a03a8506",
+          "answer": 0
+        },
+        {
+          "id": "c160683fd0ddb405",
+          "blank": "eea0e7284ecec13f",
+          "passage": "451b680388001357",
+          "answer": 2
+        },
+        {
+          "id": "982d4a39f2ab35d5",
+          "blank": "bf7e9002ccf2877b",
+          "passage": "87975da3db3dca3e",
+          "answer": 4
+        },
+        {
+          "id": "04651900ac6e7c38",
+          "blank": "742aeedd918b4208",
+          "passage": "bb08fd5ddcb039a5",
+          "answer": 6
+        }
+      ]
+    },
+    {
+      "title": "Bluegrass music",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 1,
+      "chars": 38,
+      "max": 16,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "4dc3ac766c24301b",
+          "blank": "1162fa765aaa7877",
+          "passage": "37790677a02c41cc",
+          "answer": 5
+        },
+        {
+          "id": "04651900ac6e7c38",
+          "blank": "742aeedd918b4208",
+          "passage": "bb08fd5ddcb039a5",
+          "answer": 6
+        },
+        {
+          "id": "7773f14f312d7d8a",
+          "blank": "8cd309653337fe8c",
+          "passage": "a1b285820fa225f2",
+          "answer": 7
+        },
+        {
+          "id": "5e149a95a9444fe6",
+          "blank": "0f085631ff324a1d",
+          "passage": "3048ebdd767b4862",
+          "answer": 8
+        },
+        {
+          "id": "40b39342ced7310f",
+          "blank": "d64897946d87edcb",
+          "passage": "76517626df44676c",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Tour de France",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 56,
+      "max": 22,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "e624b03f7c8079ff",
+          "blank": "a12345903c923632",
+          "passage": "2f136ef7d898c51b",
+          "answer": 0
+        },
+        {
+          "id": "ed7be12ffe49ba03",
+          "blank": "d660f5e80d96342e",
+          "passage": "50205d8377aefd37",
+          "answer": 1
+        },
+        {
+          "id": "570cb56f84dca987",
+          "blank": "06b01132bab6db98",
+          "passage": "fb08ba42cd7d5f51",
+          "answer": 2
+        },
+        {
+          "id": "f8bba0421d3f53cf",
+          "blank": "18f8035c64ac400b",
+          "passage": "54d6bca7b2f02ad2",
+          "answer": 3
+        },
+        {
+          "id": "886c9a99283a3eea",
+          "blank": "11a743678132c482",
+          "passage": "7e6fe7565e66b53a",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Tour de France",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 47,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "06885a6ecae1c9b6",
+          "blank": "cb28ef869deaabd5",
+          "passage": "910ab12198248937",
+          "answer": 5
+        },
+        {
+          "id": "9d0c1b6b8988dc4d",
+          "blank": "aa30071f5d6f15a7",
+          "passage": "7c4c91712b46d87b",
+          "answer": 6
+        },
+        {
+          "id": "44b582bf2d37101c",
+          "blank": "469693a073efb84c",
+          "passage": "16689135bee1404b",
+          "answer": 7
+        },
+        {
+          "id": "c9f59226b675e966",
+          "blank": "d6ec66fac5fb3810",
+          "passage": "c2fd54f63821a728",
+          "answer": 8
+        },
+        {
+          "id": "a7d27d2c31d18c61",
+          "blank": "0b41504c832f877f",
+          "passage": "2ef1e75af657c9e7",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Tour de France",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 36,
+      "max": 11,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 2,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "a75a98047c6e9b6b",
+          "blank": "e0a2335a91793c83",
+          "passage": "5f110ccd4ae410d0",
+          "answer": 10
+        },
+        {
+          "id": "75dc65a985fd1fa7",
+          "blank": "264e39c7de356403",
+          "passage": "807c113604666c33",
+          "answer": 11
+        },
+        {
+          "id": "dc7c22a4211d0898",
+          "blank": "d585a57c83a9ebb6",
+          "passage": "8363771d7c4d7892",
+          "answer": 12
+        },
+        {
+          "id": "b3b51eb0e08e6e0d",
+          "blank": "d2c57f4b847c541e",
+          "passage": "f8449b7a17d77a42",
+          "answer": 13
+        },
+        {
+          "id": "84125bbc6090e991",
+          "blank": "f5f6def406ae6cba",
+          "passage": "11714bf1461a00d2",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Tour de France",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 36,
+      "max": 11,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 2,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "a75a98047c6e9b6b",
+          "blank": "e0a2335a91793c83",
+          "passage": "5f110ccd4ae410d0",
+          "answer": 10
+        },
+        {
+          "id": "75dc65a985fd1fa7",
+          "blank": "264e39c7de356403",
+          "passage": "807c113604666c33",
+          "answer": 11
+        },
+        {
+          "id": "dc7c22a4211d0898",
+          "blank": "d585a57c83a9ebb6",
+          "passage": "8363771d7c4d7892",
+          "answer": 12
+        },
+        {
+          "id": "b3b51eb0e08e6e0d",
+          "blank": "d2c57f4b847c541e",
+          "passage": "f8449b7a17d77a42",
+          "answer": 13
+        },
+        {
+          "id": "84125bbc6090e991",
+          "blank": "f5f6def406ae6cba",
+          "passage": "11714bf1461a00d2",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Tour de France",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 47,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "06885a6ecae1c9b6",
+          "blank": "cb28ef869deaabd5",
+          "passage": "910ab12198248937",
+          "answer": 5
+        },
+        {
+          "id": "9d0c1b6b8988dc4d",
+          "blank": "aa30071f5d6f15a7",
+          "passage": "7c4c91712b46d87b",
+          "answer": 6
+        },
+        {
+          "id": "44b582bf2d37101c",
+          "blank": "469693a073efb84c",
+          "passage": "16689135bee1404b",
+          "answer": 7
+        },
+        {
+          "id": "c9f59226b675e966",
+          "blank": "d6ec66fac5fb3810",
+          "passage": "c2fd54f63821a728",
+          "answer": 8
+        },
+        {
+          "id": "a7d27d2c31d18c61",
+          "blank": "0b41504c832f877f",
+          "passage": "2ef1e75af657c9e7",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Sydney Harbour Bridge",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 48,
+      "max": 24,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "7e53b388199c6461",
+          "blank": "15f7ba22379a5bb6",
+          "passage": "d86f7464cf0bf907",
+          "answer": 0
+        },
+        {
+          "id": "cbdd6e98e7873e12",
+          "blank": "457f61f0fc0632a8",
+          "passage": "5824d1f884cdd49a",
+          "answer": 1
+        },
+        {
+          "id": "ff17a5986d3d24d4",
+          "blank": "3e7e4761f727f118",
+          "passage": "a83c7b4ac1c15973",
+          "answer": 2
+        },
+        {
+          "id": "b114f39cd059de92",
+          "blank": "54e01d953bfce778",
+          "passage": "21789e2393e166db",
+          "answer": 3
+        },
+        {
+          "id": "e5d4862b11d1dfe4",
+          "blank": "5ff251aee81b7e10",
+          "passage": "a27e1699924a5d34",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Sydney Harbour Bridge",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 45,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "422c3cfe4ccd2c9a",
+          "blank": "2f359e5a493af89d",
+          "passage": "f93247a55ca1bc51",
+          "answer": 5
+        },
+        {
+          "id": "31de14fd7366b6e3",
+          "blank": "348a0ff7e503c5f0",
+          "passage": "3654d477ecf3e414",
+          "answer": 6
+        },
+        {
+          "id": "cff21f5021664b20",
+          "blank": "3d14d31239fa60ee",
+          "passage": "37939da281f97368",
+          "answer": 7
+        },
+        {
+          "id": "24ddbd5352a727e8",
+          "blank": "76b3273bdf8e0225",
+          "passage": "8e65b1bcc571850c",
+          "answer": 8
+        },
+        {
+          "id": "05b610a1ac060dc3",
+          "blank": "7fe627e51807863b",
+          "passage": "ddf3615dee36b6d0",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Sydney Harbour Bridge",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 54,
+      "max": 14,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "5d3414a25d1b623f",
+          "blank": "6e1bc2aa1496aab8",
+          "passage": "770934f4e0a45994",
+          "answer": 10
+        },
+        {
+          "id": "0b7b4cd1360773f1",
+          "blank": "ba9b9ad6b59d41f9",
+          "passage": "30c83869b4e0120f",
+          "answer": 11
+        },
+        {
+          "id": "d2695052055a633b",
+          "blank": "c8f01e2d2a829a77",
+          "passage": "63eb2191f2e0409d",
+          "answer": 12
+        },
+        {
+          "id": "d2e51921d29a6ff1",
+          "blank": "d3acd7a92d7537dd",
+          "passage": "400da785a59c3449",
+          "answer": 13
+        },
+        {
+          "id": "e0ec8f3413fbbc03",
+          "blank": "b1124738896d5e77",
+          "passage": "a3d3f8b7c29ad1c1",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Sydney Harbour Bridge",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 45,
+      "max": 14,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "5d3414a25d1b623f",
+          "blank": "6e1bc2aa1496aab8",
+          "passage": "770934f4e0a45994",
+          "answer": 10
+        },
+        {
+          "id": "24678dd7ef668ff5",
+          "blank": "9f88957e530db1ed",
+          "passage": "b3c9fb35e8fbfcab",
+          "answer": 9
+        },
+        {
+          "id": "0b7b4cd1360773f1",
+          "blank": "ba9b9ad6b59d41f9",
+          "passage": "30c83869b4e0120f",
+          "answer": 11
+        },
+        {
+          "id": "d2695052055a633b",
+          "blank": "c8f01e2d2a829a77",
+          "passage": "63eb2191f2e0409d",
+          "answer": 12
+        },
+        {
+          "id": "d2e51921d29a6ff1",
+          "blank": "d3acd7a92d7537dd",
+          "passage": "400da785a59c3449",
+          "answer": 13
+        }
+      ]
+    },
+    {
+      "title": "Sydney Harbour Bridge",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 45,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "422c3cfe4ccd2c9a",
+          "blank": "2f359e5a493af89d",
+          "passage": "f93247a55ca1bc51",
+          "answer": 5
+        },
+        {
+          "id": "31de14fd7366b6e3",
+          "blank": "348a0ff7e503c5f0",
+          "passage": "3654d477ecf3e414",
+          "answer": 6
+        },
+        {
+          "id": "cff21f5021664b20",
+          "blank": "3d14d31239fa60ee",
+          "passage": "37939da281f97368",
+          "answer": 7
+        },
+        {
+          "id": "24ddbd5352a727e8",
+          "blank": "76b3273bdf8e0225",
+          "passage": "8e65b1bcc571850c",
+          "answer": 8
+        },
+        {
+          "id": "05b610a1ac060dc3",
+          "blank": "7fe627e51807863b",
+          "passage": "ddf3615dee36b6d0",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Phonograph record",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 3,
+      "chars": 27,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "2783d34ff65e2385",
+          "blank": "0636042caa4d84f4",
+          "passage": "4b30ce5720ce169f",
+          "answer": 0
+        },
+        {
+          "id": "64645f3bd7aa2db5",
+          "blank": "63fbd029f37d00e0",
+          "passage": "103924c5aa747bd2",
+          "answer": 1
+        },
+        {
+          "id": "93513fefd4d0da73",
+          "blank": "a6a6aeed69d71610",
+          "passage": "6ad7ab877c51803b",
+          "answer": 2
+        },
+        {
+          "id": "389230c2237eb09f",
+          "blank": "8d00a6fd055e4906",
+          "passage": "a4dffc6fc47861bb",
+          "answer": 3
+        },
+        {
+          "id": "99ae7fde54bf6e2a",
+          "blank": "69d70d0fae715ebb",
+          "passage": "7160e2008bd71211",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Phonograph record",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 2,
+      "long": 0,
+      "weak": 4,
+      "chars": 38,
+      "max": 16,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "b70d210b8edeee4c",
+          "blank": "359ea5f631c736d4",
+          "passage": "765bb22ca86c4236",
+          "answer": 5
+        },
+        {
+          "id": "d05f8bff57f38d28",
+          "blank": "6a81db5a46edce72",
+          "passage": "9c4e5eb0fb40b306",
+          "answer": 6
+        },
+        {
+          "id": "564b346bca558eb4",
+          "blank": "62dae1d12cb5b839",
+          "passage": "6b39a0cdcfdb9c43",
+          "answer": 7
+        },
+        {
+          "id": "a706ad8fed015fb5",
+          "blank": "42130d7364ae9694",
+          "passage": "14c3bd54ba4b9485",
+          "answer": 8
+        },
+        {
+          "id": "72c524856a7715ff",
+          "blank": "eae5c06318237d91",
+          "passage": "d34302d98aff1ff5",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Phonograph record",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 2,
+      "chars": 36,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "11c1d3a8bf1962de",
+          "blank": "aae6481448db7e7a",
+          "passage": "9e55aae91d58efb1",
+          "answer": 10
+        },
+        {
+          "id": "ec6707b75af76339",
+          "blank": "2fa71018f9220357",
+          "passage": "22679385c4a87999",
+          "answer": 11
+        },
+        {
+          "id": "b34ff653e1afab99",
+          "blank": "febd07c84f8ef2bd",
+          "passage": "d48cf8305422748a",
+          "answer": 12
+        },
+        {
+          "id": "d1c16330ab3b2b2a",
+          "blank": "7cc94a839ebb7d03",
+          "passage": "27560cee29f0233c",
+          "answer": 13
+        },
+        {
+          "id": "33d2eac9bba9b2e4",
+          "blank": "3194e5470ab98297",
+          "passage": "3b754cc08f1a2d51",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Phonograph record",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 2,
+      "chars": 36,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "11c1d3a8bf1962de",
+          "blank": "aae6481448db7e7a",
+          "passage": "9e55aae91d58efb1",
+          "answer": 10
+        },
+        {
+          "id": "ec6707b75af76339",
+          "blank": "2fa71018f9220357",
+          "passage": "22679385c4a87999",
+          "answer": 11
+        },
+        {
+          "id": "b34ff653e1afab99",
+          "blank": "febd07c84f8ef2bd",
+          "passage": "d48cf8305422748a",
+          "answer": 12
+        },
+        {
+          "id": "d1c16330ab3b2b2a",
+          "blank": "7cc94a839ebb7d03",
+          "passage": "27560cee29f0233c",
+          "answer": 13
+        },
+        {
+          "id": "33d2eac9bba9b2e4",
+          "blank": "3194e5470ab98297",
+          "passage": "3b754cc08f1a2d51",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Phonograph record",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 2,
+      "long": 0,
+      "weak": 4,
+      "chars": 38,
+      "max": 16,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "b70d210b8edeee4c",
+          "blank": "359ea5f631c736d4",
+          "passage": "765bb22ca86c4236",
+          "answer": 5
+        },
+        {
+          "id": "d05f8bff57f38d28",
+          "blank": "6a81db5a46edce72",
+          "passage": "9c4e5eb0fb40b306",
+          "answer": 6
+        },
+        {
+          "id": "564b346bca558eb4",
+          "blank": "62dae1d12cb5b839",
+          "passage": "6b39a0cdcfdb9c43",
+          "answer": 7
+        },
+        {
+          "id": "a706ad8fed015fb5",
+          "blank": "42130d7364ae9694",
+          "passage": "14c3bd54ba4b9485",
+          "answer": 8
+        },
+        {
+          "id": "72c524856a7715ff",
+          "blank": "eae5c06318237d91",
+          "passage": "d34302d98aff1ff5",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Mona Lisa",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 50,
+      "max": 21,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "e3037dcf9d59b743",
+          "blank": "297a286528a6af65",
+          "passage": "2eacb5d84c087e45",
+          "answer": 0
+        },
+        {
+          "id": "0f94ae86e6d79d31",
+          "blank": "171a5863de0c3371",
+          "passage": "5ae508636856e016",
+          "answer": 1
+        },
+        {
+          "id": "2a0b54d01bba7a45",
+          "blank": "90ad6812ac5a2928",
+          "passage": "b92bf7c6f69b421b",
+          "answer": 2
+        },
+        {
+          "id": "c7c9a7935185d4fe",
+          "blank": "d4723133445a0e68",
+          "passage": "8c2ba88a870ca3b3",
+          "answer": 3
+        },
+        {
+          "id": "f8e8369b76f09eef",
+          "blank": "81e30bcb6ef6ee4c",
+          "passage": "6aeb670b6af15db6",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Mona Lisa",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 77,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d48a3a44b417503b",
+          "blank": "01990d47a174f12a",
+          "passage": "05149c11f846c59b",
+          "answer": 5
+        },
+        {
+          "id": "88c27a22eaf5a420",
+          "blank": "ee15bbab22fd0078",
+          "passage": "c03f0e76fd95c6af",
+          "answer": 6
+        },
+        {
+          "id": "51de6cd5dabe2141",
+          "blank": "a04d0085d1ce3944",
+          "passage": "2dd350bcb601cc1e",
+          "answer": 7
+        },
+        {
+          "id": "1e73784bcab1dda4",
+          "blank": "b87c32b87f93f2f1",
+          "passage": "95e33aefbd83ca23",
+          "answer": 8
+        },
+        {
+          "id": "803d33fee4302ed3",
+          "blank": "a23b769146f6166b",
+          "passage": "822f7554b7c14d64",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Mona Lisa",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 32,
+      "max": 11,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d389661d816d6394",
+          "blank": "5f33173e0a72b3e4",
+          "passage": "be8d65eaee0ad00c",
+          "answer": 10
+        },
+        {
+          "id": "8206d5982bc88e90",
+          "blank": "354f547b086e2aa4",
+          "passage": "ad0255ccd97a5940",
+          "answer": 11
+        },
+        {
+          "id": "51ab171d0b0cd394",
+          "blank": "9472e3e23e0d9976",
+          "passage": "bfed56baa84b4786",
+          "answer": 12
+        },
+        {
+          "id": "f470ff1275efce99",
+          "blank": "efae5cefd434bc44",
+          "passage": "0aa2c630fec8a210",
+          "answer": 13
+        },
+        {
+          "id": "4cb56c949cd3890a",
+          "blank": "26557bcdd74b1d60",
+          "passage": "a2c3cb648e7fae44",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Mona Lisa",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 32,
+      "max": 11,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d389661d816d6394",
+          "blank": "5f33173e0a72b3e4",
+          "passage": "be8d65eaee0ad00c",
+          "answer": 10
+        },
+        {
+          "id": "8206d5982bc88e90",
+          "blank": "354f547b086e2aa4",
+          "passage": "ad0255ccd97a5940",
+          "answer": 11
+        },
+        {
+          "id": "51ab171d0b0cd394",
+          "blank": "9472e3e23e0d9976",
+          "passage": "bfed56baa84b4786",
+          "answer": 12
+        },
+        {
+          "id": "f470ff1275efce99",
+          "blank": "efae5cefd434bc44",
+          "passage": "0aa2c630fec8a210",
+          "answer": 13
+        },
+        {
+          "id": "4cb56c949cd3890a",
+          "blank": "26557bcdd74b1d60",
+          "passage": "a2c3cb648e7fae44",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Mona Lisa",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 77,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d48a3a44b417503b",
+          "blank": "01990d47a174f12a",
+          "passage": "05149c11f846c59b",
+          "answer": 5
+        },
+        {
+          "id": "88c27a22eaf5a420",
+          "blank": "ee15bbab22fd0078",
+          "passage": "c03f0e76fd95c6af",
+          "answer": 6
+        },
+        {
+          "id": "51de6cd5dabe2141",
+          "blank": "a04d0085d1ce3944",
+          "passage": "2dd350bcb601cc1e",
+          "answer": 7
+        },
+        {
+          "id": "1e73784bcab1dda4",
+          "blank": "b87c32b87f93f2f1",
+          "passage": "95e33aefbd83ca23",
+          "answer": 8
+        },
+        {
+          "id": "803d33fee4302ed3",
+          "blank": "a23b769146f6166b",
+          "passage": "822f7554b7c14d64",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Marfa, Texas",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 35,
+      "max": 11,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 1,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "42594da98a81e0d7",
+          "blank": "8b6d20aee7de2c96",
+          "passage": "871992bb45f73a4e",
+          "answer": 0
+        },
+        {
+          "id": "68a175ecabf89af0",
+          "blank": "3021e3ac2e5caa0b",
+          "passage": "0c6d92f5e3148bbc",
+          "answer": 1
+        },
+        {
+          "id": "f810f4c1b947244b",
+          "blank": "e5b7a168ce9dac18",
+          "passage": "4a5d51b412b2a269",
+          "answer": 2
+        },
+        {
+          "id": "6d7469e17066280b",
+          "blank": "cf016678a6ad3521",
+          "passage": "b3d3da60e216c8f6",
+          "answer": 3
+        },
+        {
+          "id": "9aca8132736781db",
+          "blank": "7322eb6e8bf90e4d",
+          "passage": "178be3a4fe8f55a4",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Marfa, Texas",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 60,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "19cd102db05ed25f",
+          "blank": "e476a0dcabe41a66",
+          "passage": "fe0fa3204eaf27f2",
+          "answer": 5
+        },
+        {
+          "id": "78b177ba2a39b398",
+          "blank": "4120d96e483efd5e",
+          "passage": "a6db81e8d25beed0",
+          "answer": 6
+        },
+        {
+          "id": "db3734d002236079",
+          "blank": "fafb2168a75ff0ae",
+          "passage": "db5af878d28fe6b9",
+          "answer": 7
+        },
+        {
+          "id": "92704164a55600ff",
+          "blank": "1eb5dd2a7d5c3962",
+          "passage": "1c4c0c86ea898af4",
+          "answer": 8
+        },
+        {
+          "id": "ba752ea611bdc60f",
+          "blank": "8a51951bfac183a9",
+          "passage": "3a3174da6c955b91",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Marfa, Texas",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 32,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "5c3c59855be0d1d9",
+          "blank": "6822db6d2f8a9686",
+          "passage": "b9c8cf25d812e597",
+          "answer": 10
+        },
+        {
+          "id": "4e4d65a5ab62d856",
+          "blank": "8bf8d33b03addee3",
+          "passage": "ac9cce3012909a20",
+          "answer": 11
+        },
+        {
+          "id": "83b7c02b5cd7197b",
+          "blank": "08ba26b699a4c8d2",
+          "passage": "b968ddfa87aa4261",
+          "answer": 12
+        },
+        {
+          "id": "b7ab2c5917015558",
+          "blank": "60d1e9ee10a80241",
+          "passage": "6b63d3341e3151fa",
+          "answer": 13
+        },
+        {
+          "id": "56d7d983e8084434",
+          "blank": "4b0ce12defd4ea98",
+          "passage": "a65d8bd513a4de24",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Marfa, Texas",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 32,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "5c3c59855be0d1d9",
+          "blank": "6822db6d2f8a9686",
+          "passage": "b9c8cf25d812e597",
+          "answer": 10
+        },
+        {
+          "id": "4e4d65a5ab62d856",
+          "blank": "8bf8d33b03addee3",
+          "passage": "ac9cce3012909a20",
+          "answer": 11
+        },
+        {
+          "id": "83b7c02b5cd7197b",
+          "blank": "08ba26b699a4c8d2",
+          "passage": "b968ddfa87aa4261",
+          "answer": 12
+        },
+        {
+          "id": "b7ab2c5917015558",
+          "blank": "60d1e9ee10a80241",
+          "passage": "6b63d3341e3151fa",
+          "answer": 13
+        },
+        {
+          "id": "56d7d983e8084434",
+          "blank": "4b0ce12defd4ea98",
+          "passage": "a65d8bd513a4de24",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Marfa, Texas",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 63,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 1,
+      "signAccepted": 0,
+      "grouped": 1,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "19cd102db05ed25f",
+          "blank": "e476a0dcabe41a66",
+          "passage": "fe0fa3204eaf27f2",
+          "answer": 5
+        },
+        {
+          "id": "78b177ba2a39b398",
+          "blank": "4120d96e483efd5e",
+          "passage": "a6db81e8d25beed0",
+          "answer": 6
+        },
+        {
+          "id": "db3734d002236079",
+          "blank": "fafb2168a75ff0ae",
+          "passage": "db5af878d28fe6b9",
+          "answer": 7
+        },
+        {
+          "id": "92704164a55600ff",
+          "blank": "1eb5dd2a7d5c3962",
+          "passage": "1c4c0c86ea898af4",
+          "answer": 8
+        },
+        {
+          "id": "cb0dfc0e7fb7e7d2",
+          "blank": "442e7725e9e1f939",
+          "passage": "63c4a5ed699bc881",
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Table Grove, Illinois",
+      "level": "Easy",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Table Grove, Illinois",
+      "level": "Medium",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Table Grove, Illinois",
+      "level": "Hard",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Table Grove, Illinois",
+      "level": "Hard-first",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Table Grove, Illinois",
+      "level": "Medium-first",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Vici, Oklahoma",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 36,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "aa411bdd80387f59",
+          "blank": "09ecf2a6cb43cf86",
+          "passage": "c0f99d20f15a1a60",
+          "answer": 0
+        },
+        {
+          "id": "ff241b9b8cda4e47",
+          "blank": "ba0ef44865dc5e35",
+          "passage": "f38a0a7b906926c0",
+          "answer": 1
+        },
+        {
+          "id": "56e01676b83084af",
+          "blank": "09294dc6efb35e28",
+          "passage": "2b3a29f933a110b2",
+          "answer": 2
+        },
+        {
+          "id": "4d0e40a661e51383",
+          "blank": "5f15764325a86d76",
+          "passage": "c39c364a1bb21e91",
+          "answer": 3
+        },
+        {
+          "id": "7f32bb54efdfb96a",
+          "blank": "fc4adfb26629f796",
+          "passage": "45ee7b3cfcf71f99",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Vici, Oklahoma",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 4,
+      "chars": 22,
+      "max": 9,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 4,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "8087963c0ce4e8f8",
+          "blank": "6f69a204485659ac",
+          "passage": "07e4571976c7dd4e",
+          "answer": 5
+        },
+        {
+          "id": "35f560893cb76e78",
+          "blank": "1c927245471c827b",
+          "passage": "e003c5189bc2ee2a",
+          "answer": 6
+        },
+        {
+          "id": "78594104b7b493eb",
+          "blank": "1479320e2bc0c6f3",
+          "passage": "c6ecfda0a90746dd",
+          "answer": 7
+        },
+        {
+          "id": "3d1d7a1518decbfa",
+          "blank": "19da7e218cff6e64",
+          "passage": "0e08acf5daf4620a",
+          "answer": 8
+        },
+        {
+          "id": "0f75979a1cb67584",
+          "blank": "f15a85189e97e14e",
+          "passage": "4481d8c0b8de466e",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Vici, Oklahoma",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 3,
+      "chars": 17,
+      "max": 4,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 5,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "e4e5e851d8059494",
+          "blank": "be6995012abe76e5",
+          "passage": "3ec00324629686cf",
+          "answer": 10
+        },
+        {
+          "id": "ac56bf92a6d79df3",
+          "blank": "26d75e5bc160e385",
+          "passage": "9670ad72607fb85c",
+          "answer": 11
+        },
+        {
+          "id": "11778f4eac29b3c8",
+          "blank": "9a391c6947a18c5c",
+          "passage": "d504bddaf430eacd",
+          "answer": 12
+        },
+        {
+          "id": "20e46e9f60f891b3",
+          "blank": "0d1ba04ee225414f",
+          "passage": "e5d7b24643e97ad4",
+          "answer": 13
+        },
+        {
+          "id": "98c82bd659931a86",
+          "blank": "d718a2666b2211de",
+          "passage": "60a0fda19516906c",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Vici, Oklahoma",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 3,
+      "chars": 17,
+      "max": 4,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 5,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "e4e5e851d8059494",
+          "blank": "be6995012abe76e5",
+          "passage": "3ec00324629686cf",
+          "answer": 10
+        },
+        {
+          "id": "ac56bf92a6d79df3",
+          "blank": "26d75e5bc160e385",
+          "passage": "9670ad72607fb85c",
+          "answer": 11
+        },
+        {
+          "id": "0f75979a1cb67584",
+          "blank": "f15a85189e97e14e",
+          "passage": "4481d8c0b8de466e",
+          "answer": 9
+        },
+        {
+          "id": "20e46e9f60f891b3",
+          "blank": "0d1ba04ee225414f",
+          "passage": "e5d7b24643e97ad4",
+          "answer": 13
+        },
+        {
+          "id": "98c82bd659931a86",
+          "blank": "d718a2666b2211de",
+          "passage": "60a0fda19516906c",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Vici, Oklahoma",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 4,
+      "chars": 22,
+      "max": 9,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 4,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "11778f4eac29b3c8",
+          "blank": "9a391c6947a18c5c",
+          "passage": "d504bddaf430eacd",
+          "answer": 12
+        },
+        {
+          "id": "8087963c0ce4e8f8",
+          "blank": "6f69a204485659ac",
+          "passage": "07e4571976c7dd4e",
+          "answer": 5
+        },
+        {
+          "id": "78594104b7b493eb",
+          "blank": "1479320e2bc0c6f3",
+          "passage": "c6ecfda0a90746dd",
+          "answer": 7
+        },
+        {
+          "id": "3d1d7a1518decbfa",
+          "blank": "19da7e218cff6e64",
+          "passage": "0e08acf5daf4620a",
+          "answer": 8
+        },
+        {
+          "id": "35f560893cb76e78",
+          "blank": "1c927245471c827b",
+          "passage": "e003c5189bc2ee2a",
+          "answer": 6
+        }
+      ]
+    },
+    {
+      "title": "Haines, Alaska",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 2,
+      "long": 0,
+      "weak": 2,
+      "chars": 33,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "f8ec1f9aa22edaaf",
+          "blank": "89714019a022404d",
+          "passage": "4fe3bf3353677f4b",
+          "answer": 0
+        },
+        {
+          "id": "0e8f5bbbe4ef59a0",
+          "blank": "6393ed63f956ef45",
+          "passage": "74a820debab55bad",
+          "answer": 1
+        },
+        {
+          "id": "b3712d4696d011ca",
+          "blank": "725564281c302cfe",
+          "passage": "702eda4c66b94034",
+          "answer": 2
+        },
+        {
+          "id": "059588c1eafeef00",
+          "blank": "3f8fb2ad2ea35976",
+          "passage": "429712971f79cb7f",
+          "answer": 3
+        },
+        {
+          "id": "43f2fe27cdaf2003",
+          "blank": "461d1fe8baddf67d",
+          "passage": "79692239cad261ca",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Haines, Alaska",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 2,
+      "chars": 40,
+      "max": 14,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "dd0e2da0a19a3242",
+          "blank": "d275576ec9437700",
+          "passage": "962e4ee6ebbb520a",
+          "answer": 5
+        },
+        {
+          "id": "a22dbd23dd574dc1",
+          "blank": "5011620e58d675f3",
+          "passage": "11222811d64fb09c",
+          "answer": 6
+        },
+        {
+          "id": "a8eb7bb4ef40a02d",
+          "blank": "6eb00063e05b1b3d",
+          "passage": "c09b4e1d3afb9a24",
+          "answer": 7
+        },
+        {
+          "id": "92cbe1e8307dd543",
+          "blank": "05249a8d680f7de6",
+          "passage": "18a299ef51d92384",
+          "answer": 8
+        },
+        {
+          "id": "284c56af2a5fef3c",
+          "blank": "340d130ff3ada84a",
+          "passage": "6758ed30a1349cab",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Haines, Alaska",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 36,
+      "max": 20,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 4,
+      "signAccepted": 0,
+      "grouped": 1,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d1a881c6587aa461",
+          "blank": "ac61fc2e058db62e",
+          "passage": "b985ec68da5d2f23",
+          "answer": 10
+        },
+        {
+          "id": "b1708f3d2bb812b9",
+          "blank": "bfdcd9c99a028988",
+          "passage": "0f93565dbfce963c",
+          "answer": 11
+        },
+        {
+          "id": "317f37d5eba1d022",
+          "blank": "57eff8d1892c8ae4",
+          "passage": "ab3e613a1e54ab7c",
+          "answer": 12
+        },
+        {
+          "id": "e0fc19908059fbee",
+          "blank": "342a65da532768b1",
+          "passage": "22c32237f95edc31",
+          "answer": 13
+        },
+        {
+          "id": "cf102887bccae84a",
+          "blank": "6ddded5ded325c29",
+          "passage": "247da9242d82080c",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Haines, Alaska",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 37,
+      "max": 20,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 1,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "d1a881c6587aa461",
+          "blank": "ac61fc2e058db62e",
+          "passage": "b985ec68da5d2f23",
+          "answer": 10
+        },
+        {
+          "id": "1fe5a32f4bf2048e",
+          "blank": "a4b214aa31559b39",
+          "passage": "11222811d64fb09c",
+          "answer": 4
+        },
+        {
+          "id": "317f37d5eba1d022",
+          "blank": "57eff8d1892c8ae4",
+          "passage": "ab3e613a1e54ab7c",
+          "answer": 12
+        },
+        {
+          "id": "e0fc19908059fbee",
+          "blank": "342a65da532768b1",
+          "passage": "22c32237f95edc31",
+          "answer": 13
+        },
+        {
+          "id": "cf102887bccae84a",
+          "blank": "6ddded5ded325c29",
+          "passage": "247da9242d82080c",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Haines, Alaska",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 3,
+      "chars": 34,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "36b4592ed38d9935",
+          "blank": "f8ab16859d78fb24",
+          "passage": "0f93565dbfce963c",
+          "answer": 15
+        },
+        {
+          "id": "dd0e2da0a19a3242",
+          "blank": "d275576ec9437700",
+          "passage": "962e4ee6ebbb520a",
+          "answer": 5
+        },
+        {
+          "id": "a8eb7bb4ef40a02d",
+          "blank": "6eb00063e05b1b3d",
+          "passage": "c09b4e1d3afb9a24",
+          "answer": 7
+        },
+        {
+          "id": "92cbe1e8307dd543",
+          "blank": "05249a8d680f7de6",
+          "passage": "18a299ef51d92384",
+          "answer": 8
+        },
+        {
+          "id": "284c56af2a5fef3c",
+          "blank": "340d130ff3ada84a",
+          "passage": "6758ed30a1349cab",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Lanesboro, Minnesota",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 35,
+      "max": 13,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "6083f71d4def255b",
+          "blank": "54325a64cc8eeb0b",
+          "passage": "76ed2ccd4df8af2a",
+          "answer": 0
+        },
+        {
+          "id": "1a621727efe3808c",
+          "blank": "1bdcf3626d84fe89",
+          "passage": "13b5330ba465a8ac",
+          "answer": 1
+        },
+        {
+          "id": "f3d72e1c7b644727",
+          "blank": "ecc169318eddd10c",
+          "passage": "8e0b19cded4f65db",
+          "answer": 2
+        },
+        {
+          "id": "1511622b4323be6f",
+          "blank": "f3dc06e2e6e8571e",
+          "passage": "406de9d1e9185268",
+          "answer": 3
+        },
+        {
+          "id": "54ace28a4f74af7f",
+          "blank": "1cd4cad986082b94",
+          "passage": "5ba86934b58b48bf",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Lanesboro, Minnesota",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 36,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "fa33ac466cf3ca16",
+          "blank": "a1b5748395f03083",
+          "passage": "a98bf1ce478c264f",
+          "answer": 5
+        },
+        {
+          "id": "cb52f0a483eadd32",
+          "blank": "970024b5bad311b5",
+          "passage": "fb47ac2fa022db9c",
+          "answer": 6
+        },
+        {
+          "id": "3efbf7605d8f5b76",
+          "blank": "0f289e4a9ad5380d",
+          "passage": "d5592b161dd4f581",
+          "answer": 7
+        },
+        {
+          "id": "e85dddbe75b38565",
+          "blank": "0e22782602257b13",
+          "passage": "ba907be05606bb83",
+          "answer": 8
+        },
+        {
+          "id": "9121abe477ce2af6",
+          "blank": "26e9af735272566a",
+          "passage": "be1bf3cc5a944e40",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Lanesboro, Minnesota",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 53,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "38f2a5426b71346c",
+          "blank": "8e13583fe0bfeb34",
+          "passage": "a0df57f51f23b5de",
+          "answer": 10
+        },
+        {
+          "id": "6ceb3c96e8c3b0cb",
+          "blank": "fb401af0e7d4e9f4",
+          "passage": "9f37ef3a7938e3e6",
+          "answer": 11
+        },
+        {
+          "id": "494466e93c56bfb5",
+          "blank": "703e922edbcdacbc",
+          "passage": "05ab194ad369e10b",
+          "answer": 12
+        },
+        {
+          "id": "5c9be64159695116",
+          "blank": "0c2d47d1d35ba233",
+          "passage": "18269fc28b2af21e",
+          "answer": 13
+        },
+        {
+          "id": "968eeee7845d0cc5",
+          "blank": "8642e56911db9499",
+          "passage": "102a8f230ce3dd14",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Lanesboro, Minnesota",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 2,
+      "chars": 53,
+      "max": 17,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 1,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "38f2a5426b71346c",
+          "blank": "8e13583fe0bfeb34",
+          "passage": "a0df57f51f23b5de",
+          "answer": 10
+        },
+        {
+          "id": "6ceb3c96e8c3b0cb",
+          "blank": "fb401af0e7d4e9f4",
+          "passage": "9f37ef3a7938e3e6",
+          "answer": 11
+        },
+        {
+          "id": "494466e93c56bfb5",
+          "blank": "703e922edbcdacbc",
+          "passage": "05ab194ad369e10b",
+          "answer": 12
+        },
+        {
+          "id": "5c9be64159695116",
+          "blank": "0c2d47d1d35ba233",
+          "passage": "18269fc28b2af21e",
+          "answer": 13
+        },
+        {
+          "id": "968eeee7845d0cc5",
+          "blank": "8642e56911db9499",
+          "passage": "102a8f230ce3dd14",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Lanesboro, Minnesota",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 36,
+      "max": 12,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": true,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "fa33ac466cf3ca16",
+          "blank": "a1b5748395f03083",
+          "passage": "a98bf1ce478c264f",
+          "answer": 5
+        },
+        {
+          "id": "cb52f0a483eadd32",
+          "blank": "970024b5bad311b5",
+          "passage": "fb47ac2fa022db9c",
+          "answer": 6
+        },
+        {
+          "id": "3efbf7605d8f5b76",
+          "blank": "0f289e4a9ad5380d",
+          "passage": "d5592b161dd4f581",
+          "answer": 7
+        },
+        {
+          "id": "e85dddbe75b38565",
+          "blank": "0e22782602257b13",
+          "passage": "ba907be05606bb83",
+          "answer": 8
+        },
+        {
+          "id": "9121abe477ce2af6",
+          "blank": "26e9af735272566a",
+          "passage": "be1bf3cc5a944e40",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Silverton, Colorado",
+      "level": "Easy",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 1,
+      "chars": 41,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 3,
+      "signAccepted": 0,
+      "grouped": 1,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "a1b10c634bdc61df",
+          "blank": "a1f05dfc06c8b264",
+          "passage": "8e6ef944bfd13d71",
+          "answer": 0
+        },
+        {
+          "id": "afbc36fe1424eb64",
+          "blank": "53c09f5acd88d138",
+          "passage": "46c6dbb336aa9c22",
+          "answer": 1
+        },
+        {
+          "id": "e1364b3341393a9d",
+          "blank": "78d7c811a5c73512",
+          "passage": "999f16ed5670bc1a",
+          "answer": 2
+        },
+        {
+          "id": "8705e3aba15cd099",
+          "blank": "d0b3246ac1004284",
+          "passage": "5df513a919064376",
+          "answer": 3
+        },
+        {
+          "id": "138df97846b3301c",
+          "blank": "f6f286c32a254279",
+          "passage": "ef023f498414fcf8",
+          "answer": 4
+        }
+      ]
+    },
+    {
+      "title": "Silverton, Colorado",
+      "level": "Medium",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 40,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "0603f71303da3492",
+          "blank": "ae005cab908f042f",
+          "passage": "66d6ec9dec9e6ec9",
+          "answer": 5
+        },
+        {
+          "id": "b2af810f5a77881a",
+          "blank": "40c0b2338520904d",
+          "passage": "95c827083475296c",
+          "answer": 6
+        },
+        {
+          "id": "ae2f318981d78700",
+          "blank": "1c39f9a7df575d97",
+          "passage": "87ebeb958d07e7ec",
+          "answer": 7
+        },
+        {
+          "id": "64bf53aceab83b94",
+          "blank": "fad6eec080135ff3",
+          "passage": "ea794ffbf1081a7c",
+          "answer": 8
+        },
+        {
+          "id": "421c8c1e946e839a",
+          "blank": "c75be7404a092d26",
+          "passage": "6e77ef5e817f0690",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Silverton, Colorado",
+      "level": "Hard",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 0,
+      "chars": 60,
+      "max": 21,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "3e1b1de4102836d2",
+          "blank": "4f696b6345336d8c",
+          "passage": "26b6f2e3df817352",
+          "answer": 10
+        },
+        {
+          "id": "dd52ca68b0aa93a2",
+          "blank": "39d75d2c1affbc65",
+          "passage": "951e15157c2231e0",
+          "answer": 11
+        },
+        {
+          "id": "63bf7a67aacdb870",
+          "blank": "cb43b8c420ae0f11",
+          "passage": "280317966856bfed",
+          "answer": 12
+        },
+        {
+          "id": "6020f8f834fc4f23",
+          "blank": "5a0c39ba6d4375ed",
+          "passage": "f1b5620c45c4a9ed",
+          "answer": 13
+        },
+        {
+          "id": "26633e28ff5977d6",
+          "blank": "baa2dd12040aa09a",
+          "passage": "8fd33e3f984f72d1",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Silverton, Colorado",
+      "level": "Hard-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 1,
+      "long": 0,
+      "weak": 0,
+      "chars": 60,
+      "max": 21,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "3e1b1de4102836d2",
+          "blank": "4f696b6345336d8c",
+          "passage": "26b6f2e3df817352",
+          "answer": 10
+        },
+        {
+          "id": "dd52ca68b0aa93a2",
+          "blank": "39d75d2c1affbc65",
+          "passage": "951e15157c2231e0",
+          "answer": 11
+        },
+        {
+          "id": "63bf7a67aacdb870",
+          "blank": "cb43b8c420ae0f11",
+          "passage": "280317966856bfed",
+          "answer": 12
+        },
+        {
+          "id": "6020f8f834fc4f23",
+          "blank": "5a0c39ba6d4375ed",
+          "passage": "f1b5620c45c4a9ed",
+          "answer": 13
+        },
+        {
+          "id": "26633e28ff5977d6",
+          "blank": "baa2dd12040aa09a",
+          "passage": "8fd33e3f984f72d1",
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "title": "Silverton, Colorado",
+      "level": "Medium-first",
+      "status": "played",
+      "count": 5,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 3,
+      "chars": 40,
+      "max": 15,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 2,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": true,
+      "prompts": [
+        {
+          "id": "0603f71303da3492",
+          "blank": "ae005cab908f042f",
+          "passage": "66d6ec9dec9e6ec9",
+          "answer": 5
+        },
+        {
+          "id": "b2af810f5a77881a",
+          "blank": "40c0b2338520904d",
+          "passage": "95c827083475296c",
+          "answer": 6
+        },
+        {
+          "id": "ae2f318981d78700",
+          "blank": "1c39f9a7df575d97",
+          "passage": "87ebeb958d07e7ec",
+          "answer": 7
+        },
+        {
+          "id": "64bf53aceab83b94",
+          "blank": "fad6eec080135ff3",
+          "passage": "ea794ffbf1081a7c",
+          "answer": 8
+        },
+        {
+          "id": "421c8c1e946e839a",
+          "blank": "c75be7404a092d26",
+          "passage": "6e77ef5e817f0690",
+          "answer": 9
+        }
+      ]
+    },
+    {
+      "title": "Franklin",
+      "level": "Easy",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Franklin",
+      "level": "Medium",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Franklin",
+      "level": "Hard",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Franklin",
+      "level": "Hard-first",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": false,
+      "prompts": []
+    },
+    {
+      "title": "Franklin",
+      "level": "Medium-first",
+      "status": "refused",
+      "count": 0,
+      "ambiguous": 0,
+      "exposed": 0,
+      "dense": 0,
+      "long": 0,
+      "weak": 0,
+      "chars": 0,
+      "max": 0,
+      "near": 0,
+      "reuse": 0,
+      "canonicalMiss": 0,
+      "extraAccepted": 0,
+      "signed": 0,
+      "signAccepted": 0,
+      "grouped": 0,
+      "compactMiss": 0,
+      "dates": 0,
+      "isoMiss": 0,
+      "crossLevelNear": 0,
+      "short": false,
+      "firstGame": false,
+      "prompts": []
+    }
+  ]
+}

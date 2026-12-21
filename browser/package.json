@@ -1,0 +1,27 @@
+{
+  "name": "treydmark-trivia",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/play.mjs",
+    "quality:custom": "node quality/index/custom.mjs && node quality/index/custom.mjs --related",
+    "quality:index": "node quality/index/prepare.mjs && node quality/index/evaluate.mjs",
+    "quality:detection": "node quality/clarity/summary.mjs --detection && node quality/clarity/summary.mjs --antecedents",
+    "quality:replacements": "node quality/clarity/summary.mjs --replacements && node quality/clarity/summary.mjs --actors",
+    "quality:subjects": "node quality/clarity/summary.mjs --subjects && node quality/clarity/summary.mjs --identities",
+    "quality:clauses": "node quality/clarity/summary.mjs --clauses && node quality/clarity/summary.mjs --relations",
+    "quality:referents": "node quality/clarity/summary.mjs --referents && node quality/clarity/summary.mjs --objects && node quality/clarity/summary.mjs --specificity",
+    "quality:anchors": "node quality/clarity/summary.mjs --anchors && node quality/clarity/summary.mjs --balance && node quality/clarity/summary.mjs --history",
+    "quality:context": "node quality/clarity/summary.mjs --context && node quality/clarity/summary.mjs --subject && node quality/clarity/summary.mjs --variety",
+    "quality:clarity": "node quality/clarity/summary.mjs && node quality/clarity/summary.mjs --confirm",
+    "quality": "node quality/summary.mjs",
+    "test:live": "node tests/topic-browser.mjs --live"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}
