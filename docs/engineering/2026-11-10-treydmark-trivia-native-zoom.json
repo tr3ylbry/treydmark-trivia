@@ -1,0 +1,45 @@
+{
+  "stage": "Renamed-asset native zoom follow-up",
+  "date": "2026-11-10",
+  "status": "in-progress-awaiting-user-focus-not-verified",
+  "candidate": {
+    "jarSha256": "1b0ba1c6d618cea3db91427b9e287f93c80f7227e334521546f742aa502d0346",
+    "inventorySha256": "972c155dd8b4ff6646f16f0897c9b79bffb45af7b8e64af1cf25064fb30a7585",
+    "pack": "1.0.3",
+    "sources": "1.0.2"
+  },
+  "scope": "Isolated C2 HTTP rendering fixture; not production HTTPS/security/cookie verification",
+  "fixtureAssetMatch": true,
+  "nativeZoomVerified": false,
+  "actual200PercentCompleted": false,
+  "actual400PercentCompleted": false,
+  "procedure": {
+    "directExtensionNavigation": "Rejected 403 by unchanged origin check",
+    "normalSameSiteLink": "Loaded app successfully from owned static loopback navigation page; no guard or application change",
+    "tabShortcutAttempt": "DPR2 and widths unchanged; not counted as native browser zoom",
+    "handoff": "User asked to bring owned Treydmark Trivia Chrome tab at http://127.0.0.1:8823/ to front and reply Ready; awaiting response"
+  },
+  "privateEvidence": "drafts/local/treydmark-trivia-native-zoom-2026-11-10",
+  "screenshotSha256": "cccd436275ded6e1bad1fd015799f9950e8ed24701d51f5a7a8e0e3469070eb5",
+  "priorJavaNodeNotRerun": {
+    "java": 474,
+    "node": 31
+  },
+  "preservation": {
+    "allStartingNonignoredFilesUnchanged": true,
+    "startingFiles": 548,
+    "applicationContentParticipantRecordsAndOldMediaUnchanged": true
+  },
+  "ownedListeners": {
+    "8823": "Isolated byte-matched HTTP player with new QA saves",
+    "8824": "Static same-site navigation page, no private-file serving"
+  },
+  "listenersState": "Retained only for current user handoff; loopback-only, not public hosting",
+  "browserTabState": "Owned Chrome tab marked handoff; no unrelated origin access or certificate-warning bypass",
+  "liveModelCalls": 0,
+  "paidCalls": 0,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "published": false
+}

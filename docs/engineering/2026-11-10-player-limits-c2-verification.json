@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-10",
+  "branch": "feat/public-showcase",
+  "baseCommit": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "revisionScope": "Preserved uncommitted Solar, scope and C1 work plus fingerprinted C2 changes. No commit, push or deployment.",
+  "implementation": {
+    "config": "data/releases/solar-standard-c2/game.json",
+    "configInventoryVersion": "1.1.0",
+    "sourcePackVersion": "1.0.2",
+    "clues": 5,
+    "documents": 8,
+    "topicId": "solar-system-exploration",
+    "difficulty": "standard",
+    "serverFiles": 13,
+    "publicAssets": 5,
+    "publicAssetsUnchanged": true,
+    "c1InventoryUnchanged": "f110649ede797aa3abd9e01b84977a99d35f8a5d7a9f69c080ecd22d0b8a2b6d",
+    "c2InventorySha256": "2b7d55ff3a2d9a88893c8634a38a658e641d3dac2f858d4362d1719dd4d74d63",
+    "peerSessionCap": 6,
+    "softTotalCap": 24,
+    "hardStoreCapUnchanged": 32,
+    "absoluteSessionHours": 2,
+    "peerStartsPerMinute": 3,
+    "globalStartsPerMinute": 12,
+    "peerBookkeepingCap": 128,
+    "httpWorkers": 4,
+    "httpQueue": 16,
+    "httpQueueMs": 1000,
+    "connections": 48,
+    "headerAndBodySeconds": 5,
+    "responseSeconds": 10,
+    "searchWorkers": 1,
+    "searchQueue": 8,
+    "searchWaitMs": 2000,
+    "searchRunMs": 5000,
+    "forwardedHeadersTrusted": false,
+    "requestWorkshopSurfaces": false,
+    "assistanceEnabled": false
+  },
+  "verification": {
+    "startingJavaTests": 378,
+    "finalJavaTests": 406,
+    "newTests": 28,
+    "focusedUnitTests": 22,
+    "focusedHttpTests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "nodeTests": 14,
+    "packaging": "passed",
+    "javaCommand": "env CLUELAB_ASSISTANCE_ENABLED=false mvn -o -B -ntp clean verify",
+    "javaLog": "/private/tmp/cluelab-c2-final-frozen-2026-11-10.log",
+    "nodeCommand": "env CLUELAB_ASSISTANCE_ENABLED=false node --test tools/prepare-external-challenge.test.mjs tools/review-external-challenge.test.mjs tools/player-presentation.test.mjs",
+    "jdk": "Temurin 21.0.13",
+    "node": "24.14.1",
+    "jarSha256": "0fd9ace4f429105186473f2e1e11aab2e687b27c81a1c9d222f9d6bf87be0ffb",
+    "jarAssetsMatchInventory": true,
+    "privateContentOrTestFixturesInJar": 0,
+    "releaseVerification": "C1 and C2 inventories pass; deterministic C2 prepare retry; private C1/source/pack files unchanged; normal catalog validates; C2 catalog and source-only index validate.",
+    "realTransport": "Forked JDK21 fixtures: two HTTP workers/two queue slots; slow headers and bodies close under two-second timeout plus timer tick (asserted below six seconds), no saved-state change; overflow connection closes; parsed expired queue returns503/Retry-After2.",
+    "admission": "Three same-peer real HTTP creations, repeated429 with Retry-After and no Set-Cookie/save mutation, forwarding forgery ignored, malformed/unknown cookies remain410, confirmed new identities share limits, foreign reads/answers denied; restart preserves owner. Unit tests cover six per peer/24 global, window cleanup/global rate/capacity and durable binding/expiry.",
+    "search": "Test-only interrupt-ignoring engine stays one invocation/worker, queued jobs expire without dispatch, rejected queue seals unavailable, canceled timers removed, late result does not change receipt/evidence. Separate queued-then-success and stale-timeout generation/monotonic deadline tests.",
+    "browser": {
+      "launcher": "Actual main.GameServer, C2 JVM startup flags, owned8813, fresh separate QA store; no test-only engine in normal UI.",
+      "normalGame": {
+        "score": [
+          400,
+          500
+        ],
+        "aliasesAndWrongAnswers": true,
+        "hintsAndKeyboard": true,
+        "reviewRows": 5,
+        "sourceLinks": 40,
+        "missedFilter": true,
+        "privatePreRevealFieldsAbsent": true
+      },
+      "lostDelivery": [
+        "start",
+        "answer",
+        "advance",
+        "fifth-answer-completion",
+        "replay"
+      ],
+      "processRestart": {
+        "exactPublicStateEqual": true,
+        "existingCookieAndTarget": true,
+        "offlineActionFocus": "retry",
+        "recoveredScoredFocus": "outcome"
+      },
+      "realAdmission": {
+        "cookieFreeStatuses": [
+          200,
+          200,
+          200,
+          429
+        ],
+        "retryAfterSeconds": 60,
+        "phoneErrorNoOverflow": true,
+        "keyboardRetryFocus": "retry",
+        "existingGameRecoveredDuringPressure": true,
+        "laterRetryCreatesSeparateEmptySession": true
+      },
+      "failureReplay": {
+        "score": [
+          500,
+          100
+        ],
+        "firstCommitmentRetained": true,
+        "laterUnavailableIndexClues": 4,
+        "actualNewIndexTemporarilyMoved": true,
+        "indexFilesRestoredByteForByte": true,
+        "earlierReceiptUnchanged": true
+      },
+      "finalBuildSmoke": {
+        "score": [
+          0,
+          500
+        ],
+        "restoredIndexHealthy": true,
+        "earlierReceiptsRecovered": true,
+        "sourceLinks": 40,
+        "completedFocus": "game-outcome",
+        "excludedPrivateOperatorPaths404": 8
+      },
+      "viewports": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "ownedServersStopped": true,
+      "ownedBrowserContextsClosed": 2,
+      "retainedArtifacts": "data/releases/solar-standard-c2; indexes/player-release/solar-standard-c2; drafts/local/solar-release-c2-verification-games",
+      "retainedQaSessions": 6,
+      "saveMode": "0600",
+      "allSessionExpiriesRemainExactlyTwoHours": true
+    },
+    "preservation": {
+      "startingNonignoredFiles": 383,
+      "unchangedStartingFiles": 373,
+      "intentionallyChangedStartingFiles": [
+        "docs/INITIAL-PUBLIC-RELEASE.md",
+        "docs/PLAYER-RELEASE.md",
+        "docs/PUBLIC-RELEASE-PLAN.md",
+        "src/main/PlayerRelease.java",
+        "README.md",
+        "docs/DURABLE-GAMES.md",
+        "src/main/GameConfig.java",
+        "src/main/GameServer.java",
+        "src/main/GameService.java",
+        "src/main/GameState.java"
+      ],
+      "originalC1BundleAndAllFivePublicAssetBytesUnchanged": true,
+      "normalCatalogAndFrozenDraftPackSourceBenchmarksUnchanged": true,
+      "astronautsVersusAliensChanged": false
+    },
+    "sourceFingerprints": {
+      "src/main/PlayerHttpExecutor.java": "6a491c1f6bd50ae66f184931b2cbd32544b19a00c99b346f9f74f4130f3ed0d0",
+      "src/main/PlayerLimits.java": "1fa81f412e07ab5e41ed14ebd57a359bcdd2f750a94bbf267e3288dd3aa68145",
+      "src/main/PlayerRelease.java": "b19e6fe33aaf0d82732616aa25b8bcbd8ee0683443670aa84daabd0d06ddedcf",
+      "src/main/VisitorAdmission.java": "8ef37ceee98a7a7a9168010a126bb0233b94a39ea9047b563a410615753dbe0e",
+      "src/test/java/main/PlayerLimitsFixtureServer.java": "99f6df3701ac8c758d8709e4f7755d0e11db1e645d0d16900100b42939e60791",
+      "src/test/java/main/PlayerLimitsHttpTest.java": "4be40709842e0cad284f7a62edf1326e4649da23ff04931f3068f52d864387e4",
+      "src/test/java/main/PlayerLimitsTest.java": "73445b5d08a0bc9d1e6cba51a04f215f355a28d37605fc567fbc9bca9f639702",
+      "src/main/GameConfig.java": "c42c3aae7be7bbf790c1ed0ba942b0dddc8a8ad6a635fc36c93b6986a7630549",
+      "src/main/GameContent.java": "34ebafaf67d61ea16ef8bdc09c0287a4e0769aeeea32e1e3fac799eb8fd834aa",
+      "src/main/GameServer.java": "342705a42cf4340544ab51c6ec82c827f8f3ffd60f9e6ece6d35d76e38b33ce6",
+      "src/main/GameService.java": "9ef86f5272e927ea8fb77999f84bd2dd5bb4c4e3938d9e13a28e85a3b8f0cf04",
+      "src/main/GameState.java": "2b3dcbcbab495bc4f107927e84dc526ec24b5c9a971e59a443588a0088cb71d3",
+      "src/main/GameStore.java": "d61a4e1961a861ed7ae03ee68e90852523f736ce6eb1fae371abf46f1f97aec8",
+      "src/main/PlayerReadiness.java": "b8ecedf39ce6a0f04350d0a04e9e9fba36d22baeb7c1a94e1feb69be6d064acc"
+    },
+    "disclosures": [
+      "Initial restricted full baseline failed because local sockets were forbidden; permitted rerun passed all378 before implementation.",
+      "New fixture compile/type, canonical temporary path, active/completed response-shape and browser-tool call-lifetime assumptions were corrected before final verification.",
+      "Final guard generation/monotonic check was added after the first browser flow; the final406 suite/package and post-build restart/replay verify the final source. Java bytecode checked for guard.",
+      "Expected injected unavailable/save failures and upstream Lucene vector/native-access/CoreNLP sentence-split warnings remain visible.",
+      "JDK module documentation uses milliseconds for request/response properties, but installed21.0.13 ServerImpl converts seconds; source inspection and actual slow sockets determine configured units.",
+      "Scripted source-aligned games are not new benchmark accuracy, human playtesting or difficulty calibration. No new content/grade/opponent tuning."
+    ],
+    "limitations": [
+      "Loopback only. C3 HTTPS/public-origin/trusted-proxy/Secure-cookie/storage/backups/monitoring work remains; no public deployment.",
+      "Rate windows reset on restart; per-peer active-session bindings and absolute expiry survive. Address hashes are pseudonymous private data, not anonymization.",
+      "Shared-address caps and global admission bound casual exhaustion, not distributed DoS or IPv6 rotation. Valid recovery shares HTTP resources; no network-level priority is claimed.",
+      "One non-cooperative search can occupy its bounded worker until it returns/process restarts; no hard task termination. Stuck filesystem I/O may also require operator recovery.",
+      "New C2 path is a separate target; no C1 save migration. Do not read new admission metadata with an older runtime/store.",
+      "No full-corpus/restricted benchmark rebuild/evaluation, physical phone, spoken-screen-reader, independent human/rights/licensing/naming or publication approval.",
+      "Accepted credits/media-sharing approach remains accepted. No credentials, budgets, live/paid model calls, services, commits, pushes, deployment or publication changed."
+    ],
+    "nextStage": "C3 public-origin/private-storage and operations configuration."
+  }
+}

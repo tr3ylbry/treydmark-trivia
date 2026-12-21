@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A local human-versus-search-engine clue game.">
-  <title>ClueLab | You vs. the Index</title>
+  <title>Treydmark Trivia | You vs. the Index.</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" type="module"></script>
@@ -12,7 +12,7 @@
 <body>
   <a class="skip" href="#round">Skip to the Round</a>
   <div class="shell">
-    <header class="masthead"><a class="wordmark" href="/">ClueLab<span class="dot">.</span></a><span class="badge">LOCAL EXPERIMENT / 01</span></header>
+    <header class="masthead"><a class="wordmark" href="/">Treydmark Trivia<span class="dot" aria-hidden="true">.</span></a><span class="badge">LOCAL EXPERIMENT / 01</span></header>
     <main>
       <section class="intro" aria-labelledby="heading">
         <p class="eyebrow">HUMAN INTUITION. MACHINE RETRIEVAL.</p>
@@ -21,7 +21,7 @@
         <p class="small">Small, source-checked practice packs. Difficulty labels are provisional, and demo scores do not measure general question-answering ability.</p>
       </section>
 
-      <section class="arena" id="round" tabindex="-1" aria-label="Play ClueLab">
+      <section class="arena" id="round" tabindex="-1" aria-label="Play Treydmark Trivia">
         <p class="eyebrow" id="score-label">CURRENT GAME</p>
         <div class="scoreboard" id="scoreboard" aria-label="Current Game Scores">
           <div><span class="eyebrow">YOU</span><strong id="player-total">0</strong></div>
@@ -141,7 +141,12 @@
         </section>
       </section>
     </main>
-    <footer><span>CLUELAB / A RETRIEVAL EXPERIMENT</span><span>Private answer key. Independent guesses. Evidence after scoring.</span></footer>
+    <details class="player-notice">
+      <summary>Privacy and Source Credits</summary>
+      <p class="small">No account, analytics or live model assistance is used by this local candidate. A recovery cookie identifies your game. The server saves submitted answers, scores and receipts privately. Game access expires two hours after session creation; expiry is not immediate file erasure. Clearing cookies loses access. Operator backups, if enabled later, may retain saved data longer; the public hosting and retention policy is still pending.</p>
+      <p class="small">Solar System release excerpts are adapted from Wikipedia contributors: formatting removed and passages selected. Revealed evidence includes source, history, observed-revision and license links. Its identified Wikipedia text uses <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>; other preserved packs can declare different source terms. Always follow the license displayed with that evidence. This is not a blanket software, model or third-party license. No NASA or Wikimedia endorsement is implied.</p>
+    </details>
+    <footer><span>Treydmark Trivia / A Retrieval Experiment</span><span>Private answer key. Independent guesses. Evidence after scoring.</span></footer>
   </div>
   <noscript>This local game requires JavaScript. Enable it and reload to play.</noscript>
 </body>

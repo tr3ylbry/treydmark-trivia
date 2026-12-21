@@ -1,0 +1,59 @@
+# REVIEW ONLY. Replace example.invalid after origin approval; nginx -t on Linux.
+# Include inside http {}. Do not enable a CDN/load balancer in front of this hop.
+limit_conn_zone $binary_remote_addr zone=cluelab_peer:1m;
+limit_conn_zone $server_name zone=cluelab_total:1m;
+log_format cluelab_minimal '$time_iso8601 $status $body_bytes_sent $request_time';
+
+server {
+    listen 80 default_server;
+    server_name _;
+    return 444;
+}
+server {
+    listen 80;
+    server_name cluelab.example.invalid;
+    return 308 https://cluelab.example.invalid$request_uri;
+}
+server {
+    listen 443 ssl default_server;
+    server_name cluelab.example.invalid;
+    if ($host != cluelab.example.invalid) { return 444; }
+    ssl_certificate /etc/letsencrypt/live/cluelab.example.invalid/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/cluelab.example.invalid/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:cluelab_tls:2m;
+    ssl_session_tickets off;
+    add_header Strict-Transport-Security "max-age=86400" always;
+
+    access_log /var/log/nginx/cluelab-access.log cluelab_minimal;
+    error_log /var/log/nginx/cluelab-error.log warn;
+    client_max_body_size 4k;
+    client_header_buffer_size 1k;
+    large_client_header_buffers 2 8k;
+    client_header_timeout 5s;
+    client_body_timeout 5s;
+    send_timeout 10s;
+    keepalive_timeout 5s;
+    keepalive_requests 32;
+    limit_conn cluelab_peer 8;
+    limit_conn cluelab_total 48;
+    limit_conn_status 429;
+
+    location / {
+        proxy_pass http://127.0.0.1:8815;
+        proxy_http_version 1.1;
+        proxy_set_header Connection close;
+        proxy_set_header Host 127.0.0.1:8815;
+        proxy_set_header Forwarded "";
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host cluelab.example.invalid;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_request_buffering off;
+        proxy_buffering off;
+        proxy_cache off;
+        proxy_next_upstream off;
+        proxy_connect_timeout 2s;
+        proxy_send_timeout 10s;
+        proxy_read_timeout 15s;
+    }
+}

@@ -1,0 +1,41 @@
+{
+  "stage": "Replacement name shortlist and preliminary web screen",
+  "date": "2026-11-10",
+  "status": "shortlist-only-owner-choice-pending",
+  "candidates": [
+    "ClueSpar",
+    "ClueRival",
+    "Treydmark Trivia"
+  ],
+  "recommendedStandaloneCandidate": "ClueSpar",
+  "publicSummary": "docs/legal/NAME-SHORTLIST.md",
+  "privateQueryNotes": "drafts/local/name-shortlist-2026-11-10/search-notes.json",
+  "legalClearance": false,
+  "ownerSelectedName": null,
+  "domainAvailabilityChecked": false,
+  "domainRegistered": false,
+  "applicationRenamed": false,
+  "preservation": {
+    "startingFiles": 527,
+    "unchangedFiles": 526,
+    "changedGuideAnnotations": [
+      "docs/legal/NAME-REVIEW.md"
+    ],
+    "removedFiles": [],
+    "allExistingAppContentAssetsObservationsAndMediaUnchanged": true
+  },
+  "priorEvidenceNotRerun": {
+    "releaseReviewJava": 474,
+    "releaseReviewNode": 28,
+    "source": "docs/RELEASE-REVIEW.md"
+  },
+  "serversStarted": 0,
+  "testsRun": 0,
+  "liveModelCalls": 0,
+  "paidCalls": 0,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "published": false,
+  "notionUpdated": true
+}

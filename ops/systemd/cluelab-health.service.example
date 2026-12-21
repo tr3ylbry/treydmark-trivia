@@ -1,0 +1,20 @@
+[Unit]
+Description=Private ClueLab freshness/lock/capacity check
+After=cluelab.service
+OnFailure=cluelab-alert@%n.service
+
+[Service]
+Type=oneshot
+User=cluelab
+Group=cluelab
+WorkingDirectory=/opt/cluelab/releases/solar-c4-unapproved
+Environment=CLUELAB_ASSISTANCE_ENABLED=false
+Environment=CLUELAB_DATA_ROOT=/var/lib/cluelab/runtime
+ExecStart=/usr/bin/java -Xmx128m -Duser.home=/var/lib/cluelab -cp app.jar:lib/* main.PlayerAdmin status release/game.json
+TimeoutStartSec=10
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/cluelab

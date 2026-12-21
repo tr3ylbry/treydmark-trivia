@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-10",
+  "baseCommit": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "branch": "feat/public-showcase",
+  "scope": "New attributed source/pack fixtures and release documentation; no production Java/JavaScript changes.",
+  "creditsAndSharing": "Owner accepted the described approach in chat; exact new publication bundle and software/dependency licensing remain separate.",
+  "verification": {
+    "baselineJava": {
+      "tests": 355,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "command": "env CLUELAB_ASSISTANCE_ENABLED=false mvn -o -B -ntp clean verify"
+    },
+    "finalJava": {
+      "tests": 355,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "packaged": true,
+      "command": "env CLUELAB_ASSISTANCE_ENABLED=false mvn -o -B -ntp clean verify"
+    },
+    "node": {
+      "tests": 14,
+      "passed": 14,
+      "command": "env CLUELAB_ASSISTANCE_ENABLED=false node --test tools/prepare-external-challenge.test.mjs tools/review-external-challenge.test.mjs tools/player-presentation.test.mjs"
+    },
+    "draftsValidated": [
+      "drafts/solar-system-v1/export",
+      "drafts/solar-system-v2/export"
+    ],
+    "review": {
+      "clues": 5,
+      "screeningFlags": 9,
+      "candidateVersion": "1.0.2",
+      "eligible": {
+        "easy": 0,
+        "standard": 5,
+        "hard": 0
+      }
+    },
+    "capture": {
+      "initialSources": 10,
+      "initialFailures": 0,
+      "finalSources": 8,
+      "cacheResponseAndTextHashesMatch": true,
+      "exclusionsBeforeEvaluation": [
+        "Moon",
+        "Solar System"
+      ]
+    },
+    "isolatedCatalog": {
+      "version": "1.0.1",
+      "indexCollectionsVerified": 6,
+      "normalCatalogVersion": "1.0.0",
+      "normalCatalogUnchanged": true
+    },
+    "browser": {
+      "kind": "Scripted Chrome 157 software checks; no human study",
+      "firstGameScores": [
+        400,
+        500
+      ],
+      "secondGame": {
+        "observations": [
+          {
+            "category": "Lunar Milestones",
+            "answer": "Apollo11",
+            "playerPoints": 100,
+            "computerPoints": 100,
+            "duplicateStable": true,
+            "separateEvidence": true
+          },
+          {
+            "category": "Beyond the Heliosphere",
+            "answer": "Voyager1",
+            "playerPoints": 100,
+            "computerPoints": 100,
+            "duplicateStable": true,
+            "separateEvidence": true
+          },
+          {
+            "category": "Predicted Before Discovery",
+            "answer": "Neptune",
+            "playerPoints": 100,
+            "computerPoints": 100,
+            "duplicateStable": true,
+            "separateEvidence": true
+          },
+          {
+            "category": "Planetary Landscapes",
+            "answer": "The Red Planet",
+            "playerPoints": 100,
+            "computerPoints": 100,
+            "duplicateStable": true,
+            "separateEvidence": true
+          },
+          {
+            "category": "Giant Planets",
+            "answer": "Saturn",
+            "playerPoints": 100,
+            "computerPoints": 100,
+            "duplicateStable": true,
+            "separateEvidence": true
+          }
+        ],
+        "summary": [
+          500,
+          500
+        ],
+        "earlierReceiptPreserved": true,
+        "reviewRows": 5,
+        "layouts": [
+          {
+            "width": 320,
+            "overflow": false
+          },
+          {
+            "width": 390,
+            "overflow": false
+          },
+          {
+            "width": 768,
+            "overflow": false
+          },
+          {
+            "width": 1280,
+            "overflow": false
+          }
+        ]
+      },
+      "realSameGameRestart": true,
+      "recoveredCompleteScoredStateEqualIgnoringObjectKeyOrder": true,
+      "deliberatelyLostCommittedAnswerResponses": 2,
+      "reconnectFocusVerified": true,
+      "privatePathsReturning404": 6,
+      "downloadSavedPrivately": true,
+      "sourceLinks": 40,
+      "testServerStopped": true
+    },
+    "archiveAndPackaging": {
+      "baselineTrackedFiles": 299,
+      "unchangedBaselineTrackedFiles": 297,
+      "intentionalBaselineChanges": [
+        ".gitignore",
+        "README.md"
+      ],
+      "originalCheckoutClean": true,
+      "retainedKanyeMovieSha256": "eb983a6083d27ba8b62036aa4144587399d78061501dd4d3b649a06c55f1a4b0",
+      "noDraftCorpusKeyPackIndexOrReceiptInJar": true
+    }
+  },
+  "developmentEvaluation": {
+    "packVersion": "1.0.2",
+    "documents": 8,
+    "metrics": {
+      "size": 5,
+      "correctFirst": 5,
+      "foundWithin10": 5,
+      "accuracy": 1.0,
+      "hitAt10": 1.0,
+      "mrrAt10": 1.0
+    },
+    "report": "drafts/solar-system-v2/evaluation.json",
+    "classification": "Five inspected assistant-authored source-aligned development clues; not held out or general accuracy. No tuning after evaluation."
+  },
+  "preservedData": {
+    "normalCatalog": true,
+    "coursework": true,
+    "historicalBenchmarks": true,
+    "existingKanyeFiles": true
+  },
+  "limitations": [
+    "Human reviewed/playtested/calibrated each 0/5; provisional Standard.",
+    "Lead-only latest-render context; observed revisions not guaranteed exact historical renders.",
+    "Public release bundle, fair admission/deadlines, HTTPS/hosting/backup/accessibility and dependency/source distribution work remain.",
+    "No public deployment, publication, commit, push or paid/live model call."
+  ],
+  "privateEvidenceRoot": "drafts/local/solar-system-showcase-2026-11-10",
+  "snapshotFiles": {
+    ".gitignore": "3b8937db5a17f25ce08faf95a269924ec0866fb660fbef797215ad1b69888806",
+    "README.md": "4b3dceafb7edd6c5008715a4c0b955df611f9ef69ad0619b5e9008754c93eb22",
+    "docs/RELEASE-DECISIONS.md": "9dd36ff975641d15233f129238af4d37e2ac21d3ce06127ef388a30d66376609",
+    "docs/PUBLIC-RELEASE-PLAN.md": "4a4d29302f9401f7dce1ee98bf0ffb91d0db6438a79429eafaaf704feadf2933",
+    "docs/SOLAR-SYSTEM-SHOWCASE.md": "f398ad9b743869af7d98c5949bb8aad93fb0595b07e20b0781ed0a179c47fde9",
+    "drafts/solar-system-v2/review.json": "8ff789abeaad5ec5c80fcc1d84924be5f4ec9873389d269f7f1ff5ca5ecb9361",
+    "drafts/solar-system-v2/evaluation.json": "6a77cdc70331455330b50e9a2519f33c6fb5d0f556da650a93c66491434c9ffd"
+  }
+}

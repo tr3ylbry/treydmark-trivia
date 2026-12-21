@@ -1,0 +1,245 @@
+{
+  "stage": "C5 private Solar rough cut and real-review handoff",
+  "date": "2026-11-10",
+  "status": "private-rough-cut-verified-not-publication-approved",
+  "baseCommit": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "branch": "feat/public-showcase",
+  "privatePacket": "drafts/local/c5-solar-rough-cut-2026-11-10",
+  "candidate": {
+    "configInventoryVersion": "1.3.0",
+    "sourcePackVersion": "1.0.2",
+    "runtimeSha256": "44f92f36a9f586668ee91e6abaee6d79bc281ae27a52f5c0bdd1726d194e8e91",
+    "inventorySha256": "4c16b77d36f8a891ced7c4b1837eb7ff97c2a7344dbad8b1a69be254302932a2",
+    "clues": 5,
+    "documents": 8,
+    "difficulty": "standard-provisional",
+    "JDK": "21.0.13",
+    "pinnedInputsMatched": 20,
+    "priorPlanningFilesUnchanged": 11,
+    "applicationOrContentChanged": false
+  },
+  "media": {
+    "manifest": "review/review-manifest.json",
+    "manifestBytes": 4226,
+    "manifestSha256": "7c407434446da81941d07651c402cc618e0ecc2d504f379f41b415bed1faf3e0",
+    "videoSha256": "e316babacd90543791a8aaab230e5de1188034224031ba3c8024779d5442f13d",
+    "videoBytes": 2973611,
+    "seconds": 150,
+    "frames": 3750,
+    "fps": 25,
+    "width": 1440,
+    "height": 1080,
+    "codec": "H.264",
+    "audioStreams": 0,
+    "narrationRecorded": false,
+    "rawSeconds": 176.76,
+    "rawTakeCount": 1,
+    "outcomeRerolls": 0,
+    "rawSha256": "517e83b97966d04f4adc0461d337a235802a3b02a697e5321c98013903c7a01c",
+    "scriptedScores": [
+      400,
+      500
+    ],
+    "computerMisses": 0,
+    "readingHolds": true,
+    "condensed": true,
+    "derivativeOnlyOpaqueIdRedactions": true,
+    "identicalLostResponseReceipt": true,
+    "reloadAndReplayReceiptPreserved": true,
+    "publishable": false
+  },
+  "human": {
+    "availability": "User explicitly accepted offered unspoiled playtest before recording choices were shown.",
+    "participants": 1,
+    "topicFamiliarity": "some (self-report)",
+    "playtested": 5,
+    "sourceEditorialReviewed": 0,
+    "calibrated": 0,
+    "total": 5,
+    "hintUse": "Only ordinal four, self-reported; receipt confirms order.",
+    "difficulty": "Retrospective, planet-order clue easier; other clues medium-level hard/fairly hard and reasonable. No before-reveal rating collected.",
+    "grading": "One narrow numeral/alias rejection for editorial adjudication; participant accepted mission/program precision rejection. No grading/content changes made.",
+    "uncollected": [
+      "participant pseudonym",
+      "device/input",
+      "hint benefit",
+      "initial guess before hint",
+      "difficulty before reveal"
+    ],
+    "privateObservations": "reviews/local/solar-c5-2026-11-10/observations.csv",
+    "originalObservationSchemaReused": true,
+    "originalPublicBlankLedgerUnchanged": true,
+    "participantFootageOrVoice": false,
+    "starterHumanCoverageUnchanged": "0/60"
+  },
+  "verification": {
+    "firstFullPlayback": {
+      "ended": true,
+      "currentTime": 150,
+      "duration": 150,
+      "rate": 1,
+      "totalVideoFrames": 3750,
+      "droppedVideoFrames": 0,
+      "corruptedVideoFrames": 0,
+      "proof": {
+        "startedAt": 1794347478228,
+        "errors": [],
+        "events": [
+          {
+            "kind": "playing",
+            "time": 0.0042
+          },
+          {
+            "kind": "pause",
+            "time": 150
+          },
+          {
+            "kind": "ended",
+            "time": 150
+          }
+        ],
+        "seeking": false
+      },
+      "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+    },
+    "finalRangeServerPlayback": {
+      "ended": true,
+      "time": 150,
+      "duration": 150,
+      "rate": 1,
+      "quality": {
+        "total": 3983,
+        "dropped": 6,
+        "corrupted": 0
+      },
+      "events": [
+        {
+          "kind": "playing",
+          "time": 0.0096
+        },
+        {
+          "kind": "pause",
+          "time": 150
+        },
+        {
+          "kind": "ended",
+          "time": 150
+        }
+      ]
+    },
+    "controls": {
+      "passed": true,
+      "keyboardPlayPause": true,
+      "keyboardSeek": true,
+      "backForward": true,
+      "timedTextToggle": true,
+      "cue": [
+        "Demonstration interruption: the answer response is dropped after server commitment."
+      ],
+      "seekable": [
+        0,
+        150
+      ]
+    },
+    "navigation": {
+      "passed": true,
+      "transcriptLinkKeyboard": true,
+      "creditsLinkKeyboard": true,
+      "creditRows": 8,
+      "manifestLinkKeyboard": true,
+      "narrowControlLayoutNoOverflow": true,
+      "participantReceiptUnavailable": 404,
+      "physicalPhone": false
+    },
+    "finalTimedText": {
+      "passed": true,
+      "cues": 16,
+      "active": [
+        "Demonstration interruption:\nanswer response dropped\nafter server commitment."
+      ],
+      "captionLineBreaks": true,
+      "seekable": [
+        0,
+        150
+      ]
+    },
+    "fullDecode": "Passed; no decoder errors. One video stream, no audio stream.",
+    "sampledPrivacy": {
+      "sampledFrames": 150,
+      "finalOcrPatternFindings": 0,
+      "method": "Local Apple Vision on-device OCR plus selected full-resolution visual/contact-sheet checks; no image/text transmission to a model service.",
+      "textAndMetadata": "No matched credential/private-path/opaque game-ID patterns in final review text or MP4 metadata.",
+      "limits": "Not independent exhaustive every-frame forensic/privacy certification."
+    },
+    "manifestFiles": 6,
+    "privateInputHashes": 5,
+    "allSizesAndHashesMatch": true,
+    "creditSources": 8,
+    "timedCues": 16,
+    "privatePreviewTests": 5,
+    "privatePreviewTestsPassed": 5,
+    "syntaxChecks": "Private preview/editor and inline player JavaScript passed.",
+    "releaseAndIndexValidation": "Matching C4 jar PlayerRelease verify and new isolated PackTool validate --indexes passed.",
+    "preservation": {
+      "startingFiles": 487,
+      "unchangedFiles": 483,
+      "modified": [
+        "docs/C5-PREPARATION.md",
+        "docs/INITIAL-PUBLIC-RELEASE.md",
+        "docs/PUBLIC-RELEASE-PLAN.md",
+        "README.md"
+      ],
+      "removed": []
+    },
+    "priorEvidenceNotRerun": {
+      "java": 441,
+      "node": 23,
+      "stage": "C4",
+      "reason": "No application/assets/content changes; five new private-preview/timed-text checks are separate."
+    },
+    "attemptsAndCorrections": [
+      "Installed Intel FFmpeg could not execute; used official checksum-verified ARM64 wheel privately, no app/system dependency change.",
+      "An initial harness import failed before creating a recording; exactly one primary raw video was created.",
+      "First derivative was 0.24s short; exact frame counts produce 150.00s.",
+      "Initial sampled OCR found a brief opaque reference exposure; padded derivative redactions corrected it. Raw take remains unchanged.",
+      "Native timed text clipped one long line; explicit max-32-character lines verified on actual render.",
+      "Python basic preview played end-to-end but advertised seekable 0-0; replaced with range-aware allowlisted loopback helper, regressions passed.",
+      "Node fetch ignored a forged Host test header; corrected the test to use a real HTTP request.",
+      "On-device OCR initially needed local process access; rerun locally with no external transmission."
+    ]
+  },
+  "tooling": {
+    "capture": "Chromium browser recording, VP9 raw, 1280x900/25fps",
+    "editing": "FFmpeg 9.0, imageio-ffmpeg 0.8.1 macOS ARM64 wheel",
+    "toolWheelSha256": "5636d691e36e5274b13fe38182b1f627b2e35dcecc63944012c2470f9484fc45",
+    "registry": "https://pypi.org/project/imageio-ffmpeg/0.8.1/",
+    "download": "Official public package registry; software tooling only, no paid/provider call or system installation."
+  },
+  "remaining": [
+    "Narrow reported alias/editorial decision; any accepted change requires new immutable pack and grading regressions, then settled-candidate recapture.",
+    "Independent human factual/editorial review; provisional difficulty, one participant not calibration.",
+    "Physical phone, spoken screen-reader, native zoom and cross-browser media/game checks.",
+    "Application/model/source rights, ownership and naming; hostname/budget and backup policy.",
+    "No selected public host/site integration or final-cut/publication authorization."
+  ],
+  "ownedServers": {
+    "playerStopped": true,
+    "proxyStopped": true,
+    "mediaPreviewStopped": true,
+    "portsConfirmedClosed": [
+      8815,
+      8845,
+      8846
+    ],
+    "ownedCaptureAndReviewBrowserContextsClosed": true,
+    "humanPlaytestEndedBeforeShutdown": true,
+    "unrelatedSiteUnchanged": true
+  },
+  "liveAssistance": "disabled",
+  "liveModelCalls": 0,
+  "paidCalls": 0,
+  "newCommits": 0,
+  "pushed": false,
+  "deployed": false,
+  "published": false
+}

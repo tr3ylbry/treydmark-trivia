@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "fixture-clues",
+  "version": "1.0.2",
+  "topicId": "solar-system-exploration",
+  "label": "Synthetic fixture",
+  "description": "Not a real game or factual review.",
+  "language": "en",
+  "collectionId": "fixture-documents",
+  "collectionVersion": "1.0.2",
+  "subtopics": [
+    {
+      "id": "fixture",
+      "label": "Fixture"
+    }
+  ],
+  "review": {
+    "status": "source-checked",
+    "reviewer": "Synthetic test double",
+    "reviewedOn": "2026-12-21",
+    "factualNotes": "Synthetic fixture.",
+    "editorialNotes": "Synthetic fixture.",
+    "limitations": "No human assessment; not for play."
+  },
+  "clues": [
+    {
+      "id": "solar-voyager-interstellar-01",
+      "topicId": "solar-system-exploration",
+      "subtopicId": "fixture",
+      "category": "Fixture",
+      "text": "Which test heading matches interstellar crossing?",
+      "hint": "Look for interstellar crossing.",
+      "difficulty": "standard",
+      "answerType": "article-title",
+      "answerSourceId": "test-voyager-interstellar",
+      "aliases": [
+        "Voyager 1",
+        "Voyager1"
+      ],
+      "support": {
+        "sourceId": "test-voyager-interstellar",
+        "start": 0,
+        "end": 56
+      }
+    },
+    {
+      "id": "solar-apollo-first-landing-01",
+      "topicId": "solar-system-exploration",
+      "subtopicId": "fixture",
+      "category": "Fixture",
+      "text": "Which test heading matches lunar landing?",
+      "hint": "Look for lunar landing.",
+      "difficulty": "standard",
+      "answerType": "article-title",
+      "answerSourceId": "test-apollo-first-landing",
+      "aliases": [
+        "Apollo 11",
+        "Apollo11"
+      ],
+      "support": {
+        "sourceId": "test-apollo-first-landing",
+        "start": 0,
+        "end": 48
+      }
+    },
+    {
+      "id": "solar-garden-01",
+      "topicId": "solar-system-exploration",
+      "subtopicId": "fixture",
+      "category": "Fixture",
+      "text": "Which test heading matches botanical garden?",
+      "hint": "Look for botanical garden.",
+      "difficulty": "standard",
+      "answerType": "article-title",
+      "answerSourceId": "test-garden",
+      "aliases": [
+        "Orchid"
+      ],
+      "support": {
+        "sourceId": "test-garden",
+        "start": 0,
+        "end": 48
+      }
+    },
+    {
+      "id": "solar-studio-01",
+      "topicId": "solar-system-exploration",
+      "subtopicId": "fixture",
+      "category": "Fixture",
+      "text": "Which test heading matches painted portrait?",
+      "hint": "Look for painted portrait.",
+      "difficulty": "standard",
+      "answerType": "article-title",
+      "answerSourceId": "test-studio",
+      "aliases": [
+        "Canvas"
+      ],
+      "support": {
+        "sourceId": "test-studio",
+        "start": 0,
+        "end": 48
+      }
+    },
+    {
+      "id": "solar-color-01",
+      "topicId": "solar-system-exploration",
+      "subtopicId": "fixture",
+      "category": "Fixture",
+      "text": "Which test heading matches blue pigment?",
+      "hint": "Look for blue pigment.",
+      "difficulty": "standard",
+      "answerType": "article-title",
+      "answerSourceId": "test-color",
+      "aliases": [
+        "Cobalt"
+      ],
+      "support": {
+        "sourceId": "test-color",
+        "start": 0,
+        "end": 44
+      }
+    }
+  ]
+}

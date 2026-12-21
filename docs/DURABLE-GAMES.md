@@ -65,6 +65,23 @@ without a browser or provider. See the [focused evidence](engineering/2026-11-07
 
 ## Storage and Ownership
 
+C3's opt-in [HTTPS/private-operations profile](PLAYER-OPERATIONS.md) uses an
+explicit `CLUELAB_DATA_ROOT`, owner-only POSIX files and a root-wide process lock.
+Its stable deployment/origin target and Secure `__Host-` cookie support recovery
+after a cold restore at another path, retaining original absolute expiry. Its
+backup CLI requires a stopped server and never overwrites an existing restore
+destination. Local/C1/C2 storage settings and recovery identities below remain
+unchanged; do not mix their stores with C3.
+
+C2's separate [release limits profile](PLAYER-LIMITS.md) admits at most 24 active
+identities/six per actual peer plus short rate windows, without raising this
+store's hard 32-session limit. New C2 sessions save an optional target-specific
+`admissionPeer` hash before success. The current codec also reads older sessions
+without assigning a peer; local/C1 sessions remain unchanged. New configuration
+paths use separate targets/cookies, not save migration. Keep the matching C2
+runtime/store on restart; rollback uses C1's original separate store, never C2
+saves in the older runtime. Hashed addresses remain private pseudonymous data.
+
 Default private base: ignored `drafts/local/player-games`, outside `target/`.
 `mvn clean` does not erase it. To choose another private location, set
 `CLUELAB_GAME_STORE_ROOT` only for the player process, to a subdirectory below

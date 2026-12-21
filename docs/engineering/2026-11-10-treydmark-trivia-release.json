@@ -1,0 +1,259 @@
+{
+  "date": "2026-11-10",
+  "kind": "assistant local software verification; no legal, human or publication approval",
+  "displayName": "Treydmark Trivia",
+  "formerly": "ClueLab",
+  "tagline": "You vs. the Index.",
+  "branch": "feat/public-showcase",
+  "head": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "masterUnchanged": true,
+  "candidate": {
+    "bundle": "data/releases/solar-standard-treydmark-r1",
+    "catalog": "cluelab-solar-release-catalog@1.0.3",
+    "format": "1.3.0",
+    "configSha256": "ca468f7693ceccf34bc3c3ff0f655aa90ade5d9c707a4bc767866dff1a1f4230",
+    "catalogSha256": "657421901da7aa5503a77f739b5b8bbb69af698a3cec485d0cd6a23a48c41dae",
+    "inventorySha256": "972c155dd8b4ff6646f16f0897c9b79bffb45af7b8e64af1cf25064fb30a7585",
+    "runtimeSha256": "1b0ba1c6d618cea3db91427b9e287f93c80f7227e334521546f742aa502d0346",
+    "preChangeRuntimeSha256": "97e9468c949a19a0f80193a6c0ba8201a1549dd9693624200a33d46898a070e9",
+    "packSha256": "d45146e1e7b0b10cbcd87977593f84b2c749f679fe4c4ea5be2a22432d7cc336",
+    "collectionSha256": "c410000171a3fc0f45c0a7f0e4af3d38dc0f13379fc08aef1dd03b0f5af4955d",
+    "sourceScopeDigest": "3d7c0cd6188355db3411e364d24bd0aa29d720359b775533b168bdba72d410c6",
+    "selection": {
+      "topicId": "solar-system-exploration",
+      "difficulty": "standard",
+      "clues": 5,
+      "packId": "solar-system-showcase-clues",
+      "packVersion": "1.0.3",
+      "packSha256": "d45146e1e7b0b10cbcd87977593f84b2c749f679fe4c4ea5be2a22432d7cc336",
+      "collectionId": "solar-system-showcase-sources",
+      "collectionVersion": "1.0.2",
+      "collectionDigest": "3d7c0cd6188355db3411e364d24bd0aa29d720359b775533b168bdba72d410c6",
+      "documents": 8
+    },
+    "publicAssets": {
+      "/": {
+        "resource": "index.html",
+        "contentType": "text/html",
+        "bytes": 12946,
+        "sha256": "97a55b4bab5e11eb130da91a8c568dd1c18fb4902d5723fe77e8881b341fd844"
+      },
+      "/app.js": {
+        "resource": "app.js",
+        "contentType": "text/javascript",
+        "bytes": 33940,
+        "sha256": "7175a33d22d6466ca29e82ee891eb2c4dcad76efa19b45d7c05d948871d798c5"
+      },
+      "/favicon.svg": {
+        "resource": "favicon.svg",
+        "contentType": "image/svg+xml",
+        "bytes": 242,
+        "sha256": "e00b396b0495dfc65615457ccd6afa21a2fe1080fe205c7b4de284539b87d99f"
+      },
+      "/presentation.mjs": {
+        "resource": "presentation.mjs",
+        "contentType": "text/javascript",
+        "bytes": 3209,
+        "sha256": "934c69d9fb8f0ea013593c8ea3a37a3d9dd4c28a6cbe93b1248a10f9f71f470a"
+      },
+      "/style.css": {
+        "resource": "style.css",
+        "contentType": "text/css",
+        "bytes": 10922,
+        "sha256": "429cd3d2ea271cbe35b827e10a67de7eb4a5c4e0959aebbcb18aa2dd8f831045"
+      }
+    },
+    "changedAssets": [
+      "/",
+      "/app.js",
+      "/favicon.svg",
+      "/style.css"
+    ],
+    "changedClasses": [
+      "main/GameServer.class",
+      "main/Watson.class"
+    ],
+    "unchangedClassCount": 92,
+    "indexFilesUnchanged": 5,
+    "productionDependenciesUnchanged": 24,
+    "serverFileCount": 13,
+    "contentAndOperationsByteIdentical": true
+  },
+  "baseline": {
+    "restrictedAttempt": {
+      "tests": 474,
+      "failures": 18,
+      "errors": 77,
+      "skipped": 0
+    },
+    "restrictedAttemptCause": "Local socket permission denied; unchanged allowed run follows",
+    "java": {
+      "tests": 474,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "node": {
+      "tests": 28,
+      "passed": 28,
+      "failures": 0,
+      "skipped": 0
+    },
+    "packaging": true,
+    "preChangeRuntimeRetained": true
+  },
+  "final": {
+    "java": {
+      "tests": 474,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "node": {
+      "tests": 31,
+      "passed": 31,
+      "failures": 0,
+      "skipped": 0
+    },
+    "newNodeRegressions": 3,
+    "packaging": true,
+    "scriptSyntaxChecks": 4,
+    "releaseInventory": true,
+    "indexValidation": true,
+    "normalCatalogReadOnlyValidation": true,
+    "trackedJovianFixturesValidated": 2,
+    "noHistoricalIndexRebuild": true
+  },
+  "browser": {
+    "scope": "Isolated disposable QA saves; real local HTTPS requests with an explicitly ignored disposable fixture certificate in the automated context",
+    "completeGames": 2,
+    "scriptedPlayerScores": [
+      400,
+      400
+    ],
+    "actualComputerScores": [
+      500,
+      500
+    ],
+    "hiddenAnswers": true,
+    "independentComputerCommitments": true,
+    "aliasVoyagerI": 100,
+    "aliasTheRedPlanet": 100,
+    "bareApollo": 0,
+    "duplicateAnswerAndAdvanceStable": true,
+    "lostResponses": [
+      "start",
+      "answer",
+      "advance",
+      "completion",
+      "replay"
+    ],
+    "restartAcrossBranding": true,
+    "completedReceiptAndSaveBytesRecovered": true,
+    "rollbackAndRollForwardVerified": true,
+    "previousReceiptUnchangedAfterReplay": true,
+    "newReplayScores": [
+      0,
+      0
+    ],
+    "actualDownloadPrefix": "treydmark-trivia-",
+    "receiptFormatUnchanged": "cluelab-review-receipt",
+    "evidenceKindsSeparate": true,
+    "summarySourceLinks": 40,
+    "missedOnlyFilter": true,
+    "accessibleWordmark": "Treydmark Trivia",
+    "accessibleGame": "Play Treydmark Trivia",
+    "keyboardAndFocus": true,
+    "emulatedWidths": [
+      320,
+      390,
+      844,
+      1280
+    ],
+    "emulatedTextPercent": 200,
+    "horizontalOverflow": false,
+    "nativeZoom": "Attempt blocked by browser navigation/authorization; no new 200%/400% native-zoom pass claimed",
+    "physicalPhone": false,
+    "spokenScreenReader": false,
+    "privateAndOperatorRoutes404": true
+  },
+  "regressionComparison": {
+    "queries": 5,
+    "matchingOldAndNewRuntimes": true,
+    "identicalExceptResponseTime": true,
+    "answerOrSupportAddedToSearch": false,
+    "fullCorpusOrRestrictedEvaluation": false
+  },
+  "preservation": {
+    "preservedFiles": 543,
+    "changedFiles": [
+      "README.md",
+      "docs/INITIAL-PUBLIC-RELEASE.md",
+      "docs/PLAYER-RELEASE.md",
+      "docs/PUBLIC-RELEASE-PLAN.md",
+      "docs/RELEASE-DECISIONS.md",
+      "docs/RELEASE-REVIEW.md",
+      "docs/legal/TREYDMARK-TRIVIA-CHECK.md",
+      "src/main/GameServer.java",
+      "src/main/Watson.java",
+      "src/main/resources/admin/builder.css",
+      "src/main/resources/admin/index.html",
+      "src/main/resources/web/app.js",
+      "src/main/resources/web/favicon.svg",
+      "src/main/resources/web/index.html",
+      "src/main/resources/web/style.css",
+      "tools/player-presentation.test.mjs"
+    ],
+    "privatePacket": "drafts/local/treydmark-trivia-rename-2026-11-10",
+    "startingFiles": 559,
+    "oldBundlesAndRuntimesUnchanged": true,
+    "normalCatalogUnchanged": true,
+    "frozenPackSourceCreditsAndIndexesUnchanged": true,
+    "participantRecordsReadOnly": true,
+    "oldRoughCut": "C4 / pack-source 1.0.2; unchanged, not relabeled",
+    "roughCutSha256": "e316babacd90543791a8aaab230e5de1188034224031ba3c8024779d5442f13d"
+  },
+  "humanEvidence": {
+    "guidedOwnerSourceConclusions": 5,
+    "totalClues": 5,
+    "packVersion": "1.0.3",
+    "sourceVersion": "1.0.2",
+    "scope": "Reused prompted owner conclusions for unchanged content, not a new playtest",
+    "independentApprovals": 0,
+    "calibrated": 0,
+    "standard": "provisional",
+    "originalPlaytestVersion": "1.0.2"
+  },
+  "operations": {
+    "loopbackBackend": 8818,
+    "loopbackHttps": 8848,
+    "nativeZoomFixturePort": 8823,
+    "privateQaRootSeparate": true,
+    "deploymentIdentityUnchanged": true,
+    "ownedServersStopped": true,
+    "portsWithNoListeners": [
+      8818,
+      8848,
+      8823
+    ],
+    "participantStoreReset": false
+  },
+  "constraints": {
+    "liveAssistanceEnabled": false,
+    "liveOrPaidModelCalls": 0,
+    "commits": 0,
+    "pushes": 0,
+    "domainOrDnsChanges": false,
+    "purchases": 0,
+    "deployment": false,
+    "publication": false
+  },
+  "remaining": [
+    "Native 200%/400% zoom on renamed assets",
+    "Physical larger-system-text and detailed spoken-reader evidence",
+    "Instructor starter-code/component/model rights and final notices",
+    "Preliminary name check is not comprehensive legal clearance",
+    "Host/origin/budget, persistent operations, backups and publication decisions",
+    "Fresh correctly versioned recording and exact-cut approval; do not relabel old footage"
+  ]
+}

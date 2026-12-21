@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "publicOrigin": "https://cluelab.example.invalid",
+  "deploymentId": "solar-standard-production-unapproved",
+  "trustedProxyAddresses": ["127.0.0.1"]
+}

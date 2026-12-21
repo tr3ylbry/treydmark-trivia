@@ -51,10 +51,12 @@ final class GameState {
             s.cycles.forEach((key, c) -> cycles.add(key, Json.createObjectBuilder().add("pack", GameContent.key(c.pack))
                     .add("number", c.number).add("next", c.next).add("clues", clueIds(c.clues))));
             s.nextQuestion.forEach(next::add);
-            owners.add(hash, Json.createObjectBuilder().add("created", s.created).add("expiresAt", s.created + SESSION_MS)
+            JsonObjectBuilder owner = Json.createObjectBuilder().add("created", s.created).add("expiresAt", s.created + SESSION_MS)
                     .add("playerTotal", s.playerTotal).add("computerTotal", s.computerTotal).add("nextQuestion", next).add("cycles", cycles)
                     .add("games", games).add("rounds", rounds).add("current", s.current == null ? "" : s.current.id)
-                    .add("currentGame", s.currentGame == null ? "" : s.currentGame.id));
+                    .add("currentGame", s.currentGame == null ? "" : s.currentGame.id);
+            if (!s.admissionPeer.isEmpty()) owner.add("admissionPeer", s.admissionPeer);
+            owners.add(hash, owner);
         });
         return Json.createObjectBuilder().add("catalogMode", catalogMode).add("collections", collectionRows).add("packs", packRows)
                 .add("sessions", owners).build();
@@ -89,11 +91,15 @@ final class GameState {
         for (var entry : root.getJsonObject("sessions").entrySet()) {
             require(entry.getKey().matches("[a-f0-9]{64}"), "Saved owner must be a credential hash, not a raw cookie");
             JsonObject row = (JsonObject) entry.getValue();
-            PackCatalog.keys(row, "saved session", "created expiresAt playerTotal computerTotal nextQuestion cycles games rounds current currentGame");
+            PackCatalog.keys(row, "saved session", "created expiresAt playerTotal computerTotal nextQuestion cycles games rounds current currentGame admissionPeer");
             long created = row.getJsonNumber("created").longValueExact();
             require(created >= 0 && created <= Long.MAX_VALUE - SESSION_MS && row.getJsonNumber("expiresAt").longValueExact() == created + SESSION_MS,
                     "Invalid absolute game-session expiry");
             Session session = new Session(created);
+            if (row.containsKey("admissionPeer")) {
+                session.admissionPeer = PackCatalog.string(row, "admissionPeer", 64);
+                require(session.admissionPeer.matches("[a-f0-9]{64}"), "Invalid saved admission peer hash");
+            }
             require(row.getJsonArray("games").size() <= 12 && row.getJsonArray("rounds").size() <= 64, "Saved game/round count exceeds 12/64");
             Set<String> intentions = new HashSet<>();
             for (JsonValue value : row.getJsonArray("games")) {

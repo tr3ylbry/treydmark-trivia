@@ -1,0 +1,14 @@
+/var/log/nginx/cluelab-access.log /var/log/nginx/cluelab-error.log {
+    daily
+    maxsize 10M
+    rotate 7
+    missingok
+    notifempty
+    compress
+    delaycompress
+    create 0640 www-data adm
+    sharedscripts
+    postrotate
+        /usr/sbin/nginx -s reopen
+    endscript
+}

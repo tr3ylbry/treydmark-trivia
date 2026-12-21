@@ -28,3 +28,28 @@ reviews/local/
 /drafts/.export.lock
 /data/packs/.activation.lock
 /data/packs/.activation-history/
+
+# Java release bundles, private operations and local player records.
+/data/releases/
+/data/player-operations.*-local.json
+/private/
+*.pem
+*.p12
+*.key
+*.mp4
+*.webm
+*.mov
+treydmark-trivia-*.json
+cluelab-game-*.json
+cluelab-clue-*.json
+
+# Browser build output, local development packages and QA evidence.
+/browser/node_modules/
+/browser/dist/
+/browser/previews/
+/browser/design/field-guide/*.png
+/browser/test-results/
+
+# Local historical pointers contain private workspace references.
+/docs/engineering/2026-11-10-c5-preparation-verification.json
+/docs/engineering/2026-11-10-solar-alias-review.json

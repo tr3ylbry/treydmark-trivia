@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-10T17:50:09.238Z",
+  "runtimeJarCount": 24,
+  "uniquePackageVersions": 23,
+  "coverage": "Resolved runtime jars only; classifier shares Maven coordinates. POM declarations/embedded notices are evidence, not legal clearance. Build plugins, test dependencies, JDK/OS, shaded dependencies and undisclosed vulnerabilities are not exhaustively assessed.",
+  "artifacts": [
+    {
+      "group": "jakarta.json",
+      "artifact": "jakarta.json-api",
+      "version": "2.1.3",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 48629,
+      "sha256": "bc934142805ea1d794f1440563965a3861a2a9fb7414ecd3fe44f26500734414",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Eclipse Public License 2.0",
+            "url": "https://projects.eclipse.org/license/epl-2.0"
+          },
+          {
+            "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+            "url": "https://projects.eclipse.org/license/secondary-gpl-2.0-cp"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "jakarta.json_jakarta.json-api_2.1.3_code_7cae1ce448_LICENSE.md",
+          "sha256": "6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "jakarta.json_jakarta.json-api_2.1.3_code_84f3a2b466_NOTICE.md",
+          "sha256": "b21a471dbc5fa314854461caf574b4003088ca5f1614ec2941f4f95901c73113"
+        }
+      ]
+    },
+    {
+      "group": "org.apache.lucene",
+      "artifact": "lucene-core",
+      "version": "10.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 4824625,
+      "sha256": "211424f423ff1afeb891095c2142a20a572e545906251f28b8faaa408d01f934",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache 2",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.lucene_lucene-core_10.6.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "a2521407b3209df7dcebfc12cd6d732b24bfa2fe44982ef613e269666482521d"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.lucene_lucene-core_10.6.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "d3b82734d5e181509c4b6b832f5d3a90c8c6a34fc195272fc8957ccb9e8e20a8"
+        }
+      ]
+    },
+    {
+      "group": "org.apache.lucene",
+      "artifact": "lucene-queryparser",
+      "version": "10.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 424979,
+      "sha256": "c863c488fa7e06a7ba98c0e068dc03ad79f4ad7b3cb9e78a4c09e21b86c4c48a",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache 2",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.lucene_lucene-queryparser_10.6.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "a2521407b3209df7dcebfc12cd6d732b24bfa2fe44982ef613e269666482521d"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.lucene_lucene-queryparser_10.6.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "d3b82734d5e181509c4b6b832f5d3a90c8c6a34fc195272fc8957ccb9e8e20a8"
+        }
+      ]
+    },
+    {
+      "group": "org.apache.lucene",
+      "artifact": "lucene-queries",
+      "version": "10.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 529681,
+      "sha256": "7ec548c2eb924c79ac4975b32e7b17395dec04bed936ef8a1ed48b2db06e73e5",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache 2",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.lucene_lucene-queries_10.6.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "a2521407b3209df7dcebfc12cd6d732b24bfa2fe44982ef613e269666482521d"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.lucene_lucene-queries_10.6.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "d3b82734d5e181509c4b6b832f5d3a90c8c6a34fc195272fc8957ccb9e8e20a8"
+        }
+      ]
+    },
+    {
+      "group": "org.apache.lucene",
+      "artifact": "lucene-sandbox",
+      "version": "10.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 490294,
+      "sha256": "75beeaae29743d5e8892ac93b64d712a345022f8d1977e95af0070ce51308767",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache 2",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.lucene_lucene-sandbox_10.6.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "a2521407b3209df7dcebfc12cd6d732b24bfa2fe44982ef613e269666482521d"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.lucene_lucene-sandbox_10.6.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "d3b82734d5e181509c4b6b832f5d3a90c8c6a34fc195272fc8957ccb9e8e20a8"
+        }
+      ]
+    },
+    {
+      "group": "org.apache.lucene",
+      "artifact": "lucene-facet",
+      "version": "10.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 333397,
+      "sha256": "41c3db0b15f313d8b286e155fc8aa040cd24fb3ffda7740906653812f136bfd4",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache 2",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.lucene_lucene-facet_10.6.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "a2521407b3209df7dcebfc12cd6d732b24bfa2fe44982ef613e269666482521d"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.lucene_lucene-facet_10.6.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "d3b82734d5e181509c4b6b832f5d3a90c8c6a34fc195272fc8957ccb9e8e20a8"
+        }
+      ]
+    },
+    {
+      "group": "org.apache.lucene",
+      "artifact": "lucene-analysis-common",
+      "version": "10.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 1770122,
+      "sha256": "7e7fc5bcb7e2fd702701cfa7f5c209f28bdaf89cb8ef0ba379255c9d7c687430",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache 2",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.lucene_lucene-analysis-common_10.6.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "a2521407b3209df7dcebfc12cd6d732b24bfa2fe44982ef613e269666482521d"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.lucene_lucene-analysis-common_10.6.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "d3b82734d5e181509c4b6b832f5d3a90c8c6a34fc195272fc8957ccb9e8e20a8"
+        }
+      ]
+    },
+    {
+      "group": "edu.stanford.nlp",
+      "artifact": "stanford-corenlp",
+      "version": "4.6.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 9225639,
+      "sha256": "277e42b16199e22e023d6b53335b2d633cecb740e0ebc9bedb9d36baf6db5431",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "GNU General Public License Version 3",
+            "url": "http://www.gnu.org/licenses/gpl-3.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.apache.commons",
+      "artifact": "commons-lang3",
+      "version": "3.20.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 713862,
+      "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": true
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.apache.commons_commons-lang3_3.20.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "org.apache.commons_commons-lang3_3.20.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "64bc8696af3f6c770521412b85d3a733fa44b2ef5b0f4bd739e0c4d02eca492a"
+        }
+      ]
+    },
+    {
+      "group": "joda-time",
+      "artifact": "joda-time",
+      "version": "2.14.0",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 639779,
+      "sha256": "1e2da6f9eb65f20a25d9a3186831ed2b3fb14f7a48e1ef8206135ee58cb143d3",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Apache License, Version 2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "joda-time_joda-time_2.14.0_code_81144c5eca_LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "entry": "META-INF/NOTICE.txt",
+          "file": "joda-time_joda-time_2.14.0_code_1144eb9187_NOTICE.txt",
+          "sha256": "9a84172635a8bb2ef10aa795b104ed7a44bdc8577b7d9d292c2eca48f034bd94"
+        }
+      ]
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-core",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 199222,
+      "sha256": "937fb1b1a0859d88e76b5cf0b2ddc62d03198120fbf213b5cdf2d6c950abc995",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "artifact": "jsr305",
+      "version": "3.0.2",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 19936,
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-ddense",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 335068,
+      "sha256": "28bb9c06901211de146d80ef4ef0299c5dae468a8f9d585d016c19479ed93ef2",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-simple",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 178321,
+      "sha256": "7639609431b267091f81362c70897768a3b8193836206d344c08b2004934d2ef",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-fdense",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 334005,
+      "sha256": "9deed9648a6954c37f79543630638689fc683fb341154bf265cf41aa019e8d38",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-cdense",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 74558,
+      "sha256": "ab333ff4984a8b8d7c5ef5015f52ea27f1a2fc24ee377f2e5dab31da0a10165c",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-zdense",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 74948,
+      "sha256": "475ac2a2cf4467f814a54f13fa68c1345f82cd2cabaa23757e96e2c0cb2c80d3",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-dsparse",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 70943,
+      "sha256": "c45113df12bb5ca6f6d69e6c2b5dfb74e91acb518c90adc75fa90225c4c1616e",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.ejml",
+      "artifact": "ejml-fsparse",
+      "version": "0.39",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 70300,
+      "sha256": "8e588f16233c5961ddc0f517a165ca35c46f85136756ee6119727885b375d1b9",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "The Apache Software License, Version 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "com.google.protobuf",
+      "artifact": "protobuf-java",
+      "version": "3.25.8",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 1876626,
+      "sha256": "72bdb32eb38cafb7dcd288262c29a34d57cba2e19101af9685155ba8c0a56008",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "BSD-3-Clause",
+            "url": "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        ],
+        "inherited": true
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "edu.stanford.nlp",
+      "artifact": "stanford-corenlp",
+      "version": "4.6.0",
+      "classifier": "models",
+      "scope": "compile",
+      "bytes": 474409584,
+      "sha256": "b3ff73020ea5b764bae94a3f4ff727e913df5c0ce998bf4506e9bb569a8b2e60",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "GNU General Public License Version 3",
+            "url": "http://www.gnu.org/licenses/gpl-3.0.txt"
+          }
+        ],
+        "inherited": false
+      },
+      "embeddedNotices": []
+    },
+    {
+      "group": "org.eclipse.parsson",
+      "artifact": "parsson",
+      "version": "1.1.9",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 126630,
+      "sha256": "03dc4dc834a928730d52a50952de0f30c35e0daf048889132be19ee1e5053a6c",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "Eclipse Public License 2.0",
+            "url": "https://projects.eclipse.org/license/epl-2.0"
+          },
+          {
+            "name": "GNU General Public License, version 2 with the GNU Classpath Exception",
+            "url": "https://projects.eclipse.org/license/secondary-gpl-2.0-cp"
+          }
+        ],
+        "inherited": true
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.md",
+          "file": "org.eclipse.parsson_parsson_1.1.9_code_7cae1ce448_LICENSE.md",
+          "sha256": "6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b"
+        },
+        {
+          "entry": "META-INF/NOTICE.md",
+          "file": "org.eclipse.parsson_parsson_1.1.9_code_84f3a2b466_NOTICE.md",
+          "sha256": "dc4a5c1f1ba66af40a00ad12fe7d5326e5c63c47803376a44184f5faacf12735"
+        }
+      ]
+    },
+    {
+      "group": "org.slf4j",
+      "artifact": "slf4j-api",
+      "version": "2.0.17",
+      "classifier": "",
+      "scope": "compile",
+      "bytes": 69908,
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ],
+        "inherited": true
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.slf4j_slf4j-api_2.0.17_code_81144c5eca_LICENSE.txt",
+          "sha256": "4e7f90c86ab51278228bce153122f1d8df30149d13ce9ef524c8444a84c32dcc"
+        }
+      ]
+    },
+    {
+      "group": "org.slf4j",
+      "artifact": "slf4j-simple",
+      "version": "2.0.17",
+      "classifier": "",
+      "scope": "runtime",
+      "bytes": 15716,
+      "sha256": "ddfea59ac074c6d3e24ac2c38622d2d963895e17f70b38ed4bdae4d780be6964",
+      "pomLicense": {
+        "declarations": [
+          {
+            "name": "MIT",
+            "url": "https://opensource.org/license/mit"
+          }
+        ],
+        "inherited": true
+      },
+      "embeddedNotices": [
+        {
+          "entry": "META-INF/LICENSE.txt",
+          "file": "org.slf4j_slf4j-simple_2.0.17_code_81144c5eca_LICENSE.txt",
+          "sha256": "4e7f90c86ab51278228bce153122f1d8df30149d13ce9ef524c8444a84c32dcc"
+        }
+      ]
+    }
+  ],
+  "advisory": {
+    "status": "queried",
+    "checkedAt": "2026-11-10T17:50:09.232Z",
+    "endpoint": "https://api.osv.dev/v1/querybatch",
+    "results": [
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "jakarta.json:jakarta.json-api"
+        },
+        "version": "2.1.3",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.lucene:lucene-core"
+        },
+        "version": "10.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.lucene:lucene-queryparser"
+        },
+        "version": "10.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.lucene:lucene-queries"
+        },
+        "version": "10.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.lucene:lucene-sandbox"
+        },
+        "version": "10.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.lucene:lucene-facet"
+        },
+        "version": "10.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.lucene:lucene-analysis-common"
+        },
+        "version": "10.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "edu.stanford.nlp:stanford-corenlp"
+        },
+        "version": "4.6.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.commons:commons-lang3"
+        },
+        "version": "3.20.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "joda-time:joda-time"
+        },
+        "version": "2.14.0",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-core"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.google.code.findbugs:jsr305"
+        },
+        "version": "3.0.2",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-ddense"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-simple"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-fdense"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-cdense"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-zdense"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-dsparse"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.ejml:ejml-fsparse"
+        },
+        "version": "0.39",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.google.protobuf:protobuf-java"
+        },
+        "version": "3.25.8",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.eclipse.parsson:parsson"
+        },
+        "version": "1.1.9",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.slf4j:slf4j-api"
+        },
+        "version": "2.0.17",
+        "vulnerabilityIds": []
+      },
+      {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.slf4j:slf4j-simple"
+        },
+        "version": "2.0.17",
+        "vulnerabilityIds": []
+      }
+    ],
+    "details": []
+  }
+}

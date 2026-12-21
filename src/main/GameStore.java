@@ -58,7 +58,11 @@ final class GameStore implements AutoCloseable {
         if (!Files.exists(file, LinkOption.NOFOLLOW_LINKS)) return null;
         require(Files.getPosixFilePermissions(file).equals(PosixFilePermissions.fromString("rw-------")),
                 "Private game state must be owner-only readable/writable (0600); recovery stopped without changing it");
-        JsonObject envelope = parse(IntakeFiles.read(file, MAX_BYTES));
+        return decode(IntakeFiles.read(file, MAX_BYTES), target);
+    }
+
+    static JsonObject decode(byte[] bytes, String target) throws IOException {
+        JsonObject envelope = parse(bytes);
         PackCatalog.keys(envelope, "game save", "schemaVersion target sha256 state");
         require(PackCatalog.integer(envelope, "schemaVersion") == 1, "Unsupported game-save schemaVersion; keep the store and use a compatible runtime");
         require(target.equals(envelope.getString("target")), "Game save belongs to another catalog target");

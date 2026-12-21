@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-10",
+  "kind": "assistant release review with limited real owner reports; not independent approval",
+  "base": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "branch": "feat/public-showcase",
+  "candidate": {
+    "config": "data/releases/solar-standard-accessibility-r1/game.json",
+    "catalog": "cluelab-solar-release-catalog@1.0.2",
+    "format": "1.3.0",
+    "pack": "solar-system-showcase-clues@1.0.3",
+    "collection": "solar-system-showcase-sources@1.0.2",
+    "packSha256": "d45146e1e7b0b10cbcd87977593f84b2c749f679fe4c4ea5be2a22432d7cc336",
+    "collectionSha256": "c410000171a3fc0f45c0a7f0e4af3d38dc0f13379fc08aef1dd03b0f5af4955d",
+    "catalogSha256": "7393d6ca59c84603b9710a60f0760b85280799e3f0848a606cf927be2dc5d4ec",
+    "inventorySha256": "b645bdc28851c2f474ca317112af96163d76bb0949ec56131a08b7cdaf329a42",
+    "runtimeSha256": "97e9468c949a19a0f80193a6c0ba8201a1549dd9693624200a33d46898a070e9",
+    "assets": {
+      "/": {
+        "resource": "index.html",
+        "contentType": "text/html",
+        "bytes": 12890,
+        "sha256": "b58c8605fe74ea2fe00dfd20e624443f93ad584d88bdfd4c77046b19cdc08ba3",
+        "changedSinceAlias": false
+      },
+      "/app.js": {
+        "resource": "app.js",
+        "contentType": "text/javascript",
+        "bytes": 33931,
+        "sha256": "ede9dc32154853dd1cfefba6b5695b92e05c1f718cf4aa47047edf338ee1015e",
+        "changedSinceAlias": true
+      },
+      "/favicon.svg": {
+        "resource": "favicon.svg",
+        "contentType": "image/svg+xml",
+        "bytes": 247,
+        "sha256": "390645926b5602aa6d46c4d0e3a1da0c80004705a79e66b0a948c0fce35e1853",
+        "changedSinceAlias": false
+      },
+      "/presentation.mjs": {
+        "resource": "presentation.mjs",
+        "contentType": "text/javascript",
+        "bytes": 3209,
+        "sha256": "934c69d9fb8f0ea013593c8ea3a37a3d9dd4c28a6cbe93b1248a10f9f71f470a",
+        "changedSinceAlias": true
+      },
+      "/style.css": {
+        "resource": "style.css",
+        "contentType": "text/css",
+        "bytes": 10869,
+        "sha256": "8edcaff3a91e7b4680deeaa978e8b57e99b3c591aa41070ede68d8df3f3dd68f",
+        "changedSinceAlias": false
+      }
+    }
+  },
+  "actualSoftwareChecks": {
+    "java": 474,
+    "node": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "packaging": true,
+    "newNodeCases": 5,
+    "fullJavaCommand": "env CLUELAB_ASSISTANCE_ENABLED=false mvn -o -B -ntp clean verify",
+    "nodeCommand": "env CLUELAB_ASSISTANCE_ENABLED=false node --test tools/prepare-external-challenge.test.mjs tools/review-external-challenge.test.mjs tools/player-presentation.test.mjs tools/review-runtime-dependencies.test.mjs tools/player-operations-config.test.mjs",
+    "releaseInventory": true,
+    "packAndIndexes": true,
+    "readOnlyIndexLeaseAcquired": true,
+    "productionJarHashesMatched": 24,
+    "qaOnlyClasspathExtras": 9,
+    "independentAdvisoryQuery": false
+  },
+  "reusedEvidence": {
+    "priorAliasJava": 474,
+    "priorAliasNode": 23,
+    "C4Java": 441,
+    "C4Node": 23,
+    "privateMediaPreviewTests": 5,
+    "readOnlyAliasProbes": 104,
+    "scope": "Prior tests remain prior. C4 dependencies, unchanged HTML/CSS/SVG, source/pack snapshots and earlier recovery evidence reused only with exact hash/scope match. New full suites run after JS fix. No new full-corpus or restricted benchmark evaluation."
+  },
+  "editorial": {
+    "assistantReviewed": 5,
+    "total": 5,
+    "pack": "1.0.3",
+    "sources": "1.0.2",
+    "independentHumanSourceReviewed": 0,
+    "calibrated": 0,
+    "difficulty": "Standard provisional",
+    "contentChanged": false,
+    "ledger": "docs/review/solar-c4/assistant-review-1.0.3.json",
+    "authoritativeReferencesRevisited": true
+  },
+  "humanEvidence": {
+    "role": "owner/participant, not independent reviewer",
+    "originalHumanClues": {
+      "packVersion": "1.0.2",
+      "clues": 5,
+      "participants": 1
+    },
+    "currentHumanClues": {
+      "packVersion": "1.0.3",
+      "clues": 5,
+      "participants": 1,
+      "exposure": "usability replay",
+      "basis": "one grouped actual report covering selected phone flow checks; five exposure rows are not five independent judgments"
+    },
+    "device": "iPhone 17 Pro",
+    "phoneOsVersion": null,
+    "phoneBrowser": null,
+    "phoneStartFailureObserved": true,
+    "phoneStartAfterFixConfirmed": true,
+    "phoneSelectedFlowGroupsReportedFine": [
+      "keyboard/portrait-landscape rotation",
+      "hint/empty-answer validation",
+      "readable guesses/points and evidence/link return",
+      "reload retains scored guess/points",
+      "five-clue completion/missed review/zero-score replay"
+    ],
+    "largerSystemText": "explicitly not tested",
+    "spokenReader": "Actual owner reports VoiceOver reads page; exact announcements, focus, complete-game/recovery and browser scope not supplied",
+    "privateRecords": "reviews/local/solar-release-103-2026-11-10/",
+    "independentApproval": false
+  },
+  "newBrowserChecks": {
+    "nativeChrome": "157.0.8103.39",
+    "macOS": "27.0.1",
+    "zooms": [
+      {
+        "percent": 200,
+        "clientWidth": 785,
+        "scrollWidth": 785,
+        "completeGame": true
+      },
+      {
+        "percent": 400,
+        "clientWidth": 392,
+        "scrollWidth": 392,
+        "completeGame": true
+      }
+    ],
+    "repeatedAfterFix": true,
+    "nativeZoomRestoredPercent": 100,
+    "completeHTTPFallbackGame": true,
+    "scriptedQaScores": [
+      400,
+      500
+    ],
+    "hintValidationEvidenceMissedFilterReplayReload": true,
+    "actualNewHttpsBrowserFlow": false,
+    "scope": "Desktop actual Chrome zoom/private HTTP fixture; not physical phone or spoken-reader substitute"
+  },
+  "fix": {
+    "cause": "crypto.randomUUID unavailable on non-secure private LAN HTTP origin; start failed before game mutation",
+    "change": "Shared request-ID helper delegates native UUID or uses secure getRandomValues UUIDv4; fails closed without secure randomness",
+    "scoringChanged": false,
+    "identityOrSecurityPolicyWeakened": false,
+    "publicHttpsStillRequired": true,
+    "freshInventory": true,
+    "oldBundlesPreserved": true
+  },
+  "rights": {
+    "ownerConditionalPreference": "GPLv3-or-later for controlled code; third-party terms separate; backend downloads deferred",
+    "noTeammatesConfirmed": true,
+    "possibleInstructorStarterCode": "uncertain; requires tracing/permission",
+    "applicationLicenseApplied": false,
+    "exactModelsAndBinaryObligations": "not cleared; technical evidence and specific questions prepared",
+    "creditsMediaSharing": "already accepted, not requested again",
+    "namingDirection": "Owner chose exploring a distinctive replacement; no final name or rename",
+    "trademarkClearance": false
+  },
+  "preservation": {
+    "startingFiles": 508,
+    "unchangedStartingFiles": 498,
+    "changedStartingFiles": [
+      "docs/C4-READINESS.md",
+      "docs/C5-ROUGH-CUT.md",
+      "docs/PUBLIC-RELEASE-PLAN.md",
+      "docs/RELEASE-DECISIONS.md",
+      "docs/legal/THIRD-PARTY-NOTICES.md",
+      "docs/review/solar-c4/README.md",
+      "README.md",
+      "src/main/resources/web/app.js",
+      "src/main/resources/web/presentation.mjs",
+      "tools/player-presentation.test.mjs"
+    ],
+    "removedFiles": 0,
+    "oldMediaAndReceiptsUnchanged": true,
+    "originalRuntimesUnchanged": true,
+    "normalCatalogAndFrozenContentUnchanged": true,
+    "oldRoughCut": "C4 1.3.0 / pack-source 1.0.2, not relabeled or regenerated",
+    "newRecording": false
+  },
+  "servers": {
+    "ownedLocalAndLanStopped": true,
+    "portsConfirmedNotListening": [
+      8819,
+      8820,
+      8821
+    ],
+    "otherServersStopped": false
+  },
+  "constraints": {
+    "liveAssistanceEnabled": false,
+    "liveOrPaidModelCalls": 0,
+    "commits": 0,
+    "pushes": 0,
+    "purchases": 0,
+    "deployed": false,
+    "published": false
+  },
+  "remaining": [
+    "Independent factual/editorial source review using existing packet",
+    "Phone larger system text",
+    "Specific spoken-reader announcements/focus/complete game/recovery",
+    "Trace instructor starter rights then apply conditional scoped code license/notices",
+    "Resolve exact models/transitive/corresponding-source plan before binary redistribution",
+    "Distinctive replacement-name shortlist/selection/checks before final recording",
+    "Settled final assets/recording/exact-cut approvals",
+    "Host/origin/budget, Linux TLS/storage/backup/restore/monitoring/privacy and public deployment decision"
+  ]
+}

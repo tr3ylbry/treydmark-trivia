@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-10",
+  "baseCommit": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "branch": "feat/public-showcase",
+  "revisionScope": "Base plus preserved pre-existing Solar/scope work and the fingerprinted C1 uncommitted additions; no commit/push/deployment.",
+  "implementation": {
+    "playerProfile": "release",
+    "topicId": "solar-system-exploration",
+    "difficulty": "standard",
+    "sourceAndPackVersion": "1.0.2",
+    "clues": 5,
+    "documents": 8,
+    "normalCatalogVersion": "1.0.0",
+    "requestAndReadinessInitialization": false,
+    "operatorAndLegacyRoundRoutes": false,
+    "separateReleaseRecoveryNamespace": true,
+    "serverFileCount": 13,
+    "publicAssetCount": 5,
+    "inventorySha256": "f110649ede797aa3abd9e01b84977a99d35f8a5d7a9f69c080ecd22d0b8a2b6d"
+  },
+  "verification": {
+    "startingJavaTests": 355,
+    "finalJavaTests": 378,
+    "addedTests": 23,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "packaging": "passed",
+    "nodeTests": 14,
+    "fullJavaCommand": "env CLUELAB_ASSISTANCE_ENABLED=false mvn -o -B -ntp clean verify",
+    "nodeCommand": "env CLUELAB_ASSISTANCE_ENABLED=false node --test tools/prepare-external-challenge.test.mjs tools/review-external-challenge.test.mjs tools/player-presentation.test.mjs",
+    "preparationReproducibility": "Identical prepare retry retained inventory hash and all bytes; second-destination determinism and changed-output/overlap refusals tested.",
+    "jarAssetsMatchInventory": true,
+    "privateContentAbsentFromJar": true,
+    "releaseAndNormalCatalogValidation": "passed; release source-only index restored/verified after missing-index rehearsal",
+    "realProductionLauncherRestart": "Exact full scored game JSON equal across process restart, ignoring object key order.",
+    "browserNormalGame": {
+      "observations": [
+        {
+          "category": "LUNAR MILESTONES",
+          "playerPoints": 100,
+          "computerPoints": 100,
+          "separateEvidence": true,
+          "duplicateStable": true
+        },
+        {
+          "category": "BEYOND THE HELIOSPHERE",
+          "playerPoints": 0,
+          "computerPoints": 100,
+          "separateEvidence": true,
+          "duplicateStable": true
+        },
+        {
+          "category": "PLANETARY LANDSCAPES",
+          "playerPoints": 100,
+          "computerPoints": 100,
+          "separateEvidence": true,
+          "duplicateStable": true
+        },
+        {
+          "category": "GIANT PLANETS",
+          "playerPoints": 100,
+          "computerPoints": 100,
+          "separateEvidence": true,
+          "duplicateStable": true
+        }
+      ],
+      "deliberatelyLostResponseRecovered": true,
+      "summary": [
+        400,
+        500
+      ],
+      "missedFilterRows": 1,
+      "reviewRows": 5,
+      "sourceLinks": 40,
+      "layouts": [
+        {
+          "width": 320,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "overflow": false
+        }
+      ],
+      "noRequestFetches": true
+    },
+    "browserMissingIndexGame": {
+      "completed": true,
+      "missingIndexGameScores": [
+        500,
+        0
+      ],
+      "allFiveComputerAnswersAbsent": true,
+      "earlierReceiptPreserved": true,
+      "deniedRoutes": [
+        {
+          "path": "/api/topic-requests",
+          "status": 404
+        },
+        {
+          "path": "/api/topic-requests/identity",
+          "status": 404
+        },
+        {
+          "path": "/api/jobs",
+          "status": 404
+        },
+        {
+          "path": "/api/assistance",
+          "status": 404
+        },
+        {
+          "path": "/api/rounds",
+          "status": 404
+        },
+        {
+          "path": "/private/pack.json",
+          "status": 404
+        },
+        {
+          "path": "/data/releases/solar-standard/release-inventory.json",
+          "status": 404
+        },
+        {
+          "path": "/builder.js",
+          "status": 404
+        }
+      ],
+      "excludedChoicesRejected": 4,
+      "requestUiHidden": true,
+      "noRequestFetches": true
+    },
+    "scopeAndKeyboard": "One Solar topic and Standard level; hidden request UI; no browser topic-request fetches; keyboard selection/hint/answer/advance/recovery/replay checked.",
+    "requestLedgerBeforeAfter": "All three existing request-ledger files unchanged; no new files/readiness leases.",
+    "testServerStopped": true
+  },
+  "preservation": {
+    "preExistingFiles": 365,
+    "unchangedPreExistingFiles": 359,
+    "intentionalExistingChanges": [
+      "docs/INITIAL-PUBLIC-RELEASE.md",
+      "docs/PUBLIC-RELEASE-PLAN.md",
+      ".gitignore",
+      "README.md",
+      "src/main/GameConfig.java",
+      "src/main/GameServer.java"
+    ],
+    "frozenSolarAndOtherDraftsUnchanged": true,
+    "existingClientAssetsUnchanged": true,
+    "originalCheckoutClean": true,
+    "normalCatalogAndHistoricalMeasurementsUnchanged": true
+  },
+  "limitations": [
+    "Loopback only; not a public deployment or launch approval.",
+    "C2 fair capacity/resource/request-search deadlines and C3 HTTPS/private-storage/backup/monitoring remain.",
+    "No new human content/difficulty, real-phone or spoken-screen-reader clearance; accepted media-sharing decision retained.",
+    "No AVA application changes or newly claimed AVA verification.",
+    "Application jar still includes private operator CLI/resources; HTTP does not expose them. Exact distribution/licensing remains later work.",
+    "No live assistance/provider/key/budget setup or paid/model calls."
+  ],
+  "initialDevelopmentIssues": [
+    "A private PackCatalog helper was initially referenced during compilation; replaced with public/package-visible validation before tests passed.",
+    "Final extra CLI-only overlap guard was added after browser HTTP verification and covered by the final 378-test suite; HTTP/config/catalog/assets remained unchanged.",
+    "Expected vector/sentence-split upstream diagnostics, injected engine failures and one deliberate aborted browser response are disclosed."
+  ],
+  "sourceAndGuideFingerprints": {
+    "src/main/GameConfig.java": "3d4f44e06b5550fac7d72e36f27b754b001b417e89b8b6f49db9fc26b7752396",
+    "src/main/GameServer.java": "f42add119777a09021d21b7899f5de09358d1943df3bf4711b4bf503386a7e10",
+    "src/main/PlayerRelease.java": "d6ed181db301686080d02020f5af51d85de3968d6c9b64ec792c9b77cf733249",
+    "src/test/java/main/PlayerReleaseTest.java": "317f8ac8cd6ffa2498a508d110b5952ceaf9229dcbecde84c0a8881ea67e0b78",
+    "data/releases/solar-standard/release-inventory.json": "f110649ede797aa3abd9e01b84977a99d35f8a5d7a9f69c080ecd22d0b8a2b6d",
+    "docs/PLAYER-RELEASE.md": "0f27a3fefbe289aafa2e6ae93e589128ab4bf165210b34d054a54c8e8060f0c7",
+    "docs/INITIAL-PUBLIC-RELEASE.md": "023e55a79cbefb5397c2e0e7bb41f42ccb6d2484cc648109e50aa1376aecd2df",
+    "docs/PUBLIC-RELEASE-PLAN.md": "87c935acfe4d27aebbc984ba6c86d7039da7967e2949f3c2ad3d4d161edaaaa3",
+    "README.md": "32b53aa9f86d6b4b935d00bfd83931825dce1a7793d6c1b9f53d75b7ace60a3c",
+    ".gitignore": "8c89195ad99b5eea086e3ed995e8a2b4d702b72f89d8278a4d5e2c3cf9ae1b26"
+  },
+  "privateEvidenceRoot": "drafts/local/player-release-c1-2026-11-10"
+}

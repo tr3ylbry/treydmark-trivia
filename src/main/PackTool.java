@@ -22,7 +22,10 @@ public final class PackTool {
                 System.out.println(validation(config.catalog)); break;
             case "index":
                 if (!option.isEmpty() && !option.equals("--rebuild")) throw new IllegalArgumentException("index supports only --rebuild");
-                index.build(option.equals("--rebuild"));
+                if (config.operations != null) {
+                    PackCatalog.require(option.isEmpty(), "C3 never rebuilds live/private indexes in place; prepare a separately versioned candidate");
+                    PlayerAdmin.index(config);
+                } else index.build(option.equals("--rebuild"));
                 System.out.println("Verified/built " + config.catalog.collections.size() + " source collections. Private clue packs were not indexed."); break;
             case "evaluate":
                 if (!option.isEmpty()) throw new IllegalArgumentException("evaluate accepts no extra options");

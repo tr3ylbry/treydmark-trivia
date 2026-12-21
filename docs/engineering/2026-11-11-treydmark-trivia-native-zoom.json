@@ -1,0 +1,143 @@
+{
+  "stage": "Renamed-asset native Chrome zoom follow-up",
+  "completedOn": "2026-11-11",
+  "status": "verified-with-bounded-http-rendering-scope",
+  "supersedesStatusOf": "2026-11-10-treydmark-trivia-native-zoom.json",
+  "candidate": {
+    "jarSha256": "1b0ba1c6d618cea3db91427b9e287f93c80f7227e334521546f742aa502d0346",
+    "inventorySha256": "972c155dd8b4ff6646f16f0897c9b79bffb45af7b8e64af1cf25064fb30a7585",
+    "pack": "1.0.3",
+    "sources": "1.0.2"
+  },
+  "scope": "Actual native Chrome page zoom on byte-matched loopback C2 HTTP fixture; not public HTTPS/proxy/Secure-cookie verification",
+  "nativeZoomVerified": true,
+  "actual200PercentCompleted": true,
+  "actual400PercentCompleted": true,
+  "nativeZoomPercentLabels": [
+    200,
+    400,
+    100
+  ],
+  "nativeMetrics": [
+    {
+      "percent": 100,
+      "innerWidth": 1586,
+      "clientWidth": 1571,
+      "scrollWidth": 1571,
+      "devicePixelRatio": 2
+    },
+    {
+      "percent": 200,
+      "innerWidth": 793,
+      "clientWidth": 785,
+      "scrollWidth": 785,
+      "devicePixelRatio": 4
+    },
+    {
+      "percent": 400,
+      "innerWidth": 396,
+      "clientWidth": 392,
+      "scrollWidth": 392,
+      "devicePixelRatio": 8
+    }
+  ],
+  "cssZoom": "1",
+  "viewportOverride": false,
+  "sameFiveBrowserAssets": true,
+  "samePackCollectionCreditsBytes": true,
+  "serverFilesVerified": 13,
+  "scriptedGames": {
+    "completed": 2,
+    "scores": [
+      [
+        400,
+        500
+      ],
+      [
+        400,
+        500
+      ]
+    ],
+    "intentionalWrongAnswerEachGame": true,
+    "generalAccuracyOrHumanStudy": false,
+    "sameQaIdentity": true,
+    "completedFirstGamePreserved": true,
+    "restartRecoveredPinnedRoundAndComputerCommitment": true,
+    "finalizedRounds": 10,
+    "sessionTotals": [
+      800,
+      1000
+    ]
+  },
+  "checked": [
+    "keyboard topic/difficulty menus",
+    "hint disclosure",
+    "native required-answer validation",
+    "aliases and intentional miss",
+    "result/summary focus",
+    "evidence and source-link focus/wrapping",
+    "missed-clue filter",
+    "replay",
+    "real server stop/start and Reconnect at 400%",
+    "native reload of completed game at 400%",
+    "no document horizontal overflow in tested states"
+  ],
+  "notNewlyChecked": [
+    "public TLS/proxy/Secure-cookie boundary",
+    "external source navigation",
+    "receipt download activation",
+    "lost response after commit injection",
+    "physical phone larger system text",
+    "spoken screen reader",
+    "human playtest or calibration",
+    "full Java/Node suite"
+  ],
+  "priorJavaNodeNotRerun": {
+    "java": 474,
+    "node": 31,
+    "packaging": "prior evidence"
+  },
+  "privateEvidence": "drafts/local/treydmark-trivia-native-zoom-2026-11-10",
+  "uiEvidenceSha256": "0ff010eec634018fad77707a8b41636502cb24dad8b34573f2420b1cfffa8c6d",
+  "screenshots": {
+    "100-restored.jpg": "8936b01655287bf2b926de03be98494e962ccc5bf452fcad66205626998e6356",
+    "200-credits.jpg": "b83938076e378325da57a49c444ff9fd4ee82362c23777021e07a6bddf95ecba",
+    "200-result.jpg": "029d1e3b53f43a8e060fbc483a5b323c5ab79a8140ffd04b4510df7ce18c4ca5",
+    "200-summary.jpg": "b5fb7523e2a30e926a61c4067c9b6cc9ab0d28ac8d91da23b325bba8c891e8f0",
+    "400-credits.jpg": "8531a54750228a0113379aff339c03f0678779058652c8be11fac38ecdf21374",
+    "400-evidence-links.jpg": "a941bdbd4fc42b6f2d66dd060800aafb31a50c6da288811ec53b36998900acc6",
+    "400-recovery-error.jpg": "2a0ab23b49cfd64a4a87931efd73cc13985df52b6ce5bfe0f52149424cea228d",
+    "400-result.jpg": "2bee9574dc0c5f8247a3e3704eaa29328d23228beb791337e2c5f64a4b492ce3",
+    "400-summary.jpg": "cfaa1dcf674f316cbe3af6435e2ce50e2e3b31e96fa5235aa36f30ae5b299dad",
+    "400-topic-picker.jpg": "4ee3a7f20664a2f47e8aacf9a510ea46f05561001e67379266fe192a088f5455",
+    "400-wordmark.jpg": "069c73de767ffda1ab5bb633f4f6174ec8d90abb4054eeace3fa10cd3fe04c09",
+    "ready-for-native-check.jpg": "cccd436275ded6e1bad1fd015799f9950e8ed24701d51f5a7a8e0e3469070eb5"
+  },
+  "captureCorrection": "400-wordmark.jpg captures the hint area, not wordmark proof; retained without relabeling",
+  "preservation": {
+    "startingFiles": 548,
+    "allStartingFilesUnchangedBeforeDocUpdate": true,
+    "startingFilesUnchangedAfterDocUpdate": 546,
+    "onlyStartingFileChanges": [
+      "docs/TREYDMARK-TRIVIA-LOCAL-RELEASE.md",
+      "docs/TREYDMARK-TRIVIA-VERIFICATION.md"
+    ],
+    "applicationFrozenContentParticipantRecordsAndOldMediaChanged": false,
+    "initialInProgressRecordPreserved": true
+  },
+  "cleanup": {
+    "nativeZoomRestored": 100,
+    "ownedChromeTabClosed": true,
+    "portsConfirmedClosed": [
+      8823,
+      8824
+    ]
+  },
+  "liveAssistanceEnabled": false,
+  "liveModelCalls": 0,
+  "paidCalls": 0,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "published": false
+}

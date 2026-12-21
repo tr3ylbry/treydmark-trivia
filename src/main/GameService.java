@@ -33,7 +33,9 @@ public final class GameService implements AutoCloseable {
 
     static final class GameError extends RuntimeException {
         final int status;
-        GameError(int status, String message) { super(message); this.status = status; }
+        final long retryAfter;
+        GameError(int status, String message) { this(status, message, 0); }
+        GameError(int status, String message, long retryAfter) { super(message); this.status = status; this.retryAfter = retryAfter; }
     }
 
     enum State { THINKING, READY, FINALIZED }
@@ -61,6 +63,8 @@ public final class GameService implements AutoCloseable {
         JsonObject result;
         Future<?> task;
         ScheduledFuture<?> timeout;
+        long searchDeadline;
+        boolean cancelled;
         Round(Question question, int number, String difficulty) {
             this(question, number, difficulty, null, null);
         }
@@ -94,6 +98,7 @@ public final class GameService implements AutoCloseable {
 
     static final class Session {
         final long created;
+        String admissionPeer = "";
         final Map<String, Round> rounds = new LinkedHashMap<>();
         Round current;
         int playerTotal, computerTotal;
@@ -124,11 +129,26 @@ public final class GameService implements AutoCloseable {
     private final Clock clock;
     private final long timeoutMs;
     private GameStore store;
-    private boolean storageFailed, closed;
-    private final ThreadPoolExecutor searches = new ThreadPoolExecutor(1, 1, 0, TimeUnit.SECONDS,
+    private volatile boolean storageFailed, closed;
+    private volatile long savingSince;
+    private final java.util.concurrent.ConcurrentMap<Thread, Long> runningSearches = new java.util.concurrent.ConcurrentHashMap<>();
+    private final java.util.concurrent.atomic.AtomicLong searchTimeouts = new java.util.concurrent.atomic.AtomicLong(), searchNoAnswers = new java.util.concurrent.atomic.AtomicLong();
+    private ThreadPoolExecutor searches = new ThreadPoolExecutor(1, 1, 0, TimeUnit.SECONDS,
             new ArrayBlockingQueue<>(32), daemonThreads("cluelab-search"));
-    private final ScheduledExecutorService timer = Executors.newSingleThreadScheduledExecutor(daemonThreads("cluelab-timeout"));
+    private final ScheduledThreadPoolExecutor timer = new ScheduledThreadPoolExecutor(1, daemonThreads("cluelab-timeout"));
+    private PlayerLimits limits;
     static final long SESSION_MS = TimeUnit.HOURS.toMillis(2);
+
+    synchronized GameService limited(PlayerLimits limits) {
+        if (store != null || !sessions.isEmpty()) throw new IllegalStateException("Configure limits before storage/use");
+        this.limits = limits;
+        searches.shutdownNow();
+        searches = new ThreadPoolExecutor(1, 1, 0, TimeUnit.SECONDS,
+                new ArrayBlockingQueue<>(limits.searchQueue), daemonThreads("cluelab-search"));
+        timer.setRemoveOnCancelPolicy(true);
+        return this;
+    }
+    synchronized boolean usesLimits(PlayerLimits policy) { return limits != null && limits.json.equals(policy.json); }
 
     /** Attach before exposing the service or opening sessions. Constructors remain ephemeral for embedders. */
     synchronized GameService durable(GameStore store) throws IOException {
@@ -159,12 +179,13 @@ public final class GameService implements AutoCloseable {
     private void persist() {
         healthy();
         if (store == null) return;
+        savingSince = System.nanoTime();
         try { store.write(GameState.write(sessions, usesCatalog())); }
         catch (IOException | RuntimeException error) {
             storageFailed = true; sessions.values().forEach(GameService::cancel);
             System.err.println("ClueLab game save failed (" + error.getClass().getSimpleName() + "); access stopped until restart.");
             throw new GameError(503, "The game could not be saved. Stop the player and restart after checking private storage, then reconnect to the committed result.");
-        }
+        } finally { savingSince = 0; }
     }
     String ownerIdentity(String credential) { return GameStore.identity(credential == null ? "" : credential); }
     synchronized String authorizedIdentity(String credential) { session(credential); return ownerIdentity(credential); }
@@ -235,6 +256,29 @@ public final class GameService implements AutoCloseable {
         if (sessions.size() >= 32) throw new GameError(503, "Local session limit reached. Wait for absolute session expiry.");
         String id = UUID.randomUUID().toString();
         sessions.put(ownerKey(id), new Session(clock.millis()));
+        persist();
+        return id;
+    }
+
+    /** Atomically admit and durably bind a new identity, never evicting an unexpired owner. */
+    synchronized String admitSession(String peer, PlayerLimits policy) {
+        healthy();
+        sessions.entrySet().removeIf(entry -> {
+            boolean expired = clock.millis() - entry.getValue().created >= SESSION_MS;
+            if (expired) cancel(entry.getValue());
+            return expired;
+        });
+        long now = clock.millis();
+        List<Session> samePeer = sessions.values().stream().filter(s -> s.admissionPeer.equals(peer)).toList();
+        if (samePeer.size() >= policy.peerSessions || sessions.size() >= policy.activeSessions) {
+            long expires = (samePeer.size() >= policy.peerSessions ? samePeer.stream() : sessions.values().stream())
+                    .mapToLong(s -> s.created + SESSION_MS).min().orElse(now + 1000);
+            throw VisitorAdmission.limited("New-session capacity is reached; existing players can still recover and play.",
+                    Math.max(1, (expires - now + 999) / 1000));
+        }
+        String id = UUID.randomUUID().toString();
+        Session session = new Session(now); session.admissionPeer = peer;
+        sessions.put(ownerKey(id), session);
         persist();
         return id;
     }
@@ -473,14 +517,39 @@ public final class GameService implements AutoCloseable {
         session.current = round;
         persist(); // Reservation/THINKING is durable before any task or response can escape.
         try {
-            round.task = searches.submit(() -> compute(round));
-            round.timeout = timer.schedule(() -> finishSearch(round, null, "timeout"), timeoutMs, TimeUnit.MILLISECONDS);
+            long wait = limits == null ? timeoutMs : limits.searchWaitMs;
+            round.searchDeadline = System.nanoTime() + TimeUnit.MILLISECONDS.toNanos(wait);
+            round.task = new FutureTask<Void>(() -> { if (beginSearch(round)) compute(round); }, null);
+            scheduleTimeout(round, wait);
+            searches.execute((Runnable) round.task);
         } catch (RejectedExecutionException busy) {
             finishSearch(round, null, "unavailable");
         }
     }
 
+    private synchronized boolean beginSearch(Round round) {
+        if (closed || storageFailed || round.cancelled || round.state != State.THINKING) return false;
+        if (System.nanoTime() - round.searchDeadline >= 0) { finishSearch(round, null, "timeout"); return false; }
+        if (limits != null) {
+            round.timeout.cancel(false);
+            round.searchDeadline = System.nanoTime() + TimeUnit.MILLISECONDS.toNanos(limits.searchRunMs);
+            scheduleTimeout(round, limits.searchRunMs);
+        }
+        return true;
+    }
+
+    private void scheduleTimeout(Round round, long milliseconds) {
+        long deadline = round.searchDeadline;
+        round.timeout = timer.schedule(() -> expireSearch(round, deadline), milliseconds, TimeUnit.MILLISECONDS);
+    }
+
+    synchronized void expireSearch(Round round, long deadline) {
+        // A queued timer may already be waiting for this lock when the worker replaces its deadline.
+        if (round.searchDeadline == deadline && System.nanoTime() - deadline >= 0) finishSearch(round, null, "timeout");
+    }
+
     private void compute(Round round) {
+        runningSearches.put(Thread.currentThread(), System.nanoTime());
         try {
             // This boundary deliberately has no answer key, player guess, or round object.
             QueryResponse response = round.pack == null ? computer.answer(round.question.category, round.question.clue)
@@ -504,12 +573,24 @@ public final class GameService implements AutoCloseable {
             if (failure instanceof InterruptedException) Thread.currentThread().interrupt();
             System.err.println("ClueLab retrieval failed (" + failure.getClass().getSimpleName() + ").");
             finishSearch(round, null, "unavailable");
-        }
+        } finally { runningSearches.remove(Thread.currentThread()); }
+    }
+
+    /** Never acquire the game monitor: a stuck save/search must not make its own heartbeat look healthy. */
+    JsonObject operationalStatus() {
+        long now = System.nanoTime(), since = savingSince;
+        long longest = runningSearches.values().stream().mapToLong(start -> Math.max(0, TimeUnit.NANOSECONDS.toMillis(now - start))).max().orElse(0);
+        long saveMs = since == 0 ? 0 : Math.max(0, TimeUnit.NANOSECONDS.toMillis(now - since));
+        boolean degraded = closed || storageFailed || saveMs > 5000 || longest > (limits == null ? timeoutMs : limits.searchRunMs) + 1000;
+        return Json.createObjectBuilder().add("degraded", degraded).add("closed", closed).add("storageFailed", storageFailed)
+                .add("savingMs", saveMs).add("longestSearchMs", longest).add("activeSearches", searches.getActiveCount()).add("queuedSearches", searches.getQueue().size())
+                .add("searchTimeouts", searchTimeouts.get()).add("searchNoAnswers", searchNoAnswers.get()).build();
     }
 
     private synchronized void finishSearch(Round round, QueryResponse response, String status) {
         if (closed || storageFailed) return;
-        if (round.state != State.THINKING) return; // Late/timeout results cannot change a committed answer.
+        if (round.cancelled || round.state != State.THINKING) return; // Late/timeout results cannot change a committed answer.
+        if (response != null && System.nanoTime() - round.searchDeadline >= 0) { response = null; status = "timeout"; }
         round.computerStatus = status;
         if (response != null) {
             round.responseTimeMs = response.responseTimeMs;
@@ -518,12 +599,18 @@ public final class GameService implements AutoCloseable {
         round.state = State.READY;
         if (round.game != null) round.game.revision++;
         persist(); // A READY view always represents a durable, immutable commitment.
+        if ("timeout".equals(status)) searchTimeouts.incrementAndGet();
+        if (round.candidate == null) searchNoAnswers.incrementAndGet();
         if (round.timeout != null) round.timeout.cancel(false);
         if ("timeout".equals(status) && round.task != null) {
             round.task.cancel(true);
             searches.purge();
         }
     }
+
+    synchronized int queuedSearches() { return searches.getQueue().size(); }
+    synchronized int searchThreads() { return searches.getLargestPoolSize(); }
+    synchronized int scheduledSearches() { return timer.getQueue().size(); }
 
     private Round round(Session session, String id) {
         Round round = session.rounds.get(id);
@@ -619,6 +706,7 @@ public final class GameService implements AutoCloseable {
 
     private static void cancel(Session session) {
         for (Round round : session.rounds.values()) {
+            round.cancelled = true;
             if (round.task != null) round.task.cancel(true);
             if (round.timeout != null) round.timeout.cancel(false);
         }

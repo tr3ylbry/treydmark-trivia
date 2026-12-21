@@ -1,5 +1,5 @@
 'use strict';
-import { sourceUrl, evidenceLinks, gameFocusTarget } from './presentation.mjs';
+import { sourceUrl, evidenceLinks, gameFocusTarget, newRequestId } from './presentation.mjs';
 const el = id => document.getElementById(id);
 let round = null, catalog = null, game = null, gameLength = 0;
 let busy = false, connected = false, poll, needsRecovery = false, epoch = 0;
@@ -159,7 +159,7 @@ function saveReceipt(receipt) {
     const file = new Blob([JSON.stringify({ format: 'cluelab-review-receipt', schemaVersion: 1, receipt }, null, 2) + '\n'], { type: 'application/json' });
     url = URL.createObjectURL(file);
     const link = document.createElement('a'); link.href = url;
-    link.download = `cluelab-${receipt.state === 'COMPLETED' ? 'game' : 'clue'}-${receipt.id}.json`;
+    link.download = `treydmark-trivia-${receipt.state === 'COMPLETED' ? 'game' : 'clue'}-${receipt.id}.json`;
     document.body.append(link); link.click(); link.remove();
   } catch {
     error('Your browser could not save the result. Keep this page open and record the review references before the session expires.');
@@ -423,7 +423,7 @@ el('start').addEventListener('click', () => action(async () => {
   const choice = catalog ? { topicId: topic.id, difficulty: difficultyPicker.value, packVersion: topic.packVersion, replay: gameMode() ? level.remaining < gameLength : level.exhausted }
     : { difficulty: difficultyPicker.value };
   if (gameMode()) {
-    renderGame(await api('/api/games', { ...choice, requestId: crypto.randomUUID() }));
+    renderGame(await api('/api/games', { ...choice, requestId: newRequestId() }));
     sessionData(await api('/api/session'));
   } else render(await api('/api/rounds', choice));
 }, { focusGameAfter: true }));
@@ -491,7 +491,7 @@ async function performRequestPending(){
   }catch(e){if(e.status){requestPending=null;rememberRequest();}requestNotice(e.message+' Use Reconnect Requests to recover, or a new Play intention after game-session expiry.');}
   finally{requestWorking=false;await loadRequests();}
 }
-async function requestMutation(path,data,play=false){if(requestWorking)return;if(requestPending){requestNotice('Recover the pending request first.');return;}requestPending={path,body:{retryId:crypto.randomUUID(),...data},play};rememberRequest();await performRequestPending();}
+async function requestMutation(path,data,play=false){if(requestWorking)return;if(requestPending){requestNotice('Recover the pending request first.');return;}requestPending={path,body:{retryId:newRequestId(),...data},play};rememberRequest();await performRequestPending();}
 el('topic-request-form').addEventListener('submit',event=>{event.preventDefault();requestMutation('/api/topic-requests',{topic:el('request-topic').value.trim(),difficulty:document.querySelector('input[name=request-level]:checked').value});});
 el('request-reconnect').addEventListener('click',async()=>{requestNotice('');if(requestPending)await performRequestPending();else await loadRequests();});
 el('request-new-identity').addEventListener('click',async()=>{try{await api('/api/topic-requests/identity',{confirmed:true});requestPending=null;rememberRequest();requestNotice('');await loadRequests();}catch(e){requestNotice(e.message);}});

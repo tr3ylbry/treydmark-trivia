@@ -68,6 +68,16 @@ and its version. A pack must pin the exact collection version. Never silently
 replace a published version. SHA-256 fingerprints detect local changes but are
 not signatures or proof that an upstream page has not changed.
 
+For an alias-only revision, retain the source collection bytes/version and make
+a new immutable pack plus updated catalog references/identity. Do not use a
+source-promotion command that advances both versions when the sources did not
+change. Retain the old pack, receipts and human observations under their original
+version; new software QA is not new human review. Release exports can explicitly
+select a fresh catalog identity with `--catalog <id> <version>`; see the
+[release exporter](PLAYER-RELEASE.md#explicit-catalog-identity) and the narrow
+[Solar 1.0.3 example](SOLAR-ALIAS-CORRECTION.md). Normal catalog activation remains
+the separate deliberate process in [Pack Activation](PACK-ACTIVATION.md).
+
 ## Source Collections
 
 A collection object requires `schemaVersion`, `id`, `version`, `language`,

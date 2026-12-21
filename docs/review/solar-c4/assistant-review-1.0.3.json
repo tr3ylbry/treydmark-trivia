@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "kind": "assistant-editorial-follow-up-not-human-approval",
+  "reviewedOn": "2026-11-10",
+  "reviewer": "Codex (AI assistant)",
+  "packId": "solar-system-showcase-clues",
+  "packVersion": "1.0.3",
+  "packSha256": "d45146e1e7b0b10cbcd87977593f84b2c749f679fe4c4ea5be2a22432d7cc336",
+  "collectionId": "solar-system-showcase-sources",
+  "collectionVersion": "1.0.2",
+  "collectionDigest": "3d7c0cd6188355db3411e364d24bd0aa29d720359b775533b168bdba72d410c6",
+  "coverage": {
+    "assistantChecked": 5,
+    "humanReviewed": 0,
+    "humanPlaytested": 0,
+    "calibrated": 0,
+    "total": 5
+  },
+  "limitations": "All five saved source contexts, premises, wording, hints, aliases and support ranges checked; current NASA references revisited on 2026-11-10. NASA pages are review references, not retrieval additions. Exact metadata/render caveats unchanged. Standard remains provisional. No new clue/source/alias correction established beyond separately authorized 1.0.3 Voyager I change. Device/reader observations and independent human editorial review are collected separately and not inferred from automation.",
+  "clues": [
+    {
+      "clueId": "solar-mars-landforms-01",
+      "sourceId": "solar-system-exploration-wp-14640471",
+      "snapshotSha256": "ad73d700430f3df6adbeb1d1bc14419479f3dfb3f877fdf4ada1ae018d4e1607",
+      "observedRevisionId": "1384417563",
+      "support": {
+        "start": 1236,
+        "end": 1543
+      },
+      "acceptedAliases": [
+        "Mars",
+        "Red Planet",
+        "The Red Planet"
+      ],
+      "hint": "It is the fourth planet from the Sun.",
+      "authoritativeContext": [
+        "https://science.nasa.gov/mars/facts/"
+      ],
+      "assistantFinding": "Both named landforms, fourth-planet hint and Red Planet alias supported. The longer saved support includes numerical height/length claims not used by the clue; NASA uses different measurement/rounding context. Do not equate base-to-summit height with height above datum or make these numbers a new clue without review. The question itself makes no numerical claim.",
+      "editorialCheck": "Two named landforms identify one planet; no answer text leaked in category. Hint deliberately lowers difficulty. No additional legitimate alias established as missing.",
+      "humanObservations": [],
+      "assistantDisposition": "retain in 1.0.3; supported for current wording",
+      "referenceCheckedOn": "2026-11-10"
+    },
+    {
+      "clueId": "solar-saturn-position-01",
+      "sourceId": "solar-system-exploration-wp-44474",
+      "snapshotSha256": "54a558b561adfb8db9b1e919846ab31e50eff7292ce75805e26f36fad854f8dd",
+      "observedRevisionId": "1383736367",
+      "support": {
+        "start": 0,
+        "end": 183
+      },
+      "acceptedAliases": [
+        "Saturn"
+      ],
+      "hint": "It has a bright, extensive ring system made mainly of ice particles.",
+      "authoritativeContext": [
+        "https://science.nasa.gov/saturn/facts/",
+        "https://www.nasa.gov/solar-system/saturns-rings-young-and-ephemeral-three-nasa-ames-studies-say/"
+      ],
+      "assistantFinding": "Sixth planet, second-largest planet, gas giant and primarily icy rings supported. Other giant planets also have rings; current clue does not claim exclusivity.",
+      "editorialCheck": "Actual wording says gas giant that is the sixth PLANET, not sixth gas giant. It does not claim Saturn alone has rings. Clear identifying constraints; hint lowers difficulty. One old participant's planet-order familiarity is not calibration or a new-version observation.",
+      "humanObservations": [],
+      "assistantDisposition": "retain in 1.0.3; supported for current wording",
+      "referenceCheckedOn": "2026-11-10"
+    },
+    {
+      "clueId": "solar-neptune-discovery-01",
+      "sourceId": "solar-system-exploration-wp-19003265",
+      "snapshotSha256": "471b1ce6045e51672058708c1469df98826d6e336ae47731c87b83ca81163e5c",
+      "observedRevisionId": "1384547758",
+      "support": {
+        "start": 979,
+        "end": 1299
+      },
+      "acceptedAliases": [
+        "Neptune"
+      ],
+      "hint": "It is the outermost of the eight planets.",
+      "authoritativeContext": [
+        "https://science.nasa.gov/neptune/neptune-facts/"
+      ],
+      "assistantFinding": "1846 recognized discovery following mathematical prediction supported. Earlier unrecognized observations, including Galileo, do not make 1846 its first-ever observation; current wording does not assert that. Eight-planet hint avoids treating Pluto as the ninth planet.",
+      "editorialCheck": "Category describes method, not answer. No unsupported priority claim about a single mathematician. Check player familiarity with discovery history separately from hint use.",
+      "humanObservations": [],
+      "assistantDisposition": "retain in 1.0.3; supported for current wording",
+      "referenceCheckedOn": "2026-11-10"
+    },
+    {
+      "clueId": "solar-apollo-first-landing-01",
+      "sourceId": "solar-system-exploration-wp-662",
+      "snapshotSha256": "0d1c15125f2e402e8fd4bf135dfd6c682d7fbb63417ce7c6d158ca9dad21940d",
+      "observedRevisionId": "1384203118",
+      "support": {
+        "start": 0,
+        "end": 150
+      },
+      "acceptedAliases": [
+        "Apollo 11",
+        "Apollo11"
+      ],
+      "hint": "Its lunar module was called Eagle.",
+      "authoritativeContext": [
+        "https://www.nasa.gov/mission/apollo-11/"
+      ],
+      "assistantFinding": "NASA confirms the first crewed lunar landing in July 1969 and Eagle lunar module. Apollo alone names a program, Eagle its lander, and other numbered Apollo missions are not this answer. Apollo11 is spacing shorthand for the same numbered mission. No new alias authorization/change is inferred from Voyager's specific correction. Additional spelling conventions may be editorial proposals, never automatic Roman/fuzzy grading.",
+      "editorialCheck": "Category and hint do not contain accepted answer. Existing normalization and compact alias retained; do not broaden to every Apollo mission.",
+      "humanObservations": [],
+      "assistantDisposition": "retain in 1.0.3; supported for current wording",
+      "referenceCheckedOn": "2026-11-10"
+    },
+    {
+      "clueId": "solar-voyager-interstellar-01",
+      "sourceId": "solar-system-exploration-wp-32781",
+      "snapshotSha256": "8ff9ba2997449d76c9630c7fd2dc05c0714aa6f58a4374f40d32d3fc9b75d6f3",
+      "observedRevisionId": "1384769530",
+      "support": {
+        "start": 1252,
+        "end": 1376
+      },
+      "acceptedAliases": [
+        "Voyager 1",
+        "Voyager1",
+        "Voyager I"
+      ],
+      "hint": "It launched in September 1977.",
+      "authoritativeContext": [
+        "https://science.nasa.gov/mission/voyager/voyager-1/",
+        "https://science.nasa.gov/photojournal/dione-circular-impact-craters/"
+      ],
+      "assistantFinding": "2012 heliopause crossing, first spacecraft to enter interstellar space, and September 1977 launch supported by NASA. NASA's Dione image description also uses Voyager I for the same spacecraft; current pack explicitly accepts it. Bare Voyager is a two-spacecraft/program name; Voyager 2/II is a different spacecraft. Heliopause crossing is not departure from all of the Solar System or the Sun's gravitational influence.",
+      "editorialCheck": "Hint distinguishes launch month but is still public opponent input. No source excerpt or key provided before scoring. Broader program aliases would be ambiguous.",
+      "humanObservations": [],
+      "assistantDisposition": "retain in 1.0.3; supported for current wording",
+      "referenceCheckedOn": "2026-11-10"
+    }
+  ],
+  "runtimeJarSha256": "ec270d835936e5ecaef4ee28b8a4f9659d5a38a57743a4072f9ea221126adf80",
+  "releaseInventorySha256": "1d1d146c362bd22d9966379411d35512f4c4d2c753e079e87d617d3aba70ae70",
+  "supersedesForCurrentCandidate": "assistant-review.json remains the immutable 1.0.2 checkpoint, not rewritten; original participant observations belong to 1.0.2 only."
+}

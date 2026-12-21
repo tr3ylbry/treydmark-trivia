@@ -1,0 +1,35 @@
+[Unit]
+Description=ClueLab Solar player (unapproved deployment example)
+After=network.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=cluelab
+Group=cluelab
+WorkingDirectory=/opt/cluelab/releases/solar-c4-unapproved
+Environment=CLUELAB_ASSISTANCE_ENABLED=false
+Environment=CLUELAB_DATA_ROOT=/var/lib/cluelab/runtime
+UMask=0077
+StateDirectory=cluelab
+StateDirectoryMode=0700
+ExecStart=/usr/bin/java -Xms256m -Xmx1536m -XX:MaxDirectMemorySize=256m -XX:ActiveProcessorCount=2 -Duser.home=/var/lib/cluelab -Djdk.httpserver.maxConnections=48 -Dsun.net.httpserver.clockTick=1000 -Dsun.net.httpserver.drainAmount=0 -Dsun.net.httpserver.idleInterval=5 -Dsun.net.httpserver.maxIdleConnections=8 -Dsun.net.httpserver.maxReqHeaderSize=8192 -Dsun.net.httpserver.maxReqHeaders=40 -Dsun.net.httpserver.maxReqTime=5 -Dsun.net.httpserver.maxRspTime=10 -Dsun.net.httpserver.timerMillis=1000 -cp app.jar:lib/* main.GameServer release/game.json
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+KillMode=control-group
+MemoryMax=3G
+TasksMax=128
+LimitNOFILE=1024
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/var/lib/cluelab
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

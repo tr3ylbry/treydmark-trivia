@@ -19,7 +19,7 @@ public class Watson {
     public static int run(String[] args, PrintStream output, PrintStream errors) {
         try {
             if (args.length == 0 || args[0].equals("help") || args[0].equals("--help")) {
-                output.println("IBM Watson / ClueLab retrieval foundation");
+                output.println("IBM Watson / Treydmark Trivia retrieval foundation (formerly ClueLab)");
                 output.println("index <wiki-directory> <index-base> <index-type> [--rebuild]");
                 output.println("evaluate <index-base> <index-type> <scorer> [questions-file] [--json]");
                 output.println("search <index-base> <index-type> <scorer> <clue text...>");

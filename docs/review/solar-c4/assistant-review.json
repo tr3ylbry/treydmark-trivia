@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "kind": "assistant-source-review-not-human-approval",
+  "reviewedOn": "2026-11-10",
+  "reviewer": "Codex (AI assistant)",
+  "packId": "solar-system-showcase-clues",
+  "packVersion": "1.0.2",
+  "packSha256": "c7f14228a8a452c6b6ac2d4eb2867a6bab83d6659173f76a94227e5e9ee6e9d2",
+  "collectionId": "solar-system-showcase-sources",
+  "collectionVersion": "1.0.2",
+  "collectionDigest": "3d7c0cd6188355db3411e364d24bd0aa29d720359b775533b168bdba72d410c6",
+  "coverage": { "assistantChecked": 5, "humanReviewed": 0, "humanPlaytested": 0, "calibrated": 0, "total": 5 },
+  "limitations": "Saved sources are selected Wikipedia leads, not full-page or guaranteed observed-revision renders. NASA pages were read in fuller context to corroborate premises and hints, not imported into retrieval. Unknown metadata elsewhere remains unknown. No clue, alias, hint, snapshot or scoring change was established as necessary. This private ledger is not retrieval input or a served asset.",
+  "clues": [
+    {
+      "clueId": "solar-mars-landforms-01",
+      "sourceId": "solar-system-exploration-wp-14640471",
+      "snapshotSha256": "ad73d700430f3df6adbeb1d1bc14419479f3dfb3f877fdf4ada1ae018d4e1607",
+      "observedRevisionId": "1384417563",
+      "support": { "start": 1236, "end": 1543 },
+      "acceptedAliases": ["Mars", "Red Planet", "The Red Planet"],
+      "hint": "It is the fourth planet from the Sun.",
+      "authoritativeContext": ["https://science.nasa.gov/mars/facts/"],
+      "assistantFinding": "Both named landforms, fourth-planet hint and Red Planet alias supported. The longer saved support includes numerical height/length claims not used by the clue; NASA uses different measurement/rounding context. Do not equate base-to-summit height with height above datum or make these numbers a new clue without review. The question itself makes no numerical claim.",
+      "editorialCheck": "Two named landforms identify one planet; no answer text leaked in category. Hint deliberately lowers difficulty. No additional legitimate alias established as missing.",
+      "humanObservations": []
+    },
+    {
+      "clueId": "solar-saturn-position-01",
+      "sourceId": "solar-system-exploration-wp-44474",
+      "snapshotSha256": "54a558b561adfb8db9b1e919846ab31e50eff7292ce75805e26f36fad854f8dd",
+      "observedRevisionId": "1383736367",
+      "support": { "start": 0, "end": 183 },
+      "acceptedAliases": ["Saturn"],
+      "hint": "It has a bright, extensive ring system made mainly of ice particles.",
+      "authoritativeContext": ["https://science.nasa.gov/saturn/facts/", "https://www.nasa.gov/solar-system/saturns-rings-young-and-ephemeral-three-nasa-ames-studies-say/"],
+      "assistantFinding": "Sixth planet, second-largest planet, gas giant and primarily icy rings supported. Other giant planets also have rings; current clue does not claim exclusivity.",
+      "editorialCheck": "Two independent identifying constraints, no category/title answer leakage; ring hint intentionally recognizable. Difficulty still requires people, not retrieval accuracy.",
+      "humanObservations": []
+    },
+    {
+      "clueId": "solar-neptune-discovery-01",
+      "sourceId": "solar-system-exploration-wp-19003265",
+      "snapshotSha256": "471b1ce6045e51672058708c1469df98826d6e336ae47731c87b83ca81163e5c",
+      "observedRevisionId": "1384547758",
+      "support": { "start": 979, "end": 1299 },
+      "acceptedAliases": ["Neptune"],
+      "hint": "It is the outermost of the eight planets.",
+      "authoritativeContext": ["https://science.nasa.gov/neptune/neptune-facts/"],
+      "assistantFinding": "1846 recognized discovery following mathematical prediction supported. Earlier unrecognized observations, including Galileo, do not make 1846 its first-ever observation; current wording does not assert that. Eight-planet hint avoids treating Pluto as the ninth planet.",
+      "editorialCheck": "Category describes method, not answer. No unsupported priority claim about a single mathematician. Check player familiarity with discovery history separately from hint use.",
+      "humanObservations": []
+    },
+    {
+      "clueId": "solar-apollo-first-landing-01",
+      "sourceId": "solar-system-exploration-wp-662",
+      "snapshotSha256": "0d1c15125f2e402e8fd4bf135dfd6c682d7fbb63417ce7c6d158ca9dad21940d",
+      "observedRevisionId": "1384203118",
+      "support": { "start": 0, "end": 150 },
+      "acceptedAliases": ["Apollo 11", "Apollo11"],
+      "hint": "Its lunar module was called Eagle.",
+      "authoritativeContext": ["https://www.nasa.gov/mission/apollo-11/"],
+      "assistantFinding": "First human lunar landing in July 1969 and lunar-module name supported. Mission, not whole Apollo program, is required. No exact day/time-zone claim. Roman-numeral variants are a possible review question, not a proven grading defect or added alias.",
+      "editorialCheck": "Category and hint do not contain accepted answer. Existing normalization and compact alias retained; do not broaden to every Apollo mission.",
+      "humanObservations": []
+    },
+    {
+      "clueId": "solar-voyager-interstellar-01",
+      "sourceId": "solar-system-exploration-wp-32781",
+      "snapshotSha256": "8ff9ba2997449d76c9630c7fd2dc05c0714aa6f58a4374f40d32d3fc9b75d6f3",
+      "observedRevisionId": "1384769530",
+      "support": { "start": 1252, "end": 1376 },
+      "acceptedAliases": ["Voyager 1", "Voyager1"],
+      "hint": "It launched in September 1977.",
+      "authoritativeContext": ["https://science.nasa.gov/mission/voyager/voyager-1/"],
+      "assistantFinding": "2012 heliopause crossing, first spacecraft in interstellar space and September 1977 launch supported. Crossing the heliopause is not leaving the Sun's gravity or the entire Solar System. Current wording preserves that distinction. Voyager 2 and unspecified Voyager are not interchangeable with Voyager 1.",
+      "editorialCheck": "Hint distinguishes launch month but is still public opponent input. No source excerpt or key provided before scoring. Broader program aliases would be ambiguous.",
+      "humanObservations": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "title": "Voyager 1",
+      "articleUrl": "https://example.invalid/voyager-interstellar",
+      "snapshotSha256": "80bc1e6743ab9eeeb26502c587eb79ff34f2172e995453ce0cdbdd27e9fc33ab"
+    },
+    {
+      "title": "Apollo 11",
+      "articleUrl": "https://example.invalid/apollo-first-landing",
+      "snapshotSha256": "e85e74574bbdddc5f9a796194fe0ea0b8f5ffdd24b375002ef44de0a4302df0d"
+    },
+    {
+      "title": "Orchid",
+      "articleUrl": "https://example.invalid/garden",
+      "snapshotSha256": "59aa8a29cca32b58ef88c966656d8ccddb9a22a4b64960762800015322b8e876"
+    },
+    {
+      "title": "Canvas",
+      "articleUrl": "https://example.invalid/studio",
+      "snapshotSha256": "cc68a8966f9e45344e034dd05a164c7e465eab335f8839b36e382c4584210d42"
+    },
+    {
+      "title": "Cobalt",
+      "articleUrl": "https://example.invalid/color",
+      "snapshotSha256": "694aed67414c5e026e2f3d935c89e463b81d8f24ec2770326bc988feac729785"
+    },
+    {
+      "title": "Amber",
+      "articleUrl": "https://example.invalid/decoy",
+      "snapshotSha256": "5bcb39610a1f9ae6d45091ad7e581ac6b0e0e45000cafbd951b7d7ab768a3152"
+    },
+    {
+      "title": "Quartz",
+      "articleUrl": "https://example.invalid/stone",
+      "snapshotSha256": "9855711ddc0c5e54608e5798337705b319b9a50d4167291cd2abbdaf9f4a537d"
+    },
+    {
+      "title": "Flute",
+      "articleUrl": "https://example.invalid/instrument",
+      "snapshotSha256": "2e9233c98c35a14e1d29fe38aa726b1dd853e2199bfc78fd77820122e8beea86"
+    }
+  ]
+}

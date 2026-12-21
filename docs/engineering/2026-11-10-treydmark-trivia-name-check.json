@@ -1,0 +1,58 @@
+{
+  "stage": "Treydmark Trivia selected candidate and bounded name check",
+  "date": "2026-11-10",
+  "ownerSelectedCandidate": "Treydmark Trivia",
+  "selectionScope": "Candidate for next check; app/domain/media rename or publication not performed.",
+  "status": "candidate-selected-preliminary-screen-complete-not-legal-clearance",
+  "summary": "docs/legal/TREYDMARK-TRIVIA-CHECK.md",
+  "privateEvidence": "drafts/local/treydmark-trivia-name-check-2026-11-10/check-notes.json",
+  "nativeUSPTOSearch": {
+    "confirmedNoResultQueries": [
+      "CM:\"Treydmark Trivia\"",
+      "CM:*treydmark*",
+      "CM:\"Trademark Trivia\""
+    ],
+    "mode": "Field tag and Search builder",
+    "positiveControlSerial": "73486115",
+    "nearbySpellingQuery": "CM:*treymark*",
+    "nearbyDisplayedRecords": [
+      {
+        "serial": "85892183",
+        "class": "033",
+        "status": "DEADCANCELLED"
+      },
+      {
+        "serial": "86292776",
+        "class": "033",
+        "status": "DEADABANDONED"
+      }
+    ],
+    "legalRelevanceAdjudicated": false,
+    "comprehensiveClearance": false,
+    "ownedContextClosed": true
+  },
+  "renamePlanPrepared": true,
+  "applicationRenamed": false,
+  "domainOrOriginSelected": false,
+  "domainAvailabilityChecked": false,
+  "domainRegistered": false,
+  "preservation": {
+    "startingNonignoredFiles": 529,
+    "unchangedFiles": 527,
+    "changedGuides": [
+      "docs/RELEASE-DECISIONS.md",
+      "docs/legal/NAME-SHORTLIST.md"
+    ],
+    "removed": [],
+    "allExistingAppContentAssetsObservationsAndMediaUnchanged": true
+  },
+  "testsRerun": false,
+  "serversStarted": 0,
+  "liveModelCalls": 0,
+  "paidCalls": 0,
+  "committed": false,
+  "pushed": false,
+  "deployed": false,
+  "published": false,
+  "notionUpdated": true
+}

@@ -1,0 +1,116 @@
+{
+  "stage": "C3: explicit HTTPS proxy and private player operations",
+  "date": "2026-11-10",
+  "status": "implemented-and-locally-verified-not-publicly-deployed",
+  "branch": "feat/public-showcase",
+  "baseCommit": "9470f51b76684aa646f530525607ac5e4c682f41",
+  "preexistingWork": "Uncommitted Solar/C1/C2 work retained; no commit, push, merge or publication.",
+  "candidate": {
+    "config": "data/releases/solar-standard-c3/game.json",
+    "configInventoryVersion": "1.2.0",
+    "sourcePackVersion": "1.0.2",
+    "clues": 5,
+    "documents": 8,
+    "publicOrigin": "https://127.0.0.1:8844",
+    "backend": "http://127.0.0.1:8814",
+    "inventorySha256": "c1e1ef7974e571916b67b93500328b8c9cab53e28cef5d2089af730ac7a2a5bc",
+    "publicAssets": 5,
+    "serverFilesWithoutInventory": 13,
+    "contentAndPublicAssetBytesUnchanged": true
+  },
+  "verification": {
+    "baselineJava": 406,
+    "finalJava": 439,
+    "newOperationsTests": 33,
+    "node": 14,
+    "packaging": "passed",
+    "jarSha256": "1acad2801fa2fdc61ee56cfa20e0e50012f013404fe2dda7f9ccb9692ebb2aa7",
+    "commands": [
+      "env CLUELAB_ASSISTANCE_ENABLED=false mvn -o -B -ntp clean verify",
+      "env CLUELAB_ASSISTANCE_ENABLED=false node --test tools/prepare-external-challenge.test.mjs tools/review-external-challenge.test.mjs tools/player-presentation.test.mjs",
+      "PlayerRelease verify: C1, C2 and C3 bundles",
+      "PlayerAdmin index/status/backup/restore with explicit CLUELAB_DATA_ROOT",
+      "PackTool validate data/game.json --indexes",
+      "git diff --check; Python HTTPS fixture AST parsing"
+    ],
+    "normalCatalogSetup": "Normal ignored indexes were initially absent. Built five small source collections without --rebuild, then normal catalog/index validation passed. No benchmark evaluation or historical index rebuild.",
+    "regressions": [
+      "strict canonical HTTPS origin and single-hop proxy headers; missing/forged/duplicated/multihop/untrusted inputs fail before admission",
+      "client-IP literal parsing without DNS; canonical IPv6 shared limits; no raw client address saved",
+      "Secure __Host- recovery cookies, required POST origin, external top-level navigation, disabled request/admin routes",
+      "explicit data-root requirement, no legacy-env ambiguity, unsafe paths/permissions/symlinks rejected without repair",
+      "stable deployment/origin namespace across fresh restore paths; original two-hour expiry retained",
+      "native runtime lock held across private-tree inspection, status and rejected same-process acquisition; verified from a separate OS process",
+      "running backup rejected; corrupt, oversized, changed-bundle and existing-output cases fail without restored/output destinations",
+      "restored save bytes, owner, score/receipt and pinned content verified; duplicate scoring stays unchanged",
+      "health freshness/stopped/degraded, missing-index non-creation, noncooperative engine and storage-failure visibility"
+    ],
+    "httpsBrowser": [
+      "two completed real-source games: desktop keyboard and emulated mobile touch",
+      "private answers hidden before scoring; correct/wrong/alias answers, hints, missed-clue review and evidence links",
+      "deliberately lost answer response recovered original receipt; focus retry then outcome",
+      "real SIGKILL/restart recovered the original scored game",
+      "replay retained completed receipt; duplicate answer did not change points",
+      "single-hop fixture stripped forged forwarding; fresh cookie-free requests got 429 with Retry-After and no Set-Cookie; existing owner still recovered",
+      "foreign origin rejected 403; private health URL unavailable 404",
+      "cold restore at a different root/config path recovered same browser cookie, completed receipts and session totals, then gameplay continued"
+    ],
+    "nativeLockFinding": {
+      "detectedBy": "Real CLI status reported stopped while server heartbeat was fresh; same-JVM tests alone did not expose it.",
+      "cause": "On POSIX, opening/closing another descriptor for a lock file can release that process native locks. The private-tree inspection read lock bytes. A rejected same-process acquisition/status probe could also close another descriptor.",
+      "fix": "Never read lock bytes in tree traversal; keep a strong FileLock reference; serialize same-process lease/probe bookkeeping and avoid opening its held lock again.",
+      "evidence": "Final native-lock probe rejects acquisition from another OS process before/after tree/status/rejected same-process probes, then succeeds only after close. Real live status and backup rejection also pass."
+    },
+    "coldRestore": {
+      "coldBackupAndRestoreSeconds": 2.128,
+      "originalSaveUnchanged": true,
+      "restoredSaveBytesIdentical": true,
+      "manifestFiles": 19,
+      "target": "3293c453043a3e318228cf9e3d588b7ae662e4d5b053a06b142e126d9df61c2e"
+    },
+    "upstreamDiagnostics": "Existing Lucene vector-module warning and CoreNLP sentence-splitter diagnostics observed; no scorer/content changes or extra model calls."
+  },
+  "preservation": {
+    "beforeFiles": 405,
+    "unchangedFiles": 394,
+    "intentionalModifiedFiles": [
+      "docs/INITIAL-PUBLIC-RELEASE.md",
+      "docs/PUBLIC-RELEASE-PLAN.md",
+      "src/main/PlayerHttpExecutor.java",
+      "src/main/PlayerRelease.java",
+      "README.md",
+      "docs/DURABLE-GAMES.md",
+      "src/main/GameConfig.java",
+      "src/main/GameServer.java",
+      "src/main/GameService.java",
+      "src/main/GameStore.java",
+      "src/main/PackTool.java"
+    ],
+    "removedFiles": [],
+    "frozenSelectionFiles": 94,
+    "frozenSelectionUnchanged": true
+  },
+  "privateEvidenceRoot": "drafts/local/player-operations-c3-2026-11-10",
+  "ownedVerificationServers": {
+    "ownedBackendStopped": true,
+    "ownedProxyStopped": true,
+    "portsClosed": [
+      8814,
+      8844
+    ]
+  },
+  "remaining": [
+    "actual public hostname, provider/cost, TLS proxy and persistent-volume selection/verification",
+    "host supervision, alert receiver, bounded log rotation and off-host backup/retention policy are not provisioned",
+    "single-host POSIX only; no network-filesystem/replication/power-loss durability or availability/SLO claim",
+    "single direct proxy hop; subpath/CDN topology/iframe publication not implemented",
+    "human Solar review/playtest/calibration 0/5; starter coverage remains separate at 0/60",
+    "real-phone and spoken screen-reader checks; exact software/model/source licensing and naming/distribution assessment",
+    "C4 final candidate clearance, then C5 matching Solar media/case study/Labs integration and explicit publication decision"
+  ],
+  "liveAssistance": "disabled",
+  "modelCalls": 0,
+  "paidCalls": 0,
+  "deployed": false,
+  "published": false
+}
