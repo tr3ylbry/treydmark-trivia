@@ -15,13 +15,17 @@ const Game = (() => {
     if (!IndexSearch.validMode(indexMode)) throw Error('Unknown Index mode.');
     const pack = Catalog.packs[key];
     if (!Trivia.lengths(pack).includes(length)) throw Error('Unavailable match length.');
-    if (!pack.daily) return create(key, indexMode, Catalog.draw(pack, length, history));
-    return { ...create(key, indexMode, Catalog.dailyOrder(date)), date };
+    const order = pack.daily ? Catalog.dailyOrder(date, pack) : Catalog.draw(pack, length, history);
+    const match = create(key, indexMode, order);
+    match.indexVersion = IndexSearch.version;
+    if (pack.daily) match.date = date;
+    return match;
   }
   function replay(entry) {
     const order = entry.date ? entry.order : Trivia.order(Math.random, entry.order.length)
       .map(i => entry.order[i]);
     const next = create(entry.pack, entry.indexMode, order);
+    if (entry.indexVersion !== undefined) next.indexVersion = entry.indexVersion;
     if (entry.date) next.date = entry.date;
     return next;
   }
@@ -49,7 +53,10 @@ const Game = (() => {
     const earned = [];
     if (totals.wins) earned.push('Beat the Index');
     if (totals.perfect) earned.push('Perfect score');
-    if (topics.size >= 4) earned.push('Played all four topics');
+    if (topics.size >= 12) earned.push('Played all twelve topics');
+    else if (topics.size >= 9) earned.push('Played nine topics');
+    else if (topics.size >= 6) earned.push('Played six topics');
+    else if (topics.size >= 4) earned.push('Played four topics');
     return earned;
   }
   function stats(history, packs) {
@@ -69,8 +76,9 @@ const Game = (() => {
     if (state.rounds.length === state.order.length) return 'summary';
     return state.rounds.length > state.index ? 'result' : 'question';
   }
-  function commit(custom, question, hint, corpus, indexMode) {
-    return custom ? { answer: null, evidence: null } : IndexSearch.retrieve(question, hint, corpus, indexMode);
+  function commit(custom, question, hint, corpus, indexMode, version) {
+    if (custom) return { answer: null, evidence: null };
+    return IndexSearch.retrieve(question, hint, corpus, indexMode, version);
   }
   function submit(state, guess, clue, opponent) {
     if (view(state) !== 'question') throw Error('This clue is already scored.');
@@ -86,6 +94,7 @@ const Game = (() => {
     const snapshot = Trivia.archive(state);
     if (!pack.custom) {
       snapshot.indexMode = state.indexMode ?? 'full';
+      if (state.indexVersion !== undefined) snapshot.indexVersion = state.indexVersion;
       snapshot.clueCount = state.order.length;
       snapshot.pack = state.pack;
       if (state.date) snapshot.date = state.date;
@@ -109,10 +118,15 @@ const Game = (() => {
       if (['close', 'weak', 'picked'].includes(reason)) opponent.reason = reason;
       const result = { guess, player, computer, opponent, clue: clue[1], correctAnswer: clue[3] };
       if (!pack.custom) {
-        const set = Catalog.scope(pack, state.order[i]);
+        const set = Catalog.scope(pack, state.order[i], state.indexVersion);
         const citation = id => {
           const doc = set.corpus.find(d => d[0] === id);
-          return doc ? { title: doc[1], note: doc[2], url: doc[3], credit: set.credit } : null;
+          if (!doc) return null;
+          const source = doc[4] ? {
+            credit: 'Wikipedia contributors; shortened introduction, parentheticals removed',
+            article: doc[5], contributors: Wiki.authorsUrl(doc[4]), license: Wiki.licenseUrl,
+          } : { credit: set.credit };
+          return { title: doc[1], note: doc[2], url: doc[3], ...source };
         };
         result.topic = set.label;
         result.retrieved = citation(r.opponent.evidence);

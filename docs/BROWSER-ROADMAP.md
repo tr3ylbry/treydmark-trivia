@@ -1,5 +1,7 @@
 # Treydmark Trivia browser-first roadmap
 
+**Current: [RC.10 integration review](REPOSITORY_CONSOLIDATION.md).** Earlier statuses refer to their own checkpoints.
+
 2026-12-21. The primary release is a local-first browser game with a portable file and a static site. No dedicated game server, paid API or account. Java hosting, proxy operations, supervision, database or filesystem provisioning, backups and restore planning are deferred unless a future server edition is justified. Preserve those [runbooks](PLAYER-OPERATIONS.md). [Stage 3](STAGE-3-INDEX.md) implemented locally for Solar. Custom retrieval investigated, not enabled. [Stage 4](STAGE-4-GAMEPLAY.md) playable locally across four curated topics. [Stage 5 Field Guide](STAGE-5-FIELD-GUIDE.md) implemented and browser-tested locally.
 
 [Stage 6 report](STAGE-6-READINESS.md): local browser RC 1.0.0-rc.1 checked. [Stage 7 private proof](STAGE-7-LABS.md) verified locally. Public gates remain open.
@@ -74,7 +76,35 @@
 
 **P0 | Private integration and case-study draft verified; media and publication pending | Required for launch.** Depends on Stage 6 and access to the intended Labs branch. Integrate the static game privately. Prepare an engineering case study tracing coursework, restoration, server and browser architectures, a new gameplay demonstration, captions, screenshots, credits and project documentation. Accept after private production-like navigation, asset path, privacy and gameplay checks against the exact proposed cut and build. Explicit owner approval is required before deployment or publication.
 
-## Stage 8: Future enhancements
+## Stage 8A: opponent intelligence and transparency
+
+**P1 | Local candidate, not released.** Depends on the RC.2 player and private review shell. Compare genuine errors and passes, keep prior scores stable, explain all modes after reveal and exercise standalone, nested and paired gameplay. [Checks and limitations](REPOSITORY_CONSOLIDATION.md#game-evolution). Fairness for real players remains uncalibrated.
+
+## Stage 8B: more competition in the source notes
+
+**P1 | Local RC.4 verified; human review pending.** Depends on 8A. [Two new illustrated topics](REPOSITORY_CONSOLIDATION.md#game-evolution), 20 clues, 32 source notes, six-topic mixed play and a 12-day Daily Five. Require the original 40 results unchanged, all-mode measurements with and without extra notes, traceable evidence and compatible saves. Next gate: observe real players comparing Quick and Focused on unseen questions. Full remains a tie-only benchmark.
+
+## Stage 8C: history, geography and popular culture
+
+**P1 | Private RC.5 verified; player review pending.** Builds on 8B. [U.S. documents, countries and films](REPOSITORY_CONSOLIDATION.md#game-evolution) add 30 clues and 48 notes. Keep the original 60 intact. Exercise each new question with all three opponents, including picks, passes, citations and replay. Mixed and Daily v4 reach all nine topics. No release authorization.
+
+## Stage 8D: artists, television series and world leaders
+
+**P1 | Local RC.6; human review pending.** Depends on 8C. [Three new illustrated topics](REPOSITORY_CONSOLIDATION.md#game-evolution), 30 clues, 48 notes and a 24-day Daily Five rotation. Require stable prior results, separate aliases and sources, mode-by-mode receipt checks, mixed play and recovery. Quick outscored Focused in Music, but not overall. Full still only allows a tie.
+
+## Stage 8E: fresh matches and discovery
+
+**P1 | Local RC.7; player feedback pending.** Depends on 8D. [Add depth before breadth](REPOSITORY_CONSOLIDATION.md#game-evolution): 40 additional prompts using existing notes. Require three non-overlapping five-clue games per expanded topic, a 32-day cycle, keyboard-accessible topic filters and exact history replay. Preserve opponent inputs and earlier games. Human fairness observations remain separate.
+
+## Stage 8F: match guidance and replay progression
+
+**P1 | Local RC.8; real-player fairness evaluation pending.** Builds on 8E. [Match guide](REPOSITORY_CONSOLIDATION.md#game-evolution) compares topic-level performance and uses recent local scores for optional suggestions. Keep all three modes, committed answers, scoring and previous receipts intact. Verify choices against all pools, mode switching, shorter fresh draws and original replay. No opponent tuning from synthetic scores.
+
+## Stage 8G: independent source expansion
+
+**P1 | Private RC.9 verified; generalization unresolved.** Builds on 8F. [416-note library](REPOSITORY_CONSOLIDATION.md#game-evolution), separate 305-item external probe, Full word variants and ordered pairs. Require mode-by-mode results, preserved old search scope, source credits, recovery and private Labs checks. Do not ship the aggressive Focused experiment. Full remains tie-only on authored material.
+
+## Later enhancements
 
 **P3 | Exploratory | No release commitment.** Depends on evidence of demand and separate design approval. Consider multiplayer, cross-device progress, authoritative competitive leaderboards, additional sources, semantic or advanced retrieval, optional server-backed or AI-assisted features. Accept an experiment only with a clear benefit over the local baseline, cost and data boundaries, tests and a rollback path. Competitive results require trusted scoring. Any hosting, assistance or paid service requires a separate decision.
 
@@ -86,4 +116,4 @@
 
 ## Next decision
 
-Next: review the [private Labs integration and case study](STAGE-7-LABS.md), then settle media and launch gates. Walk through the Field Guide on real phones and with a spoken reader; recheck zoom on the integrated build. Playtest the three new packs, especially Quick versus Focused and repeated short draws. Review aliases, ambiguity, attribution, rights and privacy before public use. Keep custom play solo. Any new retrieval study needs fresh external questions, stronger independent evidence and explicit coverage/abstention tests. Keep Stage 2I panels as regression material.
+Next: investigate source evidence coverage and false guesses on development data, then freeze a topic-balanced, unseen external test before evaluating another search policy. Collect Quick versus Focused observations in RC.9 using the fresh opponent selector, including rejected aliases and subject familiarity. Compare Music with Television and World History before considering opponent changes. Broader international series, contemporary history and music beyond the Hall remain ideas, not commitments. Retain solo Wikipedia until independent evidence is adequate. Revisit real devices, spoken accessibility, media, rights and production integration before a new release.

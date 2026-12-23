@@ -7,24 +7,40 @@ const Guide = (() => {
       /[&<>"']/g,
       (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c],
     );
+  // Keep the portable file and independent site free of host-specific links.
+  function labsReturn(url) {
+    if (!url?.pathname.startsWith('/labs/trivia/')) return '';
+    if (['127.0.0.1', 'localhost', '[::1]'].includes(url.hostname) &&
+        ['http:', 'https:'].includes(url.protocol)) return '/labs#trivia-title';
+    return url.protocol === 'https:' ? 'https://www.treydmarktech.com/labs#trivia-title' : '';
+  }
+  const labs = labsReturn(globalThis.location);
   const wordmark = '<span class="word">Treydmark <em>Trivia.</em></span>';
   const signature = `<span class="signature">
 <svg viewBox="0 0 36 32" width="35" height="32" aria-hidden="true" fill="currentColor"><path d="M1 3h34l-4 7H5ZM7 13h9v16h-2ZM19 13h10l-10 17Z"/></svg><span>Treydmark <b>/</b> Labs</span></span>`;
 
   const topics = [
-    { key: 'standard-v2', label: 'Solar System', symbol: 'shards' },
-    { key: 'wildlife-v1', symbol: 'paw' },
-    { key: 'landmarks-v1', symbol: 'shards' },
-    { key: 'orchestra-v1', symbol: 'shards' },
-    { key: 'mix-v2', symbol: 'index' },
+    { key: 'standard-v2', group: 'Science', label: 'Solar System', symbol: 'shards' },
+    { key: 'wildlife-v1', group: 'Science', symbol: 'paw' },
+    { key: 'landmarks-v1', group: 'Places & history', symbol: 'shards' },
+    { key: 'orchestra-v1', group: 'Arts & culture', symbol: 'shards' },
+    { key: 'elements-v2', group: 'Science', symbol: 'shards' },
+    { key: 'missions-v2', group: 'Science', symbol: 'shards' },
+    { key: 'history-v2', group: 'Places & history', symbol: 'shards', detail: 'Documents' },
+    { key: 'geography-v2', group: 'Places & history', symbol: 'shards', detail: 'Countries' },
+    { key: 'pop-v2', group: 'Arts & culture', symbol: 'shards', detail: 'Movies' },
+    { key: 'music-v2', group: 'Arts & culture', symbol: 'shards', detail: 'Artists' },
+    { key: 'television-v2', group: 'Arts & culture', symbol: 'shards', detail: 'Series' },
+    { key: 'world-v2', group: 'Places & history', symbol: 'shards', detail: 'Leaders' },
+    { key: 'mix-v6', symbol: 'index' },
     { key: 'wiki', label: 'Custom Topic', symbol: 'link' },
   ];
   const solar = (key) => key === 'standard' || key === 'standard-v2' || key === 'warmup';
   function topicIndex(key) {
     if (solar(key)) return 0;
-    if (key === 'daily-v1' || key === 'mix-v1' || key === 'daily-v2') return 4;
-    if (key.startsWith('wiki-')) return 5;
-    return topics.findIndex((t) => t.key === key);
+    if (key.startsWith('daily-') || key.startsWith('mix-')) key = 'mix-v6';
+    if (key.startsWith('wiki-')) key = 'wiki';
+    return topics.findIndex((t) => theme(t.key) === theme(key));
   }
   function theme(key) {
     if (solar(key)) return 'solar';
@@ -49,7 +65,7 @@ const Guide = (() => {
     return `<div class="wrap">
       ${
         home
-          ? signature
+          ? (labs ? `<a class="labs-link" href="${labs}" aria-label="Back to Treydmark Labs">${signature}</a>` : signature)
           : `<button class="exit" id="home" aria-label="${back}">${icon('back', 18)}<span>${back}</span></button>
         <div class="small-word">${wordmark}</div>`
       }
@@ -58,9 +74,9 @@ const Guide = (() => {
       <button id="help" aria-label="How to play" aria-haspopup="dialog">${icon('info', 19)}<span>How to play</span></button>
       </nav></div>`;
   }
-  function home(streak, resume) {
+  function home(streak, resume, history) {
     const packs = Catalog.packs;
-    const count = packs['mix-v2'].clues.length;
+    const count = packs['mix-v6'].clues.length;
     return `<div class="intro"><h1 id="view-title" tabindex="-1">${wordmark}</h1><p>You vs. <strong>the Index.</strong></p></div>
     ${resume ? `<button id="resume" class="resume">${icon('replay')} Resume ${esc(resume)} ${icon('arrow')}</button>` : ''}
     <section class="feature">
@@ -68,21 +84,30 @@ const Guide = (() => {
       <div class="feature-copy">
         <div class="micro">${icon('calendar', 16)} Daily challenge</div>
         <h2>Daily Five</h2>
-        <p>Five clues across all four topics.</p>
-        <button class="primary" data-pack="daily-v2">Play Daily Five ${icon('arrow', 19)}</button>
+        <p>Five clues from five different topics.</p>
+        <button class="primary" data-pack="daily-v6">Play Daily Five ${icon('arrow', 19)}</button>
       </div>
       ${streak ? `<div class="streak">${icon('flame', 17)} ${streak}-day streak</div>` : ''}
     </section>
     <div class="topics-title"><h2>Choose a topic</h2><span class="pool">${count} curated clues</span></div>
+    <div class="filters" role="group" aria-label="Filter curated topics">
+      ${['All', ...new Set(topics.map(t => t.group).filter(Boolean))]
+        .map(group => `<button data-group="${esc(group)}" aria-pressed="${group === 'All'}">${esc(group)}</button>`).join('')}
+    </div>
+    <span class="sr" role="status" id="filter-count"></span>
+    ${history.length ? '<p class="note availability">Fresh clues are outside your last ten finishes.</p>' : ''}
     <div class="topics">${topics
-      .map(({ key, label }, i) => {
+      .map(({ key, label, detail, group }, i) => {
         const custom = key === 'wiki';
         const size = solar(key)
           ? packs['standard-v2'].clues.length + packs.warmup.clues.length
           : packs[key]?.clues.length;
-        return `<button class="topic t${i}" ${custom ? 'id="topic"' : 'data-pack="' + key + '"'}>
+        const fresh = custom ? 0 : Catalog.freshCount(packs[key], history) +
+          (solar(key) ? Catalog.freshCount(packs.warmup, history) : 0);
+        const countLabel = history.length ? fresh + '/' + size + ' fresh' : size + ' clues';
+        return `<button class="topic t${i}" data-subject="${esc(group)}" ${custom ? 'id="topic"' : 'data-pack="' + key + '"'}>
         ${Art.topic(i)}
-        <span class="topic-text"><strong>${esc(label ?? packs[key].label)}</strong><small>${custom ? 'Wikipedia · Solo' : size + ' clues'}</small></span>
+        <span class="topic-text"><strong>${esc(label ?? packs[key].label)}</strong><small>${custom ? 'Wikipedia · Solo' : (detail ? detail + ' · ' : '') + countLabel}</small></span>
         <span class="turn">${icon(custom ? 'link' : 'arrow', 18)}</span>
       </button>`;
       })
@@ -92,18 +117,28 @@ const Guide = (() => {
     return `<fieldset class="picker" id="${name}" ${disabled ? 'disabled' : ''}>
       <legend>${label}</legend><div class="options">${choices
         .map(
-          ([key, title]) =>
+          ([key, title, stat]) =>
             `<label><input type="radio" name="${name}" value="${esc(key)}" ${key === value ? 'checked' : ''}
-          ${description ? 'aria-describedby="' + description + '"' : ''}><span>${esc(title)}</span></label>`,
+          ${description ? 'aria-describedby="' + description + '"' : ''}><span>${esc(title)}${stat ? '<small>' + esc(stat) + '</small>' : ''}</span></label>`,
         )
         .join('')}</div></fieldset>`;
   }
-  function setup(key, length, indexMode) {
+  function opponents(info, mode, next = false) {
+    const modes = Object.entries(IndexSearch.modes).map(([id, policy]) =>
+      [id, policy.label, info.correct[id] + '/' + info.size + ' right']);
+    const basis = info.played >= Trivia.count
+      ? 'Closest non-perfect score to yours: ' + info.right + '/' + info.played + ' across recent distinct clues.'
+      : 'Lowest Index score in this pool.';
+    return `${choices('opponent', next ? 'Fresh match opponent' : 'Opponent', modes, mode, 'index-help matchup')}
+      <p class="note" id="matchup"><strong>Try ${IndexSearch.modes[info.suggested].label}.</strong>
+        ${basis} Index scores cover the whole pool, not your draw.</p>
+      <p class="note" id="index-help" role="status"></p>`;
+  }
+  function setup(key, length, indexMode, info) {
     const pack = Catalog.packs[key];
     const i = topicIndex(key);
     const sizes = Trivia.lengths(pack);
     const title = solar(key) ? topics[0].label : pack.label;
-    const modes = Object.entries(IndexSearch.modes).map(([id, policy]) => [id, policy.label]);
     return `<div class="banner t${i}">${pack.daily ? Art.landscape() : Art.topic(i)}
       <div class="micro">Match setup</div><h1 id="view-title" tabindex="-1">${esc(title)}</h1></div>
       ${
@@ -129,11 +164,10 @@ const Guide = (() => {
       )}
       <p class="note" id="pack-help">${
         pack.daily
-          ? 'Same five clues for everyone, changing at midnight UTC. Repeats every eight days.'
+          ? 'Same five clues for everyone, changing at midnight UTC. Repeats every ' + pack.clues.length / Trivia.count + ' days.'
           : pack.clues.length + ' clues in this pool. Less recently played clues come first.'
       }</p>
-      ${choices('opponent', 'Opponent', modes, indexMode, 'index-help')}
-      <p class="note" id="index-help" role="status"></p>
+      ${opponents(info, indexMode)}
       <div class="actions"><button class="primary" id="start">Start match ${icon('arrow')}</button>
       <button class="secondary" id="topics">All topics</button></div>
       <p class="note">100 points per correct answer. No time limit. Free hints.</p>`;
@@ -168,6 +202,64 @@ const Guide = (() => {
       <p id="guess-error" role="alert" class="error"></p></form>
       ${solo ? '' : `<p class="commit">${icon('lock', 15)} The Index has locked in its answer.</p>`}`;
   }
+  function highlight(text, terms, policy) {
+    return text.split(/([\p{L}\p{M}0-9]+)/u).map(part =>
+      IndexSearch.tokens(part, policy).some(word => terms.includes(word))
+        ? '<mark><span class="sr">Keyword: </span>' + esc(part) + '</mark>' : esc(part)).join('');
+  }
+
+  function wikiCredit(d) {
+    return `<p class="note"><a href="${esc(d[3])}" target="_blank" rel="noopener noreferrer">${esc(d[5])}</a> ·
+      <a href="${esc(Wiki.authorsUrl(d[4]))}" target="_blank" rel="noopener noreferrer">Wikipedia contributors</a> ·
+      shortened, parentheticals removed · <a href="${Wiki.licenseUrl}" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>`;
+  }
+
+  function insideIndex(trace, prompt, hint) {
+    const heading = '<details class="inside-index"><summary>Inside the Index</summary>';
+    if (!trace) return heading + '<p>Search details unavailable for this saved answer.</p></details>';
+    const { mode, policy, ranked, query, cue, reason, alternatives, count } = trace;
+    const { minimum, margin, modes, hintWeight } = IndexSearch;
+    const top = ranked[0];
+    const lead = top && ranked[1] ? top.score - ranked[1].score : null;
+    const num = n => n.toFixed(2);
+    const decision = reason === 'weak'
+      ? `Passed. The best score was ${num(top?.score ?? 0)}, below ${num(minimum)}.`
+      : reason === 'close'
+        ? `Passed. The two best notes were only ${num(lead)} apart. A lead of ${num(margin)} is required.`
+        : `Picked ${esc(top.d[1])} with ${num(top.score)}${lead === null ? '' : ', ahead by ' + num(lead)}.`;
+    const rule = policy === 1 && mode !== 'full'
+      ? 'Original rules: first ' + (mode === 'quick' ? 'two' : 'four') + ' keywords. No hint.'
+      : modes[mode].description;
+    const phrases = policy === 3 && mode === 'full';
+    const tokenizer = phrases ? 3 : 1;
+    const candidates = ranked.filter(row => row.score > 0).slice(0, 3);
+    const rows = candidates.map(({ d, score, matches, hints, adjacent }, i) =>
+      `<div class="index-rank">
+        <b>${i + 1}. ${esc(d[1])}</b><span>${num(score)}</span>
+        <p>${highlight(d[2], [...matches, ...hints], tokenizer)}</p>
+        ${adjacent?.length ? '<p>Ordered pairs: ' + esc(adjacent.join(', ')) + '</p>' : ''}
+        ${d[4] ? wikiCredit(d) : ''}
+      </div>`).join('');
+    const compare = alternatives.map(other =>
+      `<div><b>${modes[other.mode].label}</b> ${esc(other.answer ??
+        (other.reason === 'weak' ? 'Pass: weak evidence' : 'Pass: close scores'))}</div>`).join('');
+    return heading + `<div class="index-card">
+      <div class="micro">${modes[mode].label} Index · ${count} notes</div>
+      <p class="index-call">${decision}</p>
+      <p>${rule} ${query.length ? 'Underlined words show the search.' : 'No clue words matched within this budget.'}</p>
+      <blockquote>${highlight(prompt, query, tokenizer)}</blockquote>
+      ${mode === 'full' ? '<p>Hint: ' + highlight(hint, cue, tokenizer) + '</p>' : ''}
+      <div class="micro">Top matches</div>
+      ${rows || '<p>No note matched any search word.</p>'}
+      <p>Rarer words weigh more. Scores are search weights, not probabilities or points.
+        ${mode === 'full' ? 'Hint matches count at ' + hintWeight * 100 + '% weight.' : ''}
+        ${phrases ? 'Full matches word variants and adds ' + IndexSearch.pairBonus + ' per distinct adjacent keyword pair in clue order.' : ''}
+        Minimum ${num(minimum)} · Required lead ${num(margin)}.</p>
+      <div class="micro">Other modes · Not scored</div>
+      <div class="index-compare">${compare}</div>
+    </div></details>`;
+  }
+
   function reviewRow(round, i, q, detail) {
     return `<li class="row ${round.player ? 'correct' : 'incorrect'}"><details>
       <summary>
@@ -178,7 +270,8 @@ const Guide = (() => {
       <div class="expanded"><p>${esc(q[1])}</p>${detail}</div>
       </details></li>`;
   }
-  function summary(state, solo, label, scoreboard, missed, review) {
+  function summary(state, solo, label, scoreboard, missed, review, next, info) {
+    const fresh = next?.length;
     const total = Trivia.totals(state.rounds);
     const win = !solo && total.player > total.computer;
     const title = solo
@@ -196,8 +289,14 @@ const Guide = (() => {
       <div class="kicker">${matchLabel(state.pack, label)}</div>
       <div id="totals">${scoreboard}</div>
     </div>
+    ${next ? `<div class="next-match">
+      ${fresh && info ? opponents(info, state.indexMode ?? 'full', true) : ''}
+      <p class="note">${next.remaining} fresh ${next.remaining === 1 ? 'clue' : 'clues'} left in this pool.
+        ${fresh ? 'Replay keeps the original opponent.' : 'Not enough for a fresh match.'}</p>
+    </div>` : ''}
     <div class="result-actions">
-      <button class="primary" id="again">${icon('replay', 18)} Play again</button>
+      ${fresh ? '<button class="primary" id="fresh">Fresh match · ' + fresh + ' clues ' + icon('arrow', 17) + '</button>' : ''}
+      <button class="${fresh ? 'secondary' : 'primary'}" id="again">${icon('replay', 18)} ${fresh ? 'Replay set' : 'Play again'}</button>
       <button class="secondary" id="change">${solo ? 'Change topic' : 'New topic'} ${icon('arrow', 17)}</button>
     </div>
     <section class="review-panel">
@@ -205,7 +304,8 @@ const Guide = (() => {
       <label><input type="checkbox" id="missed" ${missed ? 'checked' : ''}><span class="switch"></span> Missed only</label></div>
       <div id="review">${review}</div>
     </section>
-    <button class="download" id="download">${icon('save', 17)} Download results</button>`;
+    <button class="download" id="download">${icon('save', 17)} Download results</button>
+    ${labs ? `<a class="labs-link" href="${labs}">Back to Labs</a>` : ''}`;
   }
   return {
     esc,
@@ -219,7 +319,10 @@ const Guide = (() => {
     scores,
     question,
     reviewRow,
+    wikiCredit,
+    insideIndex,
     summary,
     solar,
+    topicIndex,
   };
 })();

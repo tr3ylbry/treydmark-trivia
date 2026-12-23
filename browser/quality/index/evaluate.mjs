@@ -30,10 +30,10 @@ for (const split of ['dev', 'test'])
   groups[split] = external.filter(q => q.split === split)
     .map(({ id, prompt, answer }) => ({ id, prompt, hint: '', labels: [answer] }));
 
-function measure(rows, mode) {
+function measure(rows, mode, policy) {
   assert.ok(rows.length);
   // Finish retrieval before consulting any labels.
-  const picks = rows.map(({ prompt, hint }) => IndexSearch.search(prompt, hint, Content.corpus, mode));
+  const picks = rows.map(({ prompt, hint }) => IndexSearch.search(prompt, hint, Content.corpus, mode, policy));
   const outcomes = picks.map(({ ranked, pick, reason }, i) => {
     const { id, labels } = rows[i];
     const match = ranked.find(({ d }) => Trivia.correct(d[1], labels));
@@ -56,7 +56,7 @@ const groupsByMode = {};
 for (const [name, rows] of Object.entries(groups)) {
   const results = {};
   for (const mode of ['full', 'focused', 'quick']) {
-    const result = measure(rows, mode);
+    const result = measure(rows, mode, 1);
     if (mode === 'full') assert.equal(result.picks, original[name]);
     results[mode] = result;
     const { outcomes, picks, ...summary } = result;
@@ -74,5 +74,15 @@ else {
   // replacement build and compare every outcome to the untouched v1 report.
   assert.equal(engine, 'd7c8ac76079715e12b8be14beb92307afec34480e4fee4bfb11f8cddd8f98d3c');
   const expanded = 'b90e5f9fc7776bc1b3e45ab13d363a5e7ae6f1d72ae95f6796a63b9d2f7bf28a';
-  assert.deepEqual(report, { ...originalReport, sources: [content, expanded, retrieval] });
+  assert.equal(retrieval, '800fc068ce323bc07782a09eba2968fe5a2783817d0876ba9056660885f3a330');
+  const compatibleRanker = '95d9c75596aea1a71c052920bf0f171b4088a80fae0c2fe742bae7fc54670f14';
+  assert.deepEqual(report, { ...originalReport, sources: [content, expanded, compatibleRanker] });
+  for (const split of ['dev', 'test']) {
+    for (const mode of ['quick', 'focused', 'full']) {
+      const result = measure(groups[split], mode, 2);
+      if (mode === 'full') assert.deepEqual(result, groupsByMode[split].full);
+      const { outcomes, picks, ...summary } = result;
+      console.log('v2', split, mode, JSON.stringify(summary));
+    }
+  }
 }

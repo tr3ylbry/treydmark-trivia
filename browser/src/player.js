@@ -12,7 +12,7 @@
   let difficulty = state?.pack ?? 'standard-v2',
     mode = Game.view(state);
   let length = state?.order.length ?? Trivia.count;
-  let indexMode = state?.indexMode ?? 'focused';
+  let indexMode = state?.indexMode ?? 'quick';
   const indexLabel = (game) => IndexSearch.modes[game.indexMode ?? 'full'].label + ' Index';
   let missed = false,
     committed = null;
@@ -25,6 +25,12 @@
     canConfirm = false,
     showChoices = false;
   get('privacy').onclick = (event) => {
+    if (!get('note-credits').childElementCount) {
+      get('note-credits').innerHTML = Object.values(Library).flat().map(([page, revision, title]) =>
+        '<li><a target="_blank" rel="noopener noreferrer" href="' + Wiki.revisionUrl(revision) + '">' +
+        esc(title) + '</a> · <a target="_blank" rel="noopener noreferrer" href="' +
+        Wiki.authorsUrl(page) + '">History</a></li>').join('');
+    }
     event.currentTarget.focus({ preventScroll: true });
     get('about').showModal();
   };
@@ -48,7 +54,7 @@
     showChoices = canConfirm = missed = false;
     difficulty = 'standard-v2';
     level = 'Medium';
-    indexMode = 'focused';
+    indexMode = 'quick';
     length = Trivia.count;
     mode = 'lobby';
     get('confirm-clear').close();
@@ -62,7 +68,7 @@
   const clue = () => clueAt(state.index);
   const pack = () => packs[state?.pack];
   const gameLabel = (entry) => packs[entry.pack].label + (entry.date ? ' · ' + entry.date : '');
-  const scope = (i) => Catalog.scope(pack(), state.order[i]);
+  const scope = (i) => Catalog.scope(pack(), state.order[i], state.indexVersion);
   const btn = (label, id, second = false) =>
     '<button type="button" id="' +
     id +
@@ -124,6 +130,7 @@
       warning +
       inner +
       '</section>';
+    if (mode === 'result') get('scored').querySelector('.output').id = 'outcome';
     if (forward) {
       window.scrollTo(0, 0);
       get('view-title').focus({ preventScroll: true });
@@ -148,6 +155,8 @@
         : '';
     }
     const d = source.corpus.find((d) => d[0] === id);
+    if (d?.[4]) return '<details class="evidence"><summary>' + label + ': ' + esc(d[1]) +
+      '</summary><p>' + esc(d[2]) + '</p>' + Guide.wikiCredit(d) + '</details>';
     return d
       ? '<details class="evidence"><summary>' +
           label +
@@ -201,6 +210,8 @@
       ' pts</p><p><b>Accepted answer:</b> ' +
       esc(q[3]) +
       '</p></div>' +
+      Guide.insideIndex(IndexSearch.explain(q[1], q[2], source.corpus,
+        state.indexMode ?? 'full', state.indexVersion ?? 1, round.opponent), q[1], q[2]) +
       doc(round.opponent.evidence, 'Opponent retrieved', source) +
       doc(q[5], 'Answer support', source)
     );
@@ -249,8 +260,8 @@
           '</div>'
         : '';
     mount(
-      '<div class="banner t5">' +
-        Art.topic(5) +
+      '<div class="banner t' + Guide.topicIndex('wiki') + '">' +
+        Art.topic(Guide.topicIndex('wiki')) +
         '<p class="micro">Wikipedia · Solo</p>' +
         heading('Custom Topic') +
         '</div>' +
@@ -401,7 +412,7 @@
       ? gameLabel(paused) + ' · Clue ' + (paused.index + 1) + ' of ' + paused.order.length
       : '';
     mount(
-      Guide.home(Game.dailyStreak(history), resume) +
+      Guide.home(Game.dailyStreak(history), resume, history) +
         (progressStore.available ? '<p class="note storage">' + notes() + '</p>' : ''),
       forward,
     );
@@ -412,6 +423,19 @@
         mode = Game.view(state);
         render(true);
       };
+    const filters = box.querySelectorAll('[data-group]');
+    for (const button of filters) {
+      button.onclick = () => {
+        const group = button.dataset.group;
+        for (const option of filters) option.setAttribute('aria-pressed', String(option === button));
+        let shown = 0;
+        for (const tile of box.querySelectorAll('[data-subject]')) {
+          tile.hidden = group !== 'All' && tile.dataset.subject !== group;
+          if (!tile.hidden) shown++;
+        }
+        get('filter-count').textContent = shown + ' choices shown';
+      };
+    }
     for (const tile of box.querySelectorAll('[data-pack]')) {
       tile.onclick = () => {
         const key = tile.dataset.pack;
@@ -433,31 +457,33 @@
       render(true);
     };
   }
+  function bindOpponent(key) {
+    const info = MatchGuide.profile(key, history);
+    function explain() {
+      const choice = box.querySelector('[name="opponent"]:checked').value;
+      const solved = info.correct[choice] === info.size;
+      get('index-help').textContent = IndexSearch.modes[choice].description +
+        (solved ? ' Solved this entire pool in testing. A perfect score ties.'
+          : ' A perfect score can still tie on some draws.');
+      if (mode === 'setup') indexMode = choice;
+    }
+    get('opponent').onchange = explain;
+    explain();
+  }
   function renderSetup(forward) {
     if (!Trivia.lengths(packs[difficulty]).includes(length)) length = Trivia.count;
-    mount(Guide.setup(difficulty, length, indexMode), forward);
-    function explainOpponent() {
-      const solved =
-        indexMode === 'full' ||
-        (indexMode === 'focused' && ['landmarks-v1', 'wildlife-v1'].includes(difficulty));
-      get('index-help').textContent =
-        IndexSearch.modes[indexMode].description +
-        (solved
-          ? ' Solved this entire pool in testing. A perfect score ties. Try Quick for a chance to win.'
-          : ' A perfect score can still tie on some draws.');
-    }
-    explainOpponent();
+    mount(Guide.setup(difficulty, length, indexMode, MatchGuide.profile(difficulty, history)), forward);
+    bindOpponent(difficulty);
     if (get('difficulty'))
       get('difficulty').onchange = (e) => {
         difficulty = e.target.value;
+        renderSetup(false);
+        box.querySelector('[name="difficulty"]:checked').focus({ preventScroll: true });
       };
     get('length').onchange = (e) => {
       length = Number(e.target.value);
     };
-    get('opponent').onchange = (e) => {
-      indexMode = e.target.value;
-      explainOpponent();
-    };
+
     get('start').onclick = () => start(Game.match(difficulty, indexMode, length, history));
     get('topics').onclick = goHome;
   }
@@ -531,6 +557,7 @@
         q[2],
         scope(state.index).corpus,
         state.indexMode,
+        state.indexVersion,
       );
       mount(
         progress() +
@@ -594,7 +621,7 @@
       mount(
         progress() +
           scores() +
-          '<h1 id="view-title" tabindex="-1" aria-describedby="scored">' +
+          '<h1 id="view-title" tabindex="-1" aria-describedby="outcome">' +
           (r.player ? 'You got it.' : 'Not this time.') +
           '</h1>' +
           context(clue()) +
@@ -627,14 +654,23 @@
       (missed && state.rounds.every((r) => r.player)
         ? '<p role="status" class="note">No missed clues.</p>'
         : '');
+    const next = paused ? null : MatchGuide.next(state, history);
+    const info = next?.length ? MatchGuide.profile(state.pack, history) : null;
     mount(
-      Guide.summary(state, pack().custom, gameLabel(state), scores(), missed, review()) +
+      Guide.summary(state, pack().custom, gameLabel(state), scores(), missed, review(), next, info) +
         (progressStore.available ? '<p class="note storage">' + notes() + '</p>' : ''),
       forward,
     );
     get('missed').onchange = (e) => {
       missed = e.target.checked;
       get('review').innerHTML = review();
+    };
+    if (info) bindOpponent(state.pack);
+    if (next?.length) get('fresh').onclick = () => {
+      difficulty = state.pack;
+      indexMode = box.querySelector('[name="opponent"]:checked')?.value ?? state.indexMode ?? 'full';
+      length = next.length;
+      start(Game.match(difficulty, indexMode, length, history));
     };
     get('again').onclick = () => {
       difficulty = state.pack;

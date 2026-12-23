@@ -28,7 +28,7 @@ for (const target of targets) {
     if (error.code !== 'ENOENT') throw error;
     await wait(2900);
     const response = await fetch(url, {
-      headers: { 'User-Agent': 'TreydmarkTrivia/0.3 (offline research; https://github.com/tr3ylbry/IBMWatson)' },
+      headers: { 'User-Agent': 'TreydmarkTrivia/0.3 (offline research; https://github.com/tr3ylbry/treydmark-trivia)' },
       redirect: 'error', signal: AbortSignal.timeout(20000),
     });
     if (!response.ok) throw Error(target.title + ': ' + response.status);

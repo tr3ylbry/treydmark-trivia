@@ -46,6 +46,8 @@ async function game(page, audit = false, large = false) {
         if (large)
           await page.addStyleTag({ content: ':root {font-size:200% !important}' });
         await page.locator('.evidence summary').last().click();
+        await tap('.inside-index summary');
+        assert.ok(await page.locator('.index-card').isVisible());
         await fits('recovered reveal');
       }
       await tap('#next');

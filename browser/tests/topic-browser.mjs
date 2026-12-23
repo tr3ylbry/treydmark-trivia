@@ -175,13 +175,13 @@ for (const [engine, width, height] of live
       assert.match(await p.locator('.kicker').last().textContent(), /Hard · Orchard Relay/);
       assert.equal(await p.locator('.score-label').last().textContent(), 'Possible');
       assert.match(await p.locator('#view-title').innerText(), /^Find a /);
-      await p.locator('summary').press('Enter');
-      assert.match(await p.locator('details p').textContent(), /^Section:/);
+      await p.locator('.hint summary').press('Enter');
+      assert.match(await p.locator('.hint p').textContent(), /^Section:/);
       assert.equal(await p.getByText('Wikipedia source passage', { exact: true }).count(), 0);
       const before = await p.locator('.quiz').textContent();
       const beforeSection = await p.locator('.source-section').allTextContents();
       await p.locator('#home').click();
-      await p.locator('[data-pack="daily-v2"]').click();
+      await p.locator('[data-pack="daily-v6"]').click();
       await p.locator('#start').click();
       await p.locator('#replace .secondary').click();
       await p.locator('#topics').click();
@@ -193,6 +193,7 @@ for (const [engine, width, height] of live
       await p.locator('#guess').fill('<script>bogus</script>');
       await p.locator('#guess').press('Enter');
       assert.equal(await p.locator('.output p').count(), 2);
+      assert.equal(await p.locator('.inside-index').count(), 0);
       await p.getByText('Wikipedia source passage', { exact: true }).press('Enter');
       assert.equal(await p.locator('blockquote').count(), 1);
       assert.equal(
@@ -235,6 +236,8 @@ for (const [engine, width, height] of live
       assert.match(receipt.source.contributors, /action=history$/);
       assert.equal(receipt.source.license, 'https://creativecommons.org/licenses/by-sa/4.0/');
       assert.equal(receipt.rounds.length, 5);
+      assert.equal(await p.locator('.inside-index').count(), 0);
+      assert.ok(!('indexVersion' in receipt));
       const sections = receipt.rounds
         .filter((r) => r.section)
         .map((r) => 'Article section: ' + r.section);
@@ -299,7 +302,7 @@ for (const [engine, width, height] of live
       await p.locator('#topic-back').press('Enter');
       await p.locator('[data-pack="standard-v2"]').press('Enter');
       await p.locator('#start').press('Enter');
-      assert.equal(await p.locator('.score-label').last().textContent(), 'Focused Index');
+      assert.equal(await p.locator('.score-label').last().textContent(), 'Quick Index');
       assert.equal(requests.length, beforeFallback);
       console.log(
         engine +

@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { build } from './build.mjs';
 
-const version = '1.0.0-rc.1';
+const version = '1.0.0-rc.10';
 const outputs = ['Treydmark Trivia.html', 'site/game.js', 'site/index.html', 'site/style.css'];
 const release = fileURLToPath(new URL('../private/releases/' + version, import.meta.url));
 const dist = fileURLToPath(new URL('./dist', import.meta.url));

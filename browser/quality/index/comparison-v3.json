@@ -1,0 +1,382 @@
+{
+  "solarManifest": "cd3416b9d44c5c396cbf07adf2e5a5c737981379c2b48bc4eb9a7dae7180ef32",
+  "roster": "114b10a806c06d889b96d2821474a973fa4e03143799d95183fb183effd9617b",
+  "corpus": "9a7fce5e17dce9b60b8996737ec0ac794a28cbb943bfed318abff4e1c2cd343f",
+  "ranker": "2644ba59e2f7973b53840d304160e66e42ca1252c48faada987b42b12ed2f042",
+  "exclusions": {
+    "solar": 68,
+    "ambiguous": 2,
+    "format": 308,
+    "giveaway": 3
+  },
+  "probe": "b56169ac7df2ea32dafe19491a555fd17ec1cc45087f9429269143b3de0f0b62",
+  "subjects": {
+    "Geography": 193,
+    "Space Missions": 9,
+    "World History": 6,
+    "Chemical Elements": 22,
+    "Music": 19,
+    "World Landmarks": 5,
+    "Orchestra": 3,
+    "Pop Culture": 30,
+    "Wildlife": 10,
+    "Television": 5,
+    "U.S. History": 3
+  },
+  "comparisons": {
+    "original": {
+      "authored": {
+        "quick": {
+          "total": 160,
+          "covered": 160,
+          "correct": 92,
+          "wrong": 19,
+          "pass": 49,
+          "hit5": 134,
+          "mrr5": 0.7175
+        },
+        "focused": {
+          "total": 160,
+          "covered": 160,
+          "correct": 122,
+          "wrong": 1,
+          "pass": 37,
+          "hit5": 158,
+          "mrr5": 0.8781
+        },
+        "full": {
+          "total": 160,
+          "covered": 160,
+          "correct": 160,
+          "wrong": 0,
+          "pass": 0,
+          "hit5": 160,
+          "mrr5": 1
+        }
+      },
+      "solarDev": {
+        "quick": {
+          "total": 22,
+          "covered": 18,
+          "correct": 2,
+          "wrong": 6,
+          "pass": 14,
+          "hit5": 4,
+          "mrr5": 0.1591
+        },
+        "focused": {
+          "total": 22,
+          "covered": 18,
+          "correct": 1,
+          "wrong": 4,
+          "pass": 17,
+          "hit5": 5,
+          "mrr5": 0.1591
+        },
+        "full": {
+          "total": 22,
+          "covered": 18,
+          "correct": 4,
+          "wrong": 8,
+          "pass": 10,
+          "hit5": 8,
+          "mrr5": 0.2879
+        }
+      },
+      "solarRegression": {
+        "quick": {
+          "total": 32,
+          "covered": 26,
+          "correct": 7,
+          "wrong": 6,
+          "pass": 19,
+          "hit5": 8,
+          "mrr5": 0.2292
+        },
+        "focused": {
+          "total": 32,
+          "covered": 26,
+          "correct": 8,
+          "wrong": 6,
+          "pass": 18,
+          "hit5": 12,
+          "mrr5": 0.3125
+        },
+        "full": {
+          "total": 32,
+          "covered": 26,
+          "correct": 9,
+          "wrong": 11,
+          "pass": 12,
+          "hit5": 13,
+          "mrr5": 0.3464
+        }
+      },
+      "probe": {
+        "quick": {
+          "total": 305,
+          "covered": 177,
+          "correct": 15,
+          "wrong": 57,
+          "pass": 233,
+          "hit5": 31,
+          "mrr5": 0.0722
+        },
+        "focused": {
+          "total": 305,
+          "covered": 177,
+          "correct": 23,
+          "wrong": 63,
+          "pass": 219,
+          "hit5": 49,
+          "mrr5": 0.1154
+        },
+        "full": {
+          "total": 305,
+          "covered": 177,
+          "correct": 31,
+          "wrong": 81,
+          "pass": 193,
+          "hit5": 54,
+          "mrr5": 0.1367
+        }
+      }
+    },
+    "expanded": {
+      "authored": {
+        "quick": {
+          "total": 160,
+          "covered": 160,
+          "correct": 75,
+          "wrong": 27,
+          "pass": 58,
+          "hit5": 116,
+          "mrr5": 0.5591
+        },
+        "focused": {
+          "total": 160,
+          "covered": 160,
+          "correct": 113,
+          "wrong": 0,
+          "pass": 47,
+          "hit5": 159,
+          "mrr5": 0.8604
+        },
+        "full": {
+          "total": 160,
+          "covered": 160,
+          "correct": 160,
+          "wrong": 0,
+          "pass": 0,
+          "hit5": 160,
+          "mrr5": 1
+        }
+      },
+      "solarDev": {
+        "quick": {
+          "total": 22,
+          "covered": 22,
+          "correct": 2,
+          "wrong": 4,
+          "pass": 16,
+          "hit5": 4,
+          "mrr5": 0.1227
+        },
+        "focused": {
+          "total": 22,
+          "covered": 22,
+          "correct": 2,
+          "wrong": 5,
+          "pass": 15,
+          "hit5": 6,
+          "mrr5": 0.1591
+        },
+        "full": {
+          "total": 22,
+          "covered": 22,
+          "correct": 3,
+          "wrong": 11,
+          "pass": 8,
+          "hit5": 7,
+          "mrr5": 0.2
+        }
+      },
+      "solarRegression": {
+        "quick": {
+          "total": 32,
+          "covered": 32,
+          "correct": 1,
+          "wrong": 5,
+          "pass": 26,
+          "hit5": 2,
+          "mrr5": 0.0469
+        },
+        "focused": {
+          "total": 32,
+          "covered": 32,
+          "correct": 1,
+          "wrong": 8,
+          "pass": 23,
+          "hit5": 7,
+          "mrr5": 0.1313
+        },
+        "full": {
+          "total": 32,
+          "covered": 32,
+          "correct": 4,
+          "wrong": 8,
+          "pass": 20,
+          "hit5": 9,
+          "mrr5": 0.1792
+        }
+      },
+      "probe": {
+        "quick": {
+          "total": 305,
+          "covered": 305,
+          "correct": 16,
+          "wrong": 53,
+          "pass": 236,
+          "hit5": 39,
+          "mrr5": 0.084
+        },
+        "focused": {
+          "total": 305,
+          "covered": 305,
+          "correct": 22,
+          "wrong": 85,
+          "pass": 198,
+          "hit5": 68,
+          "mrr5": 0.1385
+        },
+        "full": {
+          "total": 305,
+          "covered": 305,
+          "correct": 37,
+          "wrong": 109,
+          "pass": 159,
+          "hit5": 75,
+          "mrr5": 0.1756
+        }
+      }
+    },
+    "candidate": {
+      "authored": {
+        "quick": {
+          "total": 160,
+          "covered": 160,
+          "correct": 80,
+          "wrong": 31,
+          "pass": 49,
+          "hit5": 116,
+          "mrr5": 0.5899
+        },
+        "focused": {
+          "total": 160,
+          "covered": 160,
+          "correct": 157,
+          "wrong": 2,
+          "pass": 1,
+          "hit5": 160,
+          "mrr5": 0.9896
+        },
+        "full": {
+          "total": 160,
+          "covered": 160,
+          "correct": 160,
+          "wrong": 0,
+          "pass": 0,
+          "hit5": 160,
+          "mrr5": 1
+        }
+      },
+      "solarDev": {
+        "quick": {
+          "total": 22,
+          "covered": 22,
+          "correct": 2,
+          "wrong": 3,
+          "pass": 17,
+          "hit5": 4,
+          "mrr5": 0.1227
+        },
+        "focused": {
+          "total": 22,
+          "covered": 22,
+          "correct": 3,
+          "wrong": 9,
+          "pass": 10,
+          "hit5": 7,
+          "mrr5": 0.2083
+        },
+        "full": {
+          "total": 22,
+          "covered": 22,
+          "correct": 4,
+          "wrong": 11,
+          "pass": 7,
+          "hit5": 7,
+          "mrr5": 0.2227
+        }
+      },
+      "solarRegression": {
+        "quick": {
+          "total": 32,
+          "covered": 32,
+          "correct": 1,
+          "wrong": 5,
+          "pass": 26,
+          "hit5": 5,
+          "mrr5": 0.0885
+        },
+        "focused": {
+          "total": 32,
+          "covered": 32,
+          "correct": 4,
+          "wrong": 14,
+          "pass": 14,
+          "hit5": 7,
+          "mrr5": 0.1667
+        },
+        "full": {
+          "total": 32,
+          "covered": 32,
+          "correct": 4,
+          "wrong": 9,
+          "pass": 19,
+          "hit5": 12,
+          "mrr5": 0.2458
+        }
+      },
+      "probe": {
+        "quick": {
+          "total": 305,
+          "covered": 305,
+          "correct": 15,
+          "wrong": 54,
+          "pass": 236,
+          "hit5": 43,
+          "mrr5": 0.0889
+        },
+        "focused": {
+          "total": 305,
+          "covered": 305,
+          "correct": 39,
+          "wrong": 122,
+          "pass": 144,
+          "hit5": 65,
+          "mrr5": 0.1615
+        },
+        "full": {
+          "total": 305,
+          "covered": 305,
+          "correct": 37,
+          "wrong": 106,
+          "pass": 162,
+          "hit5": 79,
+          "mrr5": 0.1821
+        }
+      }
+    }
+  }
+}

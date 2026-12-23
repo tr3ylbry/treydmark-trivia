@@ -47,7 +47,7 @@ const Wiki = (() => {
         referrerPolicy: 'no-referrer',
         redirect: 'error',
         headers: {
-          'Api-User-Agent': 'TreydmarkTrivia/1.0.0-rc.1 (https://github.com/tr3ylbry/IBMWatson)',
+          'Api-User-Agent': 'TreydmarkTrivia/1.0.0-rc.10 (https://github.com/tr3ylbry/treydmark-trivia)',
         },
       });
       if (!resp.ok) throw new LookupError(resp.status === 429 ? 'busy' : 'network');

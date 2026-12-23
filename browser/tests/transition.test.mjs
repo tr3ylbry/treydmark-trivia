@@ -143,9 +143,9 @@ test('the game sends only the public question, hint, passages and search policy 
   const IndexSearch = { retrieve(...args) { calls.push(args); return { answer: null, evidence: null }; } };
   const Game = vm.runInNewContext(readFileSync(new URL('../src/game.js', import.meta.url), 'utf8') +
     ';Game', { IndexSearch });
-  Game.commit(false, 'prompt', 'public hint', [], 'quick');
+  Game.commit(false, 'prompt', 'public hint', [], 'quick', 2);
   Game.commit(true, 'solo', '', []);
-  assert.deepEqual(calls, [['prompt', 'public hint', [], 'quick']]);
+  assert.deepEqual(calls, [['prompt', 'public hint', [], 'quick', 2]]);
 });
 
 test('malformed JSON can be erased without deleting other data; denial never reports success', () => {

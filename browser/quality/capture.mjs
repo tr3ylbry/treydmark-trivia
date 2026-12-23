@@ -37,7 +37,7 @@ for (const [index, [subject, dev, holdout]] of topics.entries()) {
       const response = await fetch('https://en.wikipedia.org/w/api.php?' + params, {
         headers: {
           'User-Agent':
-            'TreydmarkTrivia/0.3 (local quality evaluation; https://github.com/tr3ylbry/IBMWatson)',
+            'TreydmarkTrivia/0.3 (local quality evaluation; https://github.com/tr3ylbry/treydmark-trivia)',
         },
         signal: AbortSignal.timeout(20000),
         redirect: 'error',

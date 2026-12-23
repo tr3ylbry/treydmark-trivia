@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Challenge the Index across four offline topics or play a five-clue Wikipedia quiz.">
+<meta name="description" content="Challenge the Index across twelve offline topics or play a five-clue Wikipedia quiz.">
 <title>Treydmark Trivia | Browser Edition</title>
 <style>/*STYLE*/</style></head>
 <body>
@@ -23,7 +23,11 @@
   <p>Custom Topic sends search terms and article IDs to English Wikipedia, not guesses or account cookies. Wikimedia receives network details such as IP, browser and site origin. External links visit other sites.</p>
   <p><a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener noreferrer">Wikimedia privacy policy</a></p>
   <p>Custom passages and adapted fill-in clues: Wikipedia contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. See each scored question for its article and history.</p>
-  <p>Original fact notes reference NASA, UNESCO World Heritage Centre, San Diego Zoo Wildlife Alliance and Philharmonia Orchestra. Field Guide illustrations are inline drawings. Independent project; no affiliation or endorsement.</p>
+  <details><summary>Offline Wikipedia notes and credits</summary>
+    <p>English Wikipedia contributors. Shortened introductions with parenthetical material removed and spacing adjusted, shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Article revisions and contributor histories:</p>
+    <ul id="note-credits"></ul>
+  </details>
+  <p>Original fact notes reference NASA, the Royal Society of Chemistry, UNESCO World Heritage Centre, San Diego Zoo Wildlife Alliance, Philharmonia Orchestra, U.S. National Archives, National Geographic Kids, the Academy of Motion Picture Arts and Sciences, Rock &amp; Roll Hall of Fame, Television Academy and World History Encyclopedia. Field Guide illustrations are inline drawings. Independent project; no affiliation or endorsement.</p>
   <form method="dialog"><button class="primary">Done</button></form>
 </dialog>
 <dialog id="confirm-clear" aria-labelledby="clear-title">
@@ -37,7 +41,9 @@
   <p class="micro">Treydmark Trivia</p>
   <h2 id="guide-title">How to play</h2>
   <p>Choose a topic, match length and opponent. Correct answers earn 100 points. There’s no timer, and hints are free. Press Enter to lock in your answer.</p>
-  <p>The Index searches local notes before you answer. Quick uses two keywords, Focused uses four, and Full also uses the hint, even when closed. The Index can pass. Compare its source with the answer support after scoring.</p>
+  <p>The Index searches local notes before you answer. Quick scans the first three keywords for two matches. Focused chooses two rare matches from the whole clue. Full uses every keyword and the hint, even when closed. It also recognizes word variants and rewards consecutive keyword pairs. It solved every built-in clue in testing, so your best result against Full is a tie.</p>
+  <p>Opponent counts are test results for the whole pool. After five different clues, the guide suggests the closest non-perfect opponent to your latest scores on that pack in your last ten finishes. It never changes the search. Choose a fresh match to switch modes or replay the same set against the original opponent.</p>
+  <p>The Index can pass. After scoring, open Inside the Index to see why and compare modes. Older matches and their replays keep the original search rules.</p>
   <p>Daily Five changes at midnight UTC. Custom Topic uses English Wikipedia to create five solo questions and needs internet for new searches.</p>
   <p>Exit to resume later. This browser keeps one match and ten finishes when storage is available. Downloads are review copies, not saves.</p>
   <form method="dialog"><button class="primary">Got it</button></form>
