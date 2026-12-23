@@ -39,6 +39,11 @@ for (const [engine, width, height] of [
     };
     await page.goto(url);
     await capture('home');
+    await activate('#privacy');
+    await activate('#about details summary');
+    assert.equal(await el('#note-credits li').count(), 239);
+    assert.match(await el('#note-credits a').first().getAttribute('href'), /oldid=\d+$/);
+    await page.keyboard.press('Escape');
     await activate('#help');
     assert.ok(await el('#guide').isVisible());
     await page.keyboard.press('Escape');
@@ -46,6 +51,51 @@ for (const [engine, width, height] of [
     await activate('#history');
     assert.ok(await el('.empty').isVisible());
     await activate('#home');
+    for (const group of ['Arts & culture', 'Places & history', 'Science', 'All']) {
+      const selector = '[data-group="' + group + '"]';
+      if (width < 500) await activate(selector);
+      else await el(selector).press('Enter');
+      assert.equal(await el(selector).getAttribute('aria-pressed'), 'true');
+      assert.equal(await el('.topic:visible').count(), group === 'All' ? 14 : 4);
+      if (group !== 'All') assert.equal(await el('.topic:visible[data-subject="' + group + '"]').count(), 4);
+      await fits();
+    }
+    // Exercise the real Fresh match button, then clear this test profile.
+    await activate('[data-pack="music-v2"]');
+    assert.match(await el('#matchup').textContent(), /Try Quick/);
+    assert.deepEqual(await el('#opponent small').allTextContents(), ['7/15 right', '8/15 right', '15/15 right']);
+    await activate('[name="opponent"][value="focused"]');
+    await activate('#start');
+    const prompts = new Set();
+    for (let game = 0; game < 3; game++) {
+      const mode = ['focused', 'quick', 'full'][game];
+      if (game) {
+        const saved = await snapshot();
+        await activate('[name="opponent"][value="' + mode + '"]');
+        assert.equal(await snapshot(), saved);
+        if (mode === 'full') assert.match(await el('#index-help').textContent(), /perfect score ties/);
+        await activate('#fresh');
+      }
+      const active = JSON.parse(await snapshot()).state;
+      assert.equal(active.indexMode, mode);
+      assert.equal(active.pack, 'music-v2');
+      assert.deepEqual(await el('.score b').allTextContents(), ['0', '0']);
+      for (let n = 0; n < 5; n++) {
+        prompts.add(await el('.quiz').textContent());
+        await guess('skip');
+        if (n < 4) await activate('#next');
+      }
+      await page.reload();
+      await fits();
+      assert.equal(await el('#fresh').count(), game < 2 ? 1 : 0);
+      if (game < 2) assert.match(await el('#matchup').textContent(), new RegExp('0/' + prompts.size + ' '));
+      else assert.equal(await el('#opponent').count(), 0);
+    }
+    assert.equal(prompts.size, 15);
+    await activate('#change');
+    assert.match(await el('[data-pack="music-v2"]').innerText(), /0\/15 fresh/);
+    await page.evaluate(key => localStorage.removeItem(key), store);
+    await page.reload();
     await activate('[data-pack="wildlife-v1"]');
     await activate('[name="opponent"][value="quick"]');
     await capture('setup');
@@ -66,7 +116,7 @@ for (const [engine, width, height] of [
     ].entries()) {
       if (i === 2) {
         assert.equal(await el('#view-title').textContent(), 'Forest stripes');
-        assert.deepEqual(await el('.score b').allTextContents(), ['200', '100']);
+        assert.deepEqual(await el('.score b').allTextContents(), ['200', '0']);
         await capture('gameplay');
         await el('#guess').fill('draft');
         await activate('#help');
@@ -78,7 +128,7 @@ for (const [engine, width, height] of [
       await guess(answer);
       if (i === 2) {
         assert.match(await el('.output').textContent(), /Okapi/);
-        assert.deepEqual(await el('.score b').allTextContents(), ['200', '200']);
+        assert.deepEqual(await el('.score b').allTextContents(), ['200', '100']);
         await activate('.evidence:last-child summary');
         await capture('reveal');
       }
@@ -86,11 +136,16 @@ for (const [engine, width, height] of [
     }
     assert.deepEqual(await el('.score b').allTextContents(), ['400', '300']);
     assert.equal(await el('#view-title').textContent(), 'You beat the Index.');
+    assert.deepEqual(JSON.parse(await snapshot()).state.rounds.map(r => r.opponent.answer),
+      [null, null, 'Okapi', 'Platypus', 'Komodo dragon']);
     assert.equal(await el('.cup').count(), 1);
     await capture('results');
     await activate('#missed');
     assert.equal(await el('.row').count(), 1);
     await activate('.row>details>summary');
+    await activate('.inside-index summary');
+    assert.match(await el('.index-call').innerText(), /Picked Okapi/);
+    await capture('inside-index');
     assert.deepEqual(await el('.evidence summary').allTextContents(), [
       'Opponent retrieved: Okapi',
       'Answer support: Okapi',
@@ -103,7 +158,9 @@ for (const [engine, width, height] of [
     await fits();
 
     // Keep the first finished game while pausing a scored second match.
+    await activate('[name="opponent"][value="full"]');
     await activate('#again');
+    assert.equal(JSON.parse(await snapshot()).state.indexMode, 'quick');
     await guess('x'.repeat(120));
     await fits();
     const paused = await snapshot();
@@ -112,6 +169,8 @@ for (const [engine, width, height] of [
     await activate('#history');
     await capture('history');
     await activate('#history-0');
+    assert.equal(await el('#fresh').count(), 0);
+    assert.equal(await el('#opponent').count(), 0);
     await activate('#again');
     await el('#replace').waitFor();
     await page.keyboard.press('Escape');
@@ -125,19 +184,19 @@ for (const [engine, width, height] of [
     await activate('#next');
     const second = await el('.quiz').textContent();
     await activate('#home');
-    await activate('[data-pack="daily-v2"]');
+    await activate('[data-pack="daily-v6"]');
     await activate('#start');
     await activate('#replace .secondary');
     await activate('#topics');
     await activate('#resume');
     assert.equal(await el('.quiz').textContent(), second);
     await activate('#home');
-    await activate('[data-pack="daily-v2"]');
+    await activate('[data-pack="daily-v6"]');
     await activate('#start');
     await activate('#replace .primary');
     await el('#guess').waitFor();
     const after = JSON.parse(await snapshot());
-    assert.equal(after.state.pack, 'daily-v2');
+    assert.equal(after.state.pack, 'daily-v6');
     assert.deepEqual(after.history, JSON.parse(paused).history);
     assert.deepEqual(after.state.rounds, []);
     await page.setViewportSize({ width: 320, height: 700 });
@@ -178,6 +237,8 @@ for (const [engine, width, height] of [
     assert.equal(await snapshot(), legacy);
     assert.match(await el('.output').textContent(), /Luna/);
     assert.equal(await el('.score-label').last().textContent(), 'Full Index');
+    await activate('.inside-index summary');
+    assert.match(await el('.index-call').innerText(), /Picked The Moon/);
     for (const answer of ['Mercury', 'Venus', 'Mars', 'Jupiter']) {
       await activate('#next');
       await guess(answer);

@@ -144,7 +144,7 @@ public final class TopicBuilderServer implements AutoCloseable {
         settings.verifyExisting(GameConfig.load(config), System.getenv());
         TopicBuilder builder = new TopicBuilder(root, settings.workspace(), Map.of("isolated", config, "normal", Path.of("data/game.json")), TopicBuilder.examples(),
                 () -> new WikiApi(new WikipediaTransport(), settings.defaults() ? Path.of("corpus/source-intake-cache") : root.resolve("source-cache"), Clock.systemUTC(),
-                        System.getenv().getOrDefault("CLUELAB_WIKI_USER_AGENT", "ClueLabSourceIntake/1.0 (https://github.com/tr3ylbry/IBMWatson)"), 1000),new TopicRequests(TopicRequests.DEFAULT_ROOT));
+                        System.getenv().getOrDefault("CLUELAB_WIKI_USER_AGENT", "ClueLabSourceIntake/1.0 (https://github.com/tr3ylbry/treydmark-trivia)"), 1000),new TopicRequests(TopicRequests.DEFAULT_ROOT));
         String code = secret(); TopicBuilderServer server;
         try { server = new TopicBuilderServer(settings.port(), builder, code); } catch (IOException error) { builder.close(); throw error; }
         Runtime.getRuntime().addShutdownHook(new Thread(() -> { try { server.close(); } catch (IOException ignored) {} }));

@@ -26,7 +26,7 @@ console.log('Standalone file');
 await run();
 
 // Model a Labs subdirectory, never serve the checkout or any private files.
-const prefix = '/labs/trivia/v1.0.0-rc.1/';
+const prefix = '/labs/trivia/v1.0.0-rc.10/';
 const files = new Map();
 for (const [name, mime] of [
   ['index.html', 'text/html'],

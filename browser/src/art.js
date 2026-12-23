@@ -186,6 +186,92 @@ const Art = (() => {
     <path d="M77 37H143Q143 87 116 97V114L130 120V124H90V120L104 114V97Q77 87 77 37Z" fill="url(#metal)"/>
     <path d="M73 38h74M87 124h46" stroke="#ffe6a1" stroke-width="7" stroke-linecap="round"/>
     ${star(110, 65, 16, '#975831')}${star(30, 64, 8)}${star(183, 91, 7)}${star(169, 25, 6)}`;
+  const atom = `
+    ${stars(42, 220, 160)}
+    <g transform="translate(112 79) rotate(-15)">
+      ${repeat(3, i => `<g transform="rotate(${60 * i})">
+        <ellipse rx="78" ry="30" stroke="#96ddd4" stroke-width="2" fill="none"/>
+        <circle cx="${i === 1 ? -78 : 78}" r="6" fill="#ffe4ae"/></g>`)}
+      <circle r="18" fill="#f28753"/><circle cx="-4" cy="-4" r="13" fill="#ffcd83"/>
+    </g>${star(47, 25, 5)}${star(169, 131, 5)}`;
+  const probe = `
+    ${stars(65, 220, 160)}${star(52, 45, 6)}${star(175, 102, 4)}
+    <g transform="translate(112 83) rotate(-32)">
+      <path d="M-83 0H83" stroke="#ffc27a" stroke-width="7"/>
+      ${repeat(2, i => `<g transform="scale(${i ? -1 : 1} 1)" stroke="#99d6d6" stroke-width="2">
+        <rect x="28" y="-19" width="60" height="38" fill="#265582"/>
+        <path d="M28 0H88M43-19V19M58-19V19M73-19V19"/></g>`)}
+      <path d="M-20-23H20V20H-20Z" fill="#ffa75f"/>
+      <path d="M-20-23H0V20H-20Z" fill="#ffde91"/>
+      <path d="M-30-30Q0 10 30-30Z" fill="#ffeec9"/>
+      <path d="M0-30V-47M-9 24V44M8 24V34" stroke="#ffcd88" stroke-width="4"/>
+      <circle cy="-47" r="5" fill="#ff8057"/>
+    </g>`;
+  const scroll = `
+    ${star(39, 78, 5)}${star(169, 43, 6)}
+    <g transform="translate(105 79) rotate(-12)">
+      <path fill="#ad643d" d="M-54-60H51a11 11 0 0 1 0 22H-54Z"/>
+      <path fill="#ffdb9c" d="M-55-60H51q-10 1-10 14V49H-54V-36Q-76-44-55-60Z"/>
+      <path fill="#e39d5f" d="M-54-60v24q-19-9 0-24M-55 36h95q-7 15 6 21h-98q-16-1-3-21"/>
+      <path d="M-33-34H20M-33-21H7M-33-8H22M-33 5H0M-33 18H-7" stroke="#ad643d" stroke-width="5"/>
+      <path fill="#ae3438" d="M8 33l-6 37 16-11 12 11 4-38Z"/>
+      <circle cx="23" cy="27" r="21" fill="#d84d36"/><circle cx="23" cy="27" r="15" fill="none" stroke="#ffa25c" stroke-width="2"/>
+      ${star(23, 27, 9)}
+    </g>`;
+  const globe = `
+    ${stars(28, 220, 160)}
+    <path d="M87 146h52M113 146v-14M82 12a64 64 0 0 0 62 112" stroke="#ffc47d" stroke-width="8" fill="none"/>
+    <g transform="translate(113 68) rotate(-27)">
+      <circle r="53" fill="#479ec0"/>
+      <path d="M-51-12Q-43-45-13-51L-4-33-17-23-9-8-30-7-40 5ZM-25 0l29 9 7 9-20 33-12-24ZM5-29l23-15 22 29-20 9-10 26-13-7-4-21 13-9Z" fill="#aad990"/>
+      <g stroke="#dbfbdf" opacity=".64" fill="none" stroke-width="1.5">
+        <circle r="53"/><ellipse rx="25" ry="53"/><path d="M-53 0H53M0-53V53M-44-29Q0-15 44-29M-44 29Q0 15 44 29"/>
+      </g>
+    </g>`;
+  const film = `
+    ${star(27, 44, 5)}${star(178, 19, 7)}${star(194, 101, 4)}
+    <g transform="translate(112 87) rotate(-9)">
+      <rect x="-65" y="-24" width="130" height="84" rx="8" fill="#181e31"/>
+      <path d="M-65-24H65v17H-65Z" fill="#ffb563"/>
+      <g transform="rotate(-17 -65 -27)">
+        <rect x="-65" y="-45" width="130" height="18" rx="3" fill="#fff1c2"/>
+        ${repeat(4,i=>`<path d="M${i*30-46}-45h15l-12 18h-15Z" fill="#172030"/>`)}
+      </g>
+      ${repeat(4,i=>`<path d="M${i*30-58}-24h15l12 17h-15Z" fill="#172030"/>`)}
+      <path fill="#ff8466" d="M-11 6l33 19-33 19Z"/>
+    </g>`;
+  const vinyl = `
+    ${star(36, 52, 6)}${star(181, 118, 5)}
+    <g transform="translate(108 80) rotate(-16)">
+      <circle r="67" fill="#18162a" stroke="#c880a5" stroke-width="2"/>
+      ${repeat(7, i => `<circle r="${32 + i * 5}" stroke="#61517e" fill="none"/>`)}
+      <path d="M0 0L-19-63Q0-69 20-62L0 0L19 62Q0 69-20 62Z" fill="#ceacd8" opacity=".29"/>
+      <circle r="27" fill="#ff8860"/><circle r="21" fill="none" stroke="#ffe1a3" stroke-width="2"/>
+      <circle r="6" fill="#271933"/>
+    </g>
+    <path d="M161 45v-24l32-8v23" stroke="#ffd783" stroke-width="5" fill="none"/>
+    <g fill="#ffd783"><ellipse cx="155" cy="45" rx="9" ry="7"/><ellipse cx="187" cy="36" rx="9" ry="7"/></g>`;
+  const tv = `
+    ${star(29, 65, 5)}${star(174, 27, 6)}
+    <g transform="rotate(6 112 85)">
+      <path d="M107 43L79 13m28 30 32-39M61 123l-8 18m103-18 8 18" stroke="#f7cf88" stroke-width="6"/>
+      <rect x="36" y="39" width="148" height="94" rx="14" fill="#bf613f"/>
+      <rect x="36" y="35" width="148" height="92" rx="14" fill="#ffa663"/>
+      <rect x="44" y="43" width="103" height="76" rx="12" fill="#102b36"/>
+      <path d="M55 55Q95 48 136 55Q142 81 136 107Q95 114 55 107Q49 81 55 55Z" fill="#83d9ca"/>
+      <path d="M60 60l52-4-48 37Z" fill="#caf1d1" opacity=".7"/>
+      ${repeat(2,i=>`<circle cx="165" cy="${59+i*24}" r="10" fill="#203143"/><path d="M160 ${64+i*24}l10-10" stroke="#ffd697" stroke-width="4"/>`)}
+      ${repeat(4,i=>`<path d="M154 ${100+i*5}h21" stroke="#834335" stroke-width="2"/>`)}
+    </g>`;
+  const temple = `
+    <circle cx="123" cy="77" r="68" fill="#e78a50"/>
+    <path d="M22 121L68 82l35 29 29-1 55-28 31 45v33H22Z" fill="#9d4637"/>
+    <path d="M44 59L112 21l68 38Z" fill="#ffdfa4"/>
+    <path d="M65 54l47-25 47 25Z" fill="#b95c42"/>
+    ${star(112, 43, 8)}
+    <path d="M48 59h128v8H48zM48 126h128v7H48zM40 133h144v8H40z" fill="#ffbd78"/>
+    ${repeat(5,i=>`<g transform="translate(${54+i*25} 67)"><path d="M0 0h16v59H0z" fill="#ffda95"/><path d="M10 0h6v59h-6z" fill="#cf794d"/><path d="M-2 0h20v5H-2zM-2 54h20v5H-2z" fill="#fff0ba"/></g>`)}
+    <path d="M29 141h167v7H29z" fill="#773d34"/>`;
   const icons = {
     clock: '<path d="M3 4v6h6M3 10a9 9 0 1 1 1 7M12 7v5l3 2"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/>',
@@ -216,7 +302,7 @@ const Art = (() => {
     icon,
     landscape,
     jungle,
-    topic: (i) => svg('0 0 220 160', [planet, tiger, taj, harp, mixed, wiki][i], 'topic-art'),
+    topic: (i) => svg('0 0 220 160', [planet, tiger, taj, harp, atom, probe, scroll, globe, film, vinyl, tv, temple, mixed, wiki][i], 'topic-art'),
     cup: svg('0 0 220 160', cup, 'cup'),
   };
 })();

@@ -10,12 +10,14 @@ const Progress = (() => {
     function valid(game) {
       if (!Trivia.validGame(game, packs)) return false;
       const pack = packs[game.pack];
+      if (game.indexVersion !== undefined &&
+          (pack.custom || ![2, IndexSearch.version].includes(game.indexVersion) || !game.indexMode)) return false;
       if (game.indexMode !== undefined && (pack.custom || !IndexSearch.validMode(game.indexMode)))
         return false;
       if (!pack.daily) return game.date === undefined;
       if (typeof game.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(game.date)) return false;
       try {
-        const expected = Catalog.dailyOrder(game.date);
+        const expected = Catalog.dailyOrder(game.date, pack);
         return expected.every((id, i) => game.order[i] === id);
       } catch {
         return false;

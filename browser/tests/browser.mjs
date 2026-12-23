@@ -49,6 +49,9 @@ for (const [browserName, width, height, pack] of [
       if (/^https?:/.test(req.url()) && ![url, new URL('game.js', url).href, new URL('style.css', url).href].includes(req.url())) requests.push(req.url());
     });
     await page.goto(url);
+    const back = page.locator('#mast .labs-link');
+    assert.equal(await back.count(), process.env.TRIVIA_TEST_URL ? 1 : 0);
+    if (process.env.TRIVIA_TEST_URL) assert.equal(await back.getAttribute('href'), '/labs#trivia-title');
     await checkWidth(page);
     await page.screenshot({
       path: join(
@@ -66,7 +69,11 @@ for (const [browserName, width, height, pack] of [
       assert.match(await page.evaluate(() => document.activeElement.className), /skip/);
       await page.keyboard.press('Enter');
       await page.keyboard.press('Tab');
-      assert.equal(await page.evaluate(() => document.activeElement.dataset.pack), 'daily-v2');
+      assert.equal(await page.evaluate(() => document.activeElement.dataset.pack), 'daily-v6');
+      for (const group of ['All', 'Science', 'Places & history', 'Arts & culture']) {
+        await page.keyboard.press('Tab');
+        assert.equal(await page.evaluate(() => document.activeElement.dataset.group), group);
+      }
       await page.keyboard.press('Tab');
       assert.ok(await solar.evaluate(el => el === document.activeElement));
       await page.keyboard.press('Enter');
@@ -76,7 +83,10 @@ for (const [browserName, width, height, pack] of [
         assert.equal(await page.evaluate(() => document.activeElement.name), name);
         if (name === 'difficulty') await page.keyboard.press('ArrowLeft');
         if (name === 'opponent') {
+          assert.ok(await opponent('quick').isChecked());
+          await page.keyboard.press('ArrowRight');
           assert.ok(await opponent('focused').isChecked());
+          assert.match(await page.locator('#index-help').textContent(), /perfect score can still tie/);
           await page.keyboard.press('ArrowRight');
         }
       }
@@ -84,7 +94,7 @@ for (const [browserName, width, height, pack] of [
       assert.equal(await page.evaluate(() => document.activeElement.id), 'start');
     } else {
       await solar.click();
-      assert.ok(await opponent('focused').isChecked());
+      assert.ok(await opponent('quick').isChecked());
       await opponent('full').check();
       await page.locator('#start').focus();
     }
@@ -96,9 +106,9 @@ for (const [browserName, width, height, pack] of [
       const retrieve = IndexSearch.retrieve;
       window.searchInputs = [];
       IndexSearch.retrieve = (...args) => {
-        const [prompt, hint, docs, policy] = args;
-        window.searchInputs.push({ prompt, hint, notesOnly: docs === Content.corpus,
-          policy, count: args.length });
+        const [prompt, hint, docs, policy, version] = args;
+        window.searchInputs.push({ prompt, hint, notesOnly: docs === Catalog.scope(Catalog.packs.warmup, 0, 3).corpus && docs.length === 33,
+          policy, version, count: args.length });
         return retrieve(...args);
       };
     });
@@ -107,8 +117,8 @@ for (const [browserName, width, height, pack] of [
     assert.equal(await page.evaluate(() => document.activeElement.id), 'view-title');
     assert.deepEqual(await page.evaluate(() => window.searchInputs), [{
       prompt: await page.locator('.quiz').textContent(),
-      hint: await page.locator('details p').textContent(),
-      notesOnly: true, policy: 'full', count: 4,
+      hint: await page.locator('.hint p').textContent(),
+      notesOnly: true, policy: 'full', version: 3, count: 5,
     }]);
     for (let n = 0; n < 5; n++) {
       if (n === 0 || n === 2) {
@@ -130,7 +140,7 @@ for (const [browserName, width, height, pack] of [
       assert.equal(await hint.textContent(), 'Show hint');
       await hint.focus();
       await page.keyboard.press('Enter');
-      assert.equal(await page.locator('details').first().getAttribute('open'), '');
+      assert.equal(await page.locator('.hint').getAttribute('open'), '');
       await page.getByText('Hide hint', { exact: true }).waitFor();
       await page.locator('#guess').focus();
       if (n === 0) {
@@ -180,6 +190,7 @@ for (const [browserName, width, height, pack] of [
     await page.reload();
     assert.equal(await page.locator('#view-title').textContent(), 'The Index wins.');
     await page.locator('#missed').focus();
+    assert.equal(await page.locator('.results .labs-link').count(), process.env.TRIVIA_TEST_URL ? 1 : 0);
     await page.keyboard.press('Space');
     assert.equal(await page.locator('#review > ul > li').count(), 1);
     await page.screenshot({
@@ -204,7 +215,7 @@ for (const [browserName, width, height, pack] of [
     await page.locator('#history').click();
     assert.match(await page.locator('#history-0').textContent(), /400 : 500/);
     await page.locator('#history-0').click();
-    for (const [policy, label, points] of [['quick', 'Quick Index', 300], ['focused', 'Focused Index', 400]]) {
+    for (const [policy, label, points] of [['quick', 'Quick Index', 200], ['focused', 'Focused Index', 400]]) {
       await page.locator('#change').click();
       await solar.click();
       await page.locator('input[value="standard-v2"]').check();
@@ -219,10 +230,13 @@ for (const [browserName, width, height, pack] of [
         assert.equal(await page.locator('.output').count(), 0);
         await page.locator('#guess').fill(answers[await page.locator('#view-title').textContent()]);
         await page.locator('#guess').press('Enter');
-        if (n === 1) {
-          assert.match(await page.locator('.output').textContent(), /Abstained: too little evidence/);
+        if (n === 0) {
+          assert.match(await page.locator('.output').textContent(), /Abstained:/);
           assert.equal(await page.getByText(/Opponent retrieved:/).count(), 0);
           assert.equal(await page.getByText(/Answer support:/).count(), 1);
+          await page.locator('.inside-index summary').press('Enter');
+          assert.match(await page.locator('.index-call').textContent(), /Passed/);
+          await checkWidth(page);
         }
         await checkWidth(page);
         if (n < 4) await page.locator('#next').click();

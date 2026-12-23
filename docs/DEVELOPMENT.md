@@ -18,7 +18,7 @@ No install is required for these steps. Open `dist/Treydmark Trivia.html` or ser
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dist/site
 ```
 
-Visit http://127.0.0.1:8080/ and stop with Ctrl+C. The local file, localhost and a future Labs URL need not share storage. The static build needs files on first load; no offline website cache is promised. Use the portable file for all four offline topics.
+Visit http://127.0.0.1:8080/ and stop with Ctrl+C. The local file, localhost and a future Labs URL need not share storage. The static build needs files on first load; no offline website cache is promised. Use the portable file for all twelve offline topics.
 
 Install development dependencies only for automation, still in browser/:
 
@@ -39,7 +39,11 @@ Edit `src/`, not `dist/`. Add dependencies in explicit order to `scripts.mjs` on
 
 ## Private Labs preview
 
-See the [Stage 7 guide](STAGE-7-LABS.md) for local prerequisites. Run `node browser/labs/preview.mjs` from the repository root. Use `--check` for the isolated integration suite and add `--live` only for opt-in Wikipedia gameplay. These checks use private review assets and are not general CI dependencies.
+Use the [canonical handoff](REPOSITORY_CONSOLIDATION.md); Stage 7 launchers are historical and not required for gameplay.
+
+The committed offline library builds without network or private data. Do not refresh it in place. A new corpus requires a new indexVersion and old routes for replay. See the [8G protocol](../browser/quality/index/PROTOCOL-v3.md) and the [separate offline comparison](REPOSITORY_CONSOLIDATION.md#game-evolution).
+
+When adding a playable pack or changing retrieval, update the pool scores in `browser/src/match-guide.js` and the selectable IDs in `browser/tests/catalog.test.mjs`. Test the whole pack, not a sampled draw. Never compute recommendations by peeking at the next questions.
 
 ## Opponent evaluation
 

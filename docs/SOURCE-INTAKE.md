@@ -98,7 +98,7 @@ inspect candidate pages before acknowledging selection. Replace the example
 contact URL with your maintained project/contact URL when operating elsewhere.
 
 ```sh
-export CLUELAB_WIKI_USER_AGENT='ClueLabSourceIntake/1.0 (https://github.com/tr3ylbry/IBMWatson)'
+export CLUELAB_WIKI_USER_AGENT='ClueLabSourceIntake/1.0 (https://github.com/tr3ylbry/treydmark-trivia)'
 mvn -o -q compile exec:java -Dexec.mainClass=main.SourceIntake -Dexec.args='preview "Jupiter moons" drafts/local/jovian-preview 12'
 mvn -o -q exec:java -Dexec.mainClass=main.SourceIntake -Dexec.args='select drafts/local/jovian-preview drafts/local/jovian-selection 12505,32657610,38930,54211,1051892,43127,43126,44654 --accept-cc-by-sa'
 mvn -o -q exec:java -Dexec.mainClass=main.SourceIntake -Dexec.args='capture drafts/local/jovian-selection drafts/local/jovian-capture'
